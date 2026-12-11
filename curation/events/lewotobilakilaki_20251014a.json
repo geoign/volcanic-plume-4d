@@ -1,0 +1,25 @@
+{
+  "id": "lewotobilakilaki_20251014a",
+  "event_date": "2025-10-14",
+  "onset_utc": "2025-10-14T15:18",
+  "onset_en": "eruptions reported at 15:18 and 17:35 UTC, by night",
+  "onset_ja": "15:18 UTC と 17:35 UTC に噴火の報告 (夜間)",
+  "reported_km": "10.6-13.7",
+  "reported_en": "ground observation converted by MAGMA, and the Darwin VAAC",
+  "reported_ja": "地上観測を MAGMA が換算した値と、ダーウィン VAAC の航空路火山灰情報",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: nothing colder than 250 K appears within 40 km of the vent from 15:00 to 21:00 UTC; the small clouds over the vent are 262 to 269 K and solve at 1 to 4 km.",
+  "rank_reason_ja": "追跡した雲はありません。15:00〜21:00 UTC に火口から 40 km 以内に 250 K より冷たい雲は現れず、火口上の小さな雲は 262〜269 K で 1〜4 km に解けました。",
+  "summary_en": "Himawari-8, in service while Himawari-9 was out, with GK-2A, by night. Nothing colder than 250 K appears within 40 km of the vent from 15:00 to 21:00 UTC. After each of the two reported eruptions a small cloud of 262 to 269 K, at most 53 km2 colder than 270 K, stands over the vent and drifts west; it is solved at 1 to 4 km. The cold cloud of the box lies 130 km and more from the vent. The heights reported for this night, 10.6 to 13.7 km, are not seen in the infrared.",
+  "summary_ja": "ひまわり 9 号が運用を離れていた間のひまわり 8 号と GK-2A の組による、夜間の解析です。15:00〜21:00 UTC に、火口から 40 km 以内に 250 K より冷たい雲は現れませんでした。報告された 2 回の噴火のあとに、それぞれ 262〜269 K の小さな雲 (270 K より冷たい部分が最大 53 km2) が火口上に立って西へ流れ、1〜4 km の高さに解けました。領域内の冷たい雲は火口から 130 km 以上離れています。この夜の報告値 10.6〜13.7 km の高さは赤外画像には見えません。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡した雲がありません。これらの観測枠に、ステレオで測れたはずの火口から離れていく噴煙がないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

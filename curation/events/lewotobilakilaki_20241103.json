@@ -1,0 +1,35 @@
+{
+  "id": "lewotobilakilaki_20241103",
+  "event_date": "2024-11-03",
+  "onset_utc": "2024-11-03T15:57",
+  "onset_en": "onset at 15:57 UTC, by night",
+  "onset_ja": "15:57 UTC の噴火開始 (夜間)",
+  "reported_km": "12.2-15.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The followed cloud is a thunderstorm cloud, but the eruption puff over the vent is measured at 12.3 to 12.8 km, tied to the anvils; this agrees with its temperature, and the level is not fixed to 1 km.",
+  "rank_reason_ja": "追跡した雲は雷雲ですが、火口上の小さな噴煙はかなとこ雲に合わせて 12.3〜12.8 km と測れ、温度とも合います。高度の確かさは 1 km より粗いです。",
+  "summary_en": "Himawari-9 with GK-2A, by night. Cold thunderstorm cloud grows over the volcano and west of it three hours before the onset (the coldest pixel within 30 km of the vent is 208.9 K at 14:00 UTC), and the tracker follows it as it drifts west over Flores; the outline in the maps and its heights at the reference slot (18:20 UTC: 12.09 km in the median, 14.36 km at the 90th percentile, 15.28 km at the 99th) belong to that cloud, not to the eruption cloud. The paroxysm shows as a small puff 3 to 6 km from the vent: 4 km2 colder than 220 K in the scan of 16:05 and 14 to 29 km2 colder than 225 K from 16:05 to 16:35. Its nodes are accepted from 16:15; tied to the anvils around, they stand at 12.3 to 12.8 km, and the reanalysis puts the median temperature of the puff (222 to 224 K) at 12.1 to 12.3 km and its coldest pixel at 12.8 km. The puff then merges with the thunderstorm cloud. 12.2 to 15.2 km were reported; a cloud a few kilometres across is not resolved by this pair, and its pixels read too warm.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組による夜間の解析です。噴火の 3 時間前から火山の上と西側で冷たい雷雲が成長し (火口から 30 km 以内の最も冷たい画素は 14:00 UTC に 208.9 K)、追跡したのはフローレス島の上を西へ流れるこの雷雲です。地図の輪郭と基準時刻 (18:20 UTC) の高度 (中央値 12.09 km、90 パーセンタイル 14.36 km、99 パーセンタイル 15.28 km) は噴煙ではなく、この雷雲のものです。主噴火は火口から 3〜6 km の小さな噴煙として見え、16:05 の走査で 220 K より冷たい部分が 4 km2、16:05〜16:35 に 225 K より冷たい部分が 14〜29 km2 でした。16:15 からステレオの点が採用され、周りのかなとこ雲に合わせると 12.3〜12.8 km で、再解析ではこの噴煙の中央の温度 (222〜224 K) が 12.1〜12.3 km、最も冷たい画素が 12.8 km にあたり、その後噴煙は雷雲に合流しました。報告値は 12.2〜15.2 km で、数 km の大きさの雲はこの組では分解できず、画素の温度も高めに出ます。",
+  "caveats_en": [
+    "The outline in the maps follows thunderstorm cloud, not the eruption cloud.",
+    "By night land and sea warmer than 290 K solve at +0.3 to +3.3 km (a veil), so each slot is tied to the thunderstorm anvils around and the level is not fixed to better than 1 km.",
+    "The puff is a few kilometres across, too small for this pair, and its pixels read too warm."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は噴煙ではなく雷雲をたどっています。",
+    "夜間は 290 K より暖かい陸地と海が +0.3〜+3.3 km に解ける (薄いベール) ため、各観測枠を周りのかなとこ雲に合わせており、高度の確かさは 1 km より粗いです。",
+    "噴煙は数 km の大きさしかなくこの組には小さすぎ、画素の温度も高めに出ます。"
+  ],
+  "check_en": [
+    "The track follows thunderstorm anvils: can the eruption cloud be told apart in the maps, and where is it?",
+    "The centre of the followed cloud moves 66 km from 19:30 to 19:40 UTC and 55 km from 22:20 to 22:30 UTC: has another cloud joined, or has the outline jumped?"
+  ],
+  "check_ja": [
+    "追跡はかなとこ雲をたどっています。地図の上で噴煙を見分けられるか、どこにあるかを確かめてください。",
+    "追跡した雲の中心が 19:30〜19:40 UTC に 66 km、22:20〜22:30 UTC に 55 km 動きます。別の雲が加わったのか、輪郭が飛んだのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

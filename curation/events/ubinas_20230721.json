@@ -1,0 +1,33 @@
+{
+  "id": "ubinas_20230721",
+  "event_date": "2023-07-21",
+  "onset_utc": "2023-07-21T14:22",
+  "onset_en": "explosion at 14:22 UTC, by day",
+  "onset_ja": "14:22 UTC の爆発 (日中)",
+  "reported_km": "10.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The cloud is a few pixels wide and gives no infrared height; only the visible bands give a result, a cloud alone by the vent at 9.0 to 9.8 km in the median over cloud-free ground.",
+  "rank_reason_ja": "雲の幅が数画素しかなく、赤外では高度が得られません。結果は可視バンドだけで、雲のない地面の上の火口のそばの雲が中央値 9.0〜9.8 km です。",
+  "summary_en": "The pair is GOES-16 with GOES-18 at 76 degrees from the zenith. Over the vent the coldest pixel is 250 to 254 K from 14:30 to 15:20 UTC and the ground shows again by 15:40; the cloud is a few pixels wide, and no point near the vent is matched above the terrain in the infrared bands. In the visible bands a cloud of 50 to 200 km2 stands alone by the vent from 14:46, 24 minutes after the explosion, and in four scans to 15:16 it is at 9.0 to 9.8 km in the median and 9.6 to 10.7 km at the 90th percentile (11.0 km at the 99th at 14:46), 7 to 14 km south-east of the vent. 10.7 km was reported. Cloud-free land solves at +0.2 km in the infrared and at +0.1 to +0.2 km in the visible bands, which is not applied.",
+  "summary_ja": "GOES-16 と GOES-18 (天頂角 76 度) の組です。火口上の最も低い輝度温度は 14:30〜15:20 UTC に 250〜254 K で、15:40 までに地面が再び見えます。雲は数画素の幅しかなく、赤外では火口近くに地形より高く対応づけられた点がありません。可視バンドでは爆発の 24 分後の 14:46 から 50〜200 km2 の雲が火口のそばに単独で立ち、15:16 までの 4 走査で火口の南東 7〜14 km に中央値 9.0〜9.8 km、90 パーセンタイル 9.6〜10.7 km (14:46 の 99 パーセンタイルは 11.0 km) です。報告値は 10.7 km です。雲のない陸地は赤外で +0.2 km、可視で +0.1〜+0.2 km で、補正はしていません。",
+  "caveats_en": [
+    "Only the visible bands give heights; the infrared bands do not resolve the cloud.",
+    "GOES-18 sees the volcano at 76 degrees from the zenith; the match holds because the cloud stands over bare ground.",
+    "At 15:26 UTC the cloud has thinned, and strips of 13 to 14 km at its rim are false heights, as is the 99th percentile of 14.0 km at 15:06."
+  ],
+  "caveats_ja": [
+    "高度が得られたのは可視バンドだけで、赤外では雲が解けません。",
+    "GOES-18 は火山を天頂角 76 度から見ています。雲がむき出しの地面の上にあるため対応がとれています。",
+    "15:26 UTC には雲が薄くなり、縁の 13〜14 km の帯は誤った高度です。15:06 の 99 パーセンタイル 14.0 km も同じです。"
+  ],
+  "check_en": [
+    "No cloud is followed in the infrared bands: confirm in the visible images that the cloud by the vent from 14:46 UTC is the ash cloud."
+  ],
+  "check_ja": [
+    "赤外では追跡した雲がありません。14:46 UTC から火口のそばにある雲が火山灰の雲か、可視画像で確かめてください。"
+  ],
+  "vis_en": "In the visible bands a cloud of 50 to 200 km2 stands alone by the vent from 14:46 UTC; in four scans to 15:16 it is at 9.0 to 9.8 km in the median and 9.6 to 10.7 km at the 90th percentile, 7 to 14 km south-east of the vent. By 15:36 nothing is followed.",
+  "vis_ja": "可視バンドでは 14:46 UTC から 50〜200 km2 の雲が火口のそばに単独で立ち、15:16 までの 4 走査で火口の南東 7〜14 km に中央値 9.0〜9.8 km、90 パーセンタイル 9.6〜10.7 km です。15:36 には追跡できる雲はありません。"
+}

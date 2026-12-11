@@ -1,0 +1,35 @@
+{
+  "id": "sangay_20220322",
+  "event_date": "2022-03-22",
+  "onset_utc": null,
+  "onset_en": "emission from about 12:30 UTC, by day, judged from the coldest pixel over the vent",
+  "onset_ja": "火口上の最低輝度温度から見て 12:30 UTC ごろに噴出 (日中)",
+  "reported_km": "11.6",
+  "reported_en": "a report to the Washington VAAC (FL380, observed at 13:10 UTC)",
+  "reported_ja": "ワシントン VAAC への通報 (FL380、13:10 UTC の観測)",
+  "rank": "B",
+  "rank_reason_en": "The infrared bands give no result (four to five nodes); only one visible scan measures the column, at 10.1 km in the median and 11.6 km at its top, the reported height.",
+  "rank_reason_ja": "赤外では 4〜5 節点しかなく結果が出ません。可視の 1 回の走査だけが噴煙柱を測り、中央値 10.1 km、頂部 11.6 km で報告値と一致します。",
+  "summary_en": "GOES-16 with GOES-17. Emission began at about 12:30 UTC by day, judged from the coldest pixel over the vent, while a cloud deck at 5 to 6 km covers the volcano. The coldest pixel over the vent falls only to 254.6 K, and only 15 to 25 km2 are colder than 263 K: four to five nodes, the highest at 8.2, 9.2 and 8.8 km in the scans of 12:55, 13:05 and 13:15, too little for percentiles, so the infrared bands give no result. The visible bands have the column in one scan, at 12:55: 160 km2 on both sides of the vent above the deck, at 10.1 km in the median, 11.2 km at the 90th percentile and 11.6 km at the top. A report to the Washington VAAC, observed at 13:10 UTC, gave 11.6 km. No surface is cloud-free and the scan is not lowered; the height rests on this one scan.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。火口上の最低輝度温度から見て、サンガイの噴出は 12:30 UTC ごろの日中に始まり、火山は 5〜6 km の雲の層に覆われていました。火口上の最低輝度温度は 254.6 K までしか下がらず、263 K より冷たい部分は 15〜25 km2 (4〜5 節点、最も高い節点は 12:55、13:05、13:15 の走査で 8.2、9.2、8.8 km) だけなので、パーセンタイルは出せず、赤外では結果が出ません。可視バンドでは 12:55 の 1 回の走査に噴煙柱が写り、雲の層の上で火口の両側の 160 km2 が中央値 10.1 km、90 パーセンタイル 11.2 km、頂部 11.6 km です。ワシントン VAAC への通報 (13:10 UTC の観測) は 11.6 km でした。雲のない地表がないため高さは下げておらず、高さはこの 1 回の走査だけによります。",
+  "caveats_en": [
+    "The height rests on one visible scan.",
+    "No surface is cloud-free, so the level is not tied to the ground.",
+    "Patches of 13 to 18 km elsewhere in the visible window are false matches; only the cloud within 8 km of the vent is used."
+  ],
+  "caveats_ja": [
+    "高さは可視の 1 回の走査だけによります。",
+    "雲のない地表がないので、高さの基準を地表で確かめられません。",
+    "可視の範囲のほかの場所にある 13〜18 km の雲は誤対応なので、火口から 8 km 以内の雲だけを使っています。"
+  ],
+  "check_en": [
+    "The infrared tracker follows no cloud: confirm that no eruption cloud leaves the vent in these slots that the infrared stereo could have measured.",
+    "Confirm that the 160 km2 above the deck in the visible scan of 12:55 is the eruption column."
+  ],
+  "check_ja": [
+    "赤外では追跡した雲がありません。これらの観測枠に、赤外のステレオで測れたはずの火口を離れる噴煙がないかを確かめてください。",
+    "12:55 の可視の走査で雲の層の上にある 160 km2 が噴煙柱であるかを確かめてください。"
+  ],
+  "vis_en": "In the visible scan of 12:55 UTC, 160 km2 on both sides of the vent stand above the deck at 10.1 km in the median, 11.2 km at the 90th percentile and 11.6 km at the top, the reported height; in the scans before and after it the cloud over the vent is not matched.",
+  "vis_ja": "12:55 UTC の可視の走査では、火口の両側の 160 km2 が雲の層の上にあり、中央値 10.1 km、90 パーセンタイル 11.2 km、頂部 11.6 km で、報告値と同じ高さです。その前後の走査では火口上の雲の対応が取れていません。"
+}

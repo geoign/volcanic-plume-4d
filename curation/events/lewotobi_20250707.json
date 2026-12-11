@@ -1,0 +1,29 @@
+{
+  "id": "lewotobi_20250707",
+  "event_date": "2025-07-07",
+  "onset_utc": "2025-07-07T03:05",
+  "onset_en": "eruption at 03:05 UTC, by day",
+  "onset_ja": "03:05 UTC の噴火 (昼間)",
+  "reported_km": "18-19",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The infrared pair measures the drifting cloud (10.4 km in the median at first), not the column; the top, 13 to 14 km, comes from the visible bands only.",
+  "rank_reason_ja": "赤外のステレオで測れたのは流れる雲 (初め中央値 10.4 km) で、噴煙柱の頂部 (13〜14 km) は可視バンドでしか得られませんでした。",
+  "summary_en": "Himawari-9 with GK-2A; this is the first of two eruptions of Lewotobi Laki-laki on this day (the second, at 11:31 UTC, is a separate record). The two images move against each other from slot to slot (cloud-free land stands at -0.9 to +3.4 km), so each slot is lowered by its own land value. The drifting cloud of the 03:05 UTC eruption is followed for four hours, 360 km to the west, at 10.4 km in the median at first and 9.6 km at the end, which agrees with its brightness temperature of 218 to 224 K. In the reference slot (04:20 UTC, 91 km west of the vent) it stands at 10.35 km in the median, 11.10 km at the 90th percentile and 11.48 km at the 99th (coldest pixel 221.6 K). The column, reported at 18 to 19 km, is a few pixels wide in the 2 km infrared bands and is not matched by this pair; in the visible bands its top stands at 13 to 14 km. Stereo and temperature agree on a top near 13 km: an opaque top at 18 km would be at least 12 K colder than anything in the image, and the tropopause was at 16.09 km in the reanalysis.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組で解析した、この日 2 回あったレウォトビ・ラキラキの噴火の 1 回目です (2 回目、11:31 UTC の噴火は別の記録です)。2 枚の画像は観測枠ごとに互いにずれる (雲のない陸地が -0.9〜+3.4 km に解ける) ため、各観測枠をその陸地の値だけ下げています。03:05 UTC の噴火から流れ出た雲を 4 時間、西へ 360 km 追跡しました。高度は初め中央値 10.4 km、終わりに 9.6 km で、輝度温度 218〜224 K とも合います。基準時刻 (04:20 UTC、火口の西 91 km) では中央値 10.35 km、90 パーセンタイル 11.10 km、99 パーセンタイル 11.48 km です (最も冷たい画素 221.6 K)。報告値 18〜19 km の噴煙柱は 2 km の赤外画素で数画素の幅しかなくこの組では対応がとれませんが、可視バンドでは頂部が 13〜14 km にあり、ステレオと温度はともに 13 km 前後の頂部を示します (圏界面は再解析で 16.09 km)。",
+  "caveats_en": [
+    "The column reported at 18 to 19 km is not matched in the infrared bands; the infrared heights are those of the drifting cloud.",
+    "The two images move against each other by fractions of a pixel from slot to slot; each slot is lowered by its own cloud-free land value.",
+    "In the visible bands, patches at 15 to 25 km north of the cloud lie over dark sea and are false matches."
+  ],
+  "caveats_ja": [
+    "報告値 18〜19 km の噴煙柱は赤外では対応がとれず、赤外の高度は流れる雲のものです。",
+    "2 枚の画像は観測枠ごとに 1 画素未満ずれるため、各観測枠をその時の雲のない陸地の値で補正しています。",
+    "可視バンドで雲の北に出る 15〜25 km の部分は暗い海の上にあり、誤対応です。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "In the 0.5 km visible bands the cloud is followed in six slots (03:16 to 04:06 UTC); its 99th percentile is 13.8 km at 03:36 and 13.0 to 13.1 km from 03:46 to 04:06, and no node stands above 14.1 km. At 04:00 the coldest infrared pixel (218 K) is met at 12.6 km in the reanalysis, against 12.6 km at the 90th percentile and 13.0 km at the 99th in the visible stereo.",
+  "vis_ja": "0.5 km の可視バンドでは 6 観測枠 (03:16〜04:06 UTC) で雲を追跡でき、99 パーセンタイルは 03:36 に 13.8 km、03:46〜04:06 に 13.0〜13.1 km で、14.1 km を超える点はありません。04:00 の最も冷たい赤外画素 (218 K) は再解析で 12.6 km にあたり、可視ステレオでは 90 パーセンタイル 12.6 km、99 パーセンタイル 13.0 km です。"
+}

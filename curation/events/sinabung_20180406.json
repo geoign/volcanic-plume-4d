@@ -1,0 +1,33 @@
+{
+  "id": "sinabung_20180406",
+  "event_date": "2018-04-06",
+  "onset_utc": "2018-04-06T09:11",
+  "onset_en": "onset reported at 09:11 UTC, by day",
+  "onset_ja": "09:11 UTC に噴火開始の報告 (昼間)",
+  "reported_km": "15.2",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "A thunderstorm complex covers the volcano from before the onset; after it the cloud over the vent only warms, no colder spot rises, and the tracker follows the whole cloud field.",
+  "rank_reason_ja": "噴火の前から雷雲の集団が火山を覆っていました。噴火後も火口上の雲は暖まるだけで冷たい部分は現れず、追跡したのは領域全体の雲です。",
+  "summary_en": "Himawari-8 with Meteosat-8, which sees the volcano at 65 degrees from the zenith. A thunderstorm complex covers the volcano from before the onset: the coldest pixel within 30 km of the vent is 195.0 K in the scan of 08:20 UTC and 189.7 K at 08:40, and cloud colder than 230 K covers 21,200 km2 within 150 km at 08:20 and 27,000 km2 at 09:20. After the onset the cloud over the vent only warms (coldest pixel 196 K at 09:20, 204 K at 11:00, 220 K at 13:30, 242 K at 17:00), and no colder spot rises in it. The tracker follows the whole cloud field of the box, 182,000 km2 at 09:20 and 301,000 km2 in the reference slot; the outline in the maps is not the eruption cloud. Its heights are not tested either: the registration rests on the land mask alone, and land and the sea near the coast (+2.2 and +5.2 km in the median) differ too much for a shift of the images. 15.2 km was reported.",
+  "summary_ja": "ひまわり 8 号と、天頂角 65 度で火山を見る Meteosat-8 の組です。噴火の前から雷雲の集団が火山を覆い、火口から 30 km 以内の最も冷たい画素は 08:20 UTC の走査で 195.0 K、08:40 に 189.7 K で、230 K より冷たい雲が 150 km 以内で 08:20 に 21,200 km2、09:20 に 27,000 km2 を覆っていました。噴火のあと火口上の雲は暖まるだけで (最も冷たい画素は 09:20 に 196 K、11:00 に 204 K、13:30 に 220 K、17:00 に 242 K)、より冷たい部分は現れません。追跡したのは領域全体の雲 (09:20 に 182,000 km2、基準時刻に 301,000 km2) で、地図の輪郭は噴煙ではありません。高度も確かめられておらず、位置合わせは陸地マスクだけに頼り、陸地と海岸近くの海 (中央値で +2.2 km と +5.2 km) は画像のずれとしては違いすぎます。報告値は 15.2 km です。",
+  "caveats_en": [
+    "The outline in the maps is the whole cloud field of the box, not the eruption cloud.",
+    "The level of the series is not tested: the registration rests on the land mask alone."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は領域全体の雲で、噴煙ではありません。",
+    "解析結果の高度は確かめられていません。位置合わせは陸地マスクだけに頼っています。"
+  ],
+  "check_en": [
+    "The track follows thunderstorm anvils: can the eruption cloud be told apart in the maps, and where is it?",
+    "The centre of the followed cloud moves 96 km from 10:00 to 10:20 UTC: has another cloud joined, or has the outline jumped?"
+  ],
+  "check_ja": [
+    "追跡はかなとこ雲をたどっています。地図の上で噴煙を見分けられるか、どこにあるかを確かめてください。",
+    "追跡した雲の中心が 10:00〜10:20 UTC に 96 km 動きます。別の雲が加わったのか、輪郭が飛んだのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

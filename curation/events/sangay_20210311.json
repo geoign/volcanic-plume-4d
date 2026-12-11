@@ -1,0 +1,33 @@
+{
+  "id": "sangay_20210311",
+  "event_date": "2021-03-11",
+  "onset_utc": "2021-03-11T08:15",
+  "onset_en": "onset at 08:15 UTC, by night",
+  "onset_ja": "08:15 UTC に噴火開始 (夜間)",
+  "reported_km": "12.5-13.7",
+  "reported_en": "volcanic ash advisories",
+  "reported_ja": "航空路火山灰情報",
+  "rank": "A",
+  "rank_reason_en": "Followed from the vent; the top agrees with the coldest-pixel temperature and the visible bands. The flagged jump at 11:30 is a lower cloud joining after the reference slot, as the report says.",
+  "rank_reason_ja": "火口から追跡でき、雲頂は最低輝度温度と可視バンドの両方と合います。11:30 の中心の跳びは、基準時刻の後に低い雲が加わったものと報告書が説明しています。",
+  "summary_en": "GOES-16 with GOES-17. The eruption began at 08:15 UTC by night; a first cloud stands at 12.1 to 13.0 km in the median from 08:10 to 09:30, and then a larger one rises. At the reference slot, 10:30, it covers 4,532 km2 at 15.32 km in the median, 17.06 km at the 90th percentile and 17.88 km at the 99th, with a coldest pixel of 194.4 K. That pixel is within 1.5 K of the coldest air of the reanalysis profile, which puts the top at 16.4 km if below the tropopause and at 17.1 km if above it (tropopause 16.66 km over the vent). A lower cloud joins at 11:30, and from about 12:30 the eastern rim of the thinning cloud creeps upward. The advisories gave 12.5 to 13.7 km; the stereo in the infrared and the visible bands and the temperature all have the top 3 km above that.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火は 08:15 UTC の夜間に始まり、08:10〜09:30 に中央値 12.1〜13.0 km の最初の雲が出たあと、より大きな雲が上がりました。基準時刻 10:30 には 4,532 km2 で、中央値 15.32 km、90 パーセンタイル 17.06 km、99 パーセンタイル 17.88 km (最低輝度温度 194.4 K) です。この温度は再解析の最も冷たい空気と 1.5 K 以内で、雲頂は圏界面の下なら 16.4 km、上なら 17.1 km になります (火口上の圏界面は 16.66 km)。11:30 に低い雲が加わり、12:30 ごろからは薄くなる雲の東の縁で高さが見かけ上上がっていきます。航空路火山灰情報は 12.5〜13.7 km でしたが、赤外と可視の両方のステレオと温度は、いずれも雲頂をそれより 3 km 上に置いています。",
+  "caveats_en": [
+    "A lower cloud joins the followed cloud at 11:30, after the reference slot; the median then drops by several kilometres.",
+    "From about 12:30 the infrared heights of the thinning eastern rim creep upward (90th percentile 20.5 km at 12:40, 23.5 km at 13:20) and are not quoted.",
+    "No cloud-free surface ties the level on this day; on other days this pair has land at -0.1 to +0.6 km at Sangay."
+  ],
+  "caveats_ja": [
+    "基準時刻の後の 11:30 に低い雲が追跡した雲に加わり、中央値が数 km 下がります。",
+    "12:30 ごろから、薄くなる東の縁の赤外の高さが見かけ上上がっていきます (90 パーセンタイルが 12:40 に 20.5 km、13:20 に 23.5 km)。これらは引用しません。",
+    "この日は雲のない地表がなく、地表で高さの基準を確かめられません。同じ組は、ほかの日のサンガイでは陸地を -0.1〜+0.6 km に解いています。"
+  ],
+  "check_en": [
+    "Confirm that the jump of the followed cloud centre by 59 km from 11:20 to 11:30 is the lower cloud joining, as the report says."
+  ],
+  "check_ja": [
+    "追跡した雲の中心が 11:20 から 11:30 の間に 59 km 動くのは、報告書のとおり低い雲が加わったためかを確かめてください。"
+  ],
+  "vis_en": "By day the visible bands follow the upper cloud from 11:45 to 13:35 at 17.2 to 17.3 km in the median until 12:05, 16.5 km at 12:35 and 15.4 to 15.6 km from 13:05 to 13:35, with the 90th percentile at 17.6 to 18.2 km until 12:35; unlike the infrared heights, the visible heights do not creep.",
+  "vis_ja": "日中の可視バンドでは 11:45〜13:35 に上層の雲を追い、中央値は 12:05 まで 17.2〜17.3 km、12:35 に 16.5 km、13:05〜13:35 に 15.4〜15.6 km です (90 パーセンタイルは 12:35 まで 17.6〜18.2 km)。赤外と違い、可視の高さには見かけの上昇がありません。"
+}

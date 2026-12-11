@@ -1,0 +1,25 @@
+{
+  "id": "bezymianny_20250423b",
+  "event_date": "2025-04-23",
+  "onset_utc": "2025-04-23T20:11",
+  "onset_en": "onset at 20:11 UTC, by day",
+  "onset_ja": "20:11 UTC の噴火開始 (昼間)",
+  "reported_km": "11",
+  "reported_en": "Tokyo VAAC advisory, with the ash partly hidden by meteorological cloud",
+  "reported_ja": "東京 VAAC の航空路火山灰情報 (火山灰の一部は気象雲に隠れていた)",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: a deck of weather cloud covers the vent, nothing colder than 235 K appears within 15 km of it from 20:00 to 23:00 UTC, and the split-window difference shows no ash.",
+  "rank_reason_ja": "追跡できた雲はありません。気象雲の層が火口を覆い、20:00〜23:00 UTC に火口から 15 km 以内で 235 K より冷たい雲が現れず、スプリットウィンドウ差にも火山灰が見えません。",
+  "summary_en": "Himawari-9 with GK-2A, at 66 and 70 degrees from the zenith; the eruption began at 20:11 UTC, by day. A deck of weather cloud at 240 to 245 K, 500 to 700 km2 within 15 km of the vent, covers the volcano before and after the onset, and nothing colder than 235 K appears within 15 km of the vent from 20:00 to 23:00. A cold cloud 36 to 42 km to the west (222 to 229 K) is there before the onset, and the split-window difference shows no ash. The surfaces within 2 K of the warmest stand at +2 to +6 km, so the level could not be tied to the ground either. The Tokyo VAAC reported 11 km, with the ash partly hidden by meteorological cloud.",
+  "summary_ja": "ひまわり 9 号と GK-2A (天頂角 66 度と 70 度) の組で、噴火は昼間の 20:11 UTC に始まりました。噴火の前も後も、240〜245 K の気象雲の層が火口から 15 km 以内の 500〜700 km2 を覆い、20:00〜23:00 には火口から 15 km 以内に 235 K より冷たい雲が現れません。西 36〜42 km にある冷たい雲 (222〜229 K) は噴火の前からあり、スプリットウィンドウ差にも火山灰は見えません。最も暖かい値から 2 K 以内の地表は +2〜+6 km に出ていて、地表で高度を結び付けることもできません。報告値は東京 VAAC の 11 km で、火山灰の一部は気象雲に隠れていたとされています。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡できた雲がありません。これらの観測枠に、火口を離れる噴煙でステレオで測れたはずのものがないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,27 @@
+{
+  "id": "sangay_20230421b",
+  "event_date": "2023-04-21",
+  "onset_utc": "2023-04-21T16:50",
+  "onset_en": "onset reported at 16:50 UTC, by day",
+  "onset_ja": "報告された噴火開始は 16:50 UTC (日中)",
+  "reported_km": "10.1-13.1",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The eruption cloud is followed apart from the cloud around it; its stereo heights lie between the heights of its median and coldest temperatures, and the visible bands agree within 0.5 km.",
+  "rank_reason_ja": "噴煙を周りの雲と分けて追跡でき、ステレオの高さは雲の温度の中央値と最も冷たい 1 割に対応する高度の間にあり、可視バンドとも 0.5 km 以内で合います。",
+  "summary_en": "GOES-16 with GOES-18; the onset was reported at 16:50 UTC, by day. The coldest pixel over the vent falls from 226 K at 16:54 to 207 K at 17:04 and stays at 205 to 208 K until 17:44. Followed apart from the cloud around it, the eruption cloud grows from 70 km2 at 17:04 to 1,290 km2 at 18:14, drifting west at 11 m/s, and stands at 13.6 to 13.9 km in the median and 13.9 to 14.4 km at the 90th percentile in every slot from 17:14 to 18:14. At the reference slot, 17:30, it covers 568 km2 at 13.70 km in the median, 13.86 km at the 90th percentile and 13.95 km at the 99th (coldest pixel 205.4 K). In the reanalysis its median temperature (213.9 K) is met at 13.4 km and its coldest tenth (206.0 K) at 14.4 km, which bracket the stereo; 10.1 to 13.1 km were reported, and the tropopause is at 16.73 km. The track ends at 18:10, before thunderstorms arrive.",
+  "summary_ja": "GOES-16 と GOES-18 で解析しました。報告されたサンガイの噴火開始は 16:50 UTC (日中) で、火口上の最低輝度温度は 16:54 の 226 K から 17:04 に 207 K へ下がり、17:44 まで 205〜208 K のままです。周りの雲と分けて追跡した噴煙は、17:04 の 70 km2 から 18:14 の 1,290 km2 へ広がりながら 11 m/s で西へ流れ、17:14〜18:14 のどの観測枠でも中央値 13.6〜13.9 km、90 パーセンタイル 13.9〜14.4 km です。基準時刻 17:30 には 568 km2 で、中央値 13.70 km、90 パーセンタイル 13.86 km、99 パーセンタイル 13.95 km (最低輝度温度 205.4 K) です。再解析では輝度温度の中央値 213.9 K が 13.4 km、最も冷たい 1 割の 206.0 K が 14.4 km に対応し、ステレオの高さはその間にあります。報告値は 10.1〜13.1 km、圏界面は 16.73 km で、追跡は雷雲が来る前の 18:10 で終えています。",
+  "caveats_en": [
+    "No surface is cloud-free; the level is tested against the temperature of the cloud and the visible bands only.",
+    "The track ends at 18:10, before thunderstorms arrive."
+  ],
+  "caveats_ja": [
+    "雲のない地表がないため、高さは雲の温度と可視バンドとだけ比べています。",
+    "追跡は雷雲が来る前の 18:10 で終えています。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "The visible bands have the same cloud from 17:25 UTC, spreading west as a band: 360 km2 at 14.4 km in the median and 15.0 km at the 90th percentile at 17:45, and 1,160 to 1,400 km2 at 13.8 km in the median and 14.7 to 14.8 km at the 90th percentile from 18:05 to 18:25, 0.0 to 0.5 km above the infrared heights.",
+  "vis_ja": "可視バンドでは 17:25 UTC から同じ雲が帯状に西へ広がり、17:45 に 360 km2 で中央値 14.4 km、90 パーセンタイル 15.0 km、18:05〜18:25 に 1,160〜1,400 km2 で中央値 13.8 km、90 パーセンタイル 14.7〜14.8 km です。赤外の高さより 0.0〜0.5 km 高い値です。"
+}

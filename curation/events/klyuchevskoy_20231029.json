@@ -1,0 +1,25 @@
+{
+  "id": "klyuchevskoy_20231029",
+  "event_date": "2023-10-29",
+  "onset_utc": "2023-10-29T05:26",
+  "onset_en": "onset of the paroxysm at 05:26 UTC, at dusk",
+  "onset_ja": "05:26 UTC の激しい噴火の開始 (夕暮れ)",
+  "reported_km": "14",
+  "reported_en": "reported on 31 October; the Tokyo VAAC advisory of 05:26 UTC on 29 October gave FL330 (10 km), with the ash partly obscured by meteorological cloud",
+  "reported_ja": "10 月 31 日の報告値。10 月 29 日 05:26 UTC の東京 VAAC の航空路火山灰情報は FL330 (10 km) で、火山灰の一部は気象雲に隠れていた",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: broken cloud covers the box all day, nothing near the vent stands apart as an eruption cloud, and the split-window difference shows no ash cloud.",
+  "rank_reason_ja": "追跡できた雲はありません。一日中ちぎれ雲が領域を覆い、火口付近に噴煙として区別できる雲がなく、スプリットウィンドウ差にも火山灰の雲が見えません。",
+  "summary_en": "Himawari-9 with GK-2A, at 66 and 70 degrees from the zenith; the paroxysm began at 05:26 UTC, at dusk. Within 25 km of the vent the coldest pixel is 242 to 252 K until 11:00 and 233 to 243 K after it, and in the ring of 60 to 120 km around it 234 to 256 K: broken cloud covers the box all day. Nothing in these scans stands apart as an eruption cloud, and the split-window difference is below -0.5 K over 140 km2 at most, at 263 K. The Tokyo VAAC advisory of 05:26 UTC gave FL330 (10 km) with the ash partly obscured by meteorological cloud; the 14 km were reported on 31 October (see the record of 31 October to 1 November 2023).",
+  "summary_ja": "ひまわり 9 号と GK-2A (天頂角 66 度と 70 度) の組で、激しい噴火は夕暮れの 05:26 UTC に始まりました。火口から 25 km 以内の最も冷たい画素は 11:00 までは 242〜252 K、その後は 233〜243 K で、周りの 60〜120 km の環では 234〜256 K です。一日中ちぎれ雲が領域を覆っています。これらの画像には噴煙として区別できる雲がなく、スプリットウィンドウ差が -0.5 K を下回るのも 263 K の雲の最大 140 km2 だけです。05:26 UTC の東京 VAAC の航空路火山灰情報は FL330 (10 km) で、火山灰の一部は気象雲に隠れていたとされています。14 km の報告値は 10 月 31 日のものです (2023 年 10 月 31 日〜11 月 1 日の記録を参照)。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡できた雲がありません。これらの観測枠に、火口を離れる噴煙でステレオで測れたはずのものがないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

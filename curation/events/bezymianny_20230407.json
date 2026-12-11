@@ -1,0 +1,25 @@
+{
+  "id": "bezymianny_20230407",
+  "event_date": "2023-04-07",
+  "onset_utc": "2023-04-07T05:38",
+  "onset_en": "onset at 05:38 UTC, by day",
+  "onset_ja": "05:38 UTC の噴火開始 (昼間)",
+  "reported_km": "12-12.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: the cloud drifts east at 45 to 50 m/s, only 0 to 2 nodes a slot of its cold core are accepted, and the match goes through the cloud to the ground.",
+  "rank_reason_ja": "追跡できた雲はありません。雲は秒速 45〜50 m で東へ流れ、冷たい中心部の採用点は 1 観測枠あたり 0〜2 点で、照合は雲を通り抜けて地表に合っています。",
+  "summary_en": "Himawari-9 with GK-2A, at 66 and 70 degrees from the zenith; the eruption began at 05:38 UTC, by day. The cloud appears over the vent in the slot of 05:50 (coldest pixel 223.8 K) and drifts east at 45 to 50 m/s: its centre is 32 km from the vent at 05:50, 90 km at 06:10 and 139 km at 06:30, and it leaves the box after 06:50. The part colder than 235 K covers 300 to 800 km2 and its core colder than 230 K 110 to 210 km2, but only 0 to 2 nodes of that core are accepted in a slot. The accepted nodes colder than 235 K stand at 0 to 4 km in the median and 8 to 9 km at the 90th percentile: the match goes through the cloud to the ground. The temperature does not fix the height either: in the reanalysis of 06 UTC 223.8 K is met at 8.9 km, below a tropopause near 10 km above which the air stays at 220 to 222 K up to 16 km. 12 to 12.2 km were reported.",
+  "summary_ja": "ひまわり 9 号と GK-2A (天頂角 66 度と 70 度) の組で、噴火は昼間の 05:38 UTC に始まりました。雲は 05:50 の観測枠で火口の上に現れ (最も冷たい画素 223.8 K)、秒速 45〜50 m で東へ流れて 06:50 の後に領域の外へ出ます (中心は 05:50 に火口から 32 km、06:10 に 90 km、06:30 に 139 km)。235 K より冷たい部分は 300〜800 km2、230 K より冷たい中心部は 110〜210 km2 ありますが、中心部で採用される点は 1 観測枠あたり 0〜2 点です。235 K より冷たい採用点は中央値で 0〜4 km、90 パーセンタイルで 8〜9 km にあり、照合は雲を通り抜けて地表に合っています。06 UTC の再解析では 223.8 K は約 10 km の圏界面より下の 8.9 km にあたり、圏界面より上は 16 km まで 220〜222 K が続くため、温度からも高度は決まりません。報告値は 12〜12.2 km です。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡できた雲がありません。これらの観測枠に、火口を離れる噴煙でステレオで測れたはずのものがないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "lewotobilakilaki_20250707",
+  "event_date": "2025-07-07",
+  "onset_utc": "2025-07-07T11:31",
+  "onset_en": "second eruption of the day at 11:31 UTC, by night",
+  "onset_ja": "この日 2 回目の噴火、11:31 UTC (夜間)",
+  "reported_km": "14.6",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: the eruption cloud over the vent covers two to three pixels of the pair (24 to 44 km2 colder than 245 K), and no node of it is accepted.",
+  "rank_reason_ja": "追跡した雲はありません。火口上の噴煙はこの組の 2〜3 画素 (245 K より冷たい部分が 24〜44 km2) しかなく、ステレオの点が一つも採用されませんでした。",
+  "summary_en": "Himawari-9 with GK-2A; this is the second eruption of Lewotobi Laki-laki on this day (the first, at 03:05 UTC, is a separate record). Over the vent the coldest pixel falls from 283 K in the scan of 11:15 UTC to 268 K at 11:25 and 235.1 K at 11:35, and stays at 235 to 239 K until 12:05; a second puff of 236 to 242 K stands near the vent from 13:05 to 13:35. Each covers 24 to 44 km2 colder than 245 K, two to three pixels of the pair, and no node of either is accepted. In the reanalysis of 12 UTC 235 K is met at 10.8 km; 14.6 km was reported. Older cloud of 224 to 238 K lies 60 to 120 km around the vent all evening, and cloud-free land and sea solve at +3 to +8 km with a scatter of 3 to 7 km, so no slot is tied to the ground.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組で解析した、この日 2 回目のレウォトビ・ラキラキの噴火です (1 回目、03:05 UTC の噴火は別の記録です)。火口上の最も冷たい画素は 11:15 UTC の走査の 283 K から 11:25 に 268 K、11:35 に 235.1 K へ下がり、12:05 まで 235〜239 K でした。13:05〜13:35 にも 236〜242 K の 2 つ目の小さな噴煙が火口近くに見えますが、どちらも 245 K より冷たい部分は 24〜44 km2 で、この組の 2〜3 画素にすぎず、ステレオの点は一つも採用されませんでした。12 UTC の再解析では 235 K は 10.8 km にあたり、報告値は 14.6 km です。古い 224〜238 K の雲が一晩中火口の周り 60〜120 km にあり、雲のない陸地と海は +3〜+8 km に解けて散らばりが 3〜7 km あるため、地表に合わせられた観測枠はありません。",
+  "caveats_en": [
+    "A cloud of two to three pixels is too small for this pair; the temperature of its coldest pixel gives the only height."
+  ],
+  "caveats_ja": [
+    "2〜3 画素の雲はこの組には小さすぎ、高さの手がかりは最も冷たい画素の温度だけです。"
+  ],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡した雲がありません。これらの観測枠に、ステレオで測れたはずの火口から離れていく噴煙がないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

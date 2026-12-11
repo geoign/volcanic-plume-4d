@@ -1,0 +1,598 @@
+# Explosive events of the project's survey inside the eruptions of gvp_eruptions.csv, with the best pair of imagers that this project can read today (class) and the best pair of all (best_of_all).
+eruption,event,volcano,onset_utc,reported_km,class,pair,zenith_deg,sigma_ir_km,best_of_all,list
+16577,ibu_20200516,Ibu,2020-05-16T09:20,13.7,account,,,,"Himawari-8 + INSAT-3DR (weak, 15 / 61, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+16577,dukono_20221114,Dukono,2022-11-14,10.7,account,,,,"Himawari-8 + INSAT-3DR (weak, 15 / 62, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+16577,ibu_20240602,Ibu,2024-06-02T01:46,8.3,weak,GK-2A + Himawari-9,2 / 15,2.20,"Himawari-9 + INSAT-3DR (weak, 15 / 61, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+16577,ibu_20250114,Ibu,2025-01-14T22:11,5.3,weak,GK-2A + Himawari-9,2 / 15,2.20,"Himawari-9 + INSAT-3DR (weak, 15 / 61, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+16577,dukono_20260507,Dukono,2026-05-07T22:41,11.1-12.8,weak,GK-2A + Himawari-9,2 / 15,2.20,"Himawari-9 + INSAT-3DR (weak, 15 / 62, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+13435,stromboli_20190703,Stromboli,2019-07-03T14:45,6.9-9.1,good,Meteosat-11 + Meteosat-8,48 / 53,0.86,,survey
+13435,stromboli_20190828,Stromboli,2019-08-28T10:17,3.7-6,good,Meteosat-11 + Meteosat-8,48 / 53,0.86,,survey
+13435,stromboli_20240711,Stromboli,2024-07-11T12:08,3-5,good,Meteosat-10 + Meteosat-9,48 / 55,0.80,,survey
+10119,kilauea_20180517,Kilauea,2018-05-17T14:15,9.1,account,,,,"GOES-15 + Himawari-8 (oblique, 32 / 74, 0.47 km; account (NOAA CLASS); open (AWS))",survey
+19594,sheveluch_20160918,Sheveluch,2016-09-18T18:54,10.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20161124,Sheveluch,2016-11-24T03:20,9.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20161126,Sheveluch,2016-11-26T10:50,9.8,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20161209,Sheveluch,2016-12-09T21:50,11,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170430,Sheveluch,2017-04-30T14:20,9.1-10,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170502,Sheveluch,2017-05-02T23:30,9.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170503,Sheveluch,2017-05-03T21:10,9.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170511,Sheveluch,2017-05-11T18:40,10-13.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170516,Sheveluch,2017-05-16T07:05,9-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170524,Sheveluch,2017-05-24T20:30,10-10.4,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170607,Sheveluch,2017-06-07T01:50,7-10.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170614,Sheveluch,2017-06-14T16:30,12-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170618,Sheveluch,2017-06-18T16:40,7-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170627,Sheveluch,2017-06-27T01:12,7-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170702,Sheveluch,2017-07-02T13:10,6-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170723,Sheveluch,2017-07-23T17:40,12-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170808,Sheveluch,2017-08-08T16:31,10-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20170911,Sheveluch,2017-09-11T18:10,9-10.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20171010,Sheveluch,2017-10-10T23:29,10-10.7,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20171204,Sheveluch,2017-12-04T21:00,10.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20180109,Sheveluch,2018-01-09T22:40,11-11.3,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20181226,Sheveluch,2018-12-26T20:09,10-11.6,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20181227,Sheveluch,2018-12-27T19:10,10.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20181228,Sheveluch,2018-12-28T17:11,9.4,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20181229,Sheveluch,2018-12-29T20:20,11-12.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20190106,Sheveluch,2019-01-06T04:22,11.6,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20190309,Sheveluch,2019-03-09T05:49,10.4-11.2,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20190324,Sheveluch,2019-03-24T23:55,5-9.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20190410,Sheveluch,2019-04-10T02:48,8-10.1,account,,,,"Himawari-8 + COMS (weak, 67 / 71, 2.67 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20190829,Sheveluch,2019-08-29T00:57,10-10.4,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20191001,Sheveluch,2019-10-01T23:40,9-9.4,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20191006,Sheveluch,2019-10-06T01:30,10-11.6,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20191011,Sheveluch,2019-10-11T12:30,9.1,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20191021,Sheveluch,2019-10-21T12:40,9.8,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20191103,Sheveluch,2019-11-03T05:00,10.1,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20191111,Sheveluch,2019-11-11T17:10,10.1,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20200408,Sheveluch,2020-04-08T19:10,10-11,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20220409,Sheveluch,2022-04-09T11:10,9.1,account,,,,"Himawari-8 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20230119,Sheveluch,2023-01-19T00:40,7-10,account,,,,"Himawari-9 + GK-2A (oblique, 67 / 71, 1.53 km; account (KMA); open (AWS))",survey
+19594,sheveluch_20230410,Sheveluch,2023-04-10,15-20,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,first inventory
+19594,sheveluch_20240817,Sheveluch,2024-08-17T11:45,8.5-9,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20240901,Sheveluch,2024-09-01T11:00,8-10.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20241107,Sheveluch,2024-11-07T09:20,11,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20250516,Sheveluch,2025-05-16T20:30,8.5-12.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260123,Sheveluch,2026-01-23T07:30,8.8-10,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260128,Sheveluch,2026-01-28T04:50,8-9.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260202,Sheveluch,2026-02-02T01:30,8.5-11,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260203,Sheveluch,2026-02-03T02:51,8.5-11.5,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260205a,Sheveluch,2026-02-05T00:40,8.5-9.8,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260205b,Sheveluch,2026-02-05T23:20,7.6-10,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260206,Sheveluch,2026-02-06T23:20,8.2-10.5,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260208,Sheveluch,2026-02-08T02:08,8.5-11.6,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260316,Sheveluch,2026-03-16T04:28,5.5-10.4,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260319,Sheveluch,2026-03-19T03:10,11-11.5,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260322,Sheveluch,2026-03-22T09:10,9.8,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260327,Sheveluch,2026-03-27T17:00,11.4-11.6,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260329,Sheveluch,2026-03-29T01:40,11,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260331,Sheveluch,2026-03-31T12:40,8.8-10.6,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260402,Sheveluch,2026-04-02T14:09,11-14.6,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260405,Sheveluch,2026-04-05T23:00,9.1-10.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260520,Sheveluch,2026-05-20T08:30,9.8,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260524,Sheveluch,2026-05-24T04:40,9.8-10,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260525,Sheveluch,2026-05-25T19:57,9.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260601,Sheveluch,2026-06-01T13:20,10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260606,Sheveluch,2026-06-06T08:00,12-12.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260608,Sheveluch,2026-06-08T04:44,10.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260629,Sheveluch,2026-06-29T16:00,10.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260702,Sheveluch,2026-07-02T09:10,10.7-11,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260703,Sheveluch,2026-07-03T20:05,10.7-11,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260705,Sheveluch,2026-07-05T07:16,12-12.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260707,Sheveluch,2026-07-07T00:32,11-12.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260709,Sheveluch,2026-07-09T21:41,11-12.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260714,Sheveluch,2026-07-14T05:30,10.5-11.9,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260717,Sheveluch,2026-07-17T19:40,8.8-10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260720,Sheveluch,2026-07-20T09:20,12.2,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260721,Sheveluch,2026-07-21T21:10,6-10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260722,Sheveluch,2026-07-22T20:45,7.3-9,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260723,Sheveluch,2026-07-23T18:00,8-9.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260724,Sheveluch,2026-07-24T19:30,8-10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260725,Sheveluch,2026-07-25T16:20,8.5-10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260726,Sheveluch,2026-07-26T20:14,8.5-10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260728,Sheveluch,2026-07-28T17:10,10.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260731,Sheveluch,2026-07-31T05:07,10-10.4,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260925,Sheveluch,2026-09-25T18:00,10.5-11.6,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20260927,Sheveluch,2026-09-27T09:30,11.6,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20261015,Sheveluch,2026-10-15T16:40,8.2-9,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20261029,Sheveluch,2026-10-29T03:58,10.7,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20261104,Sheveluch,2026-11-04T00:20,9.1,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+19594,sheveluch_20261204,Sheveluch,2026-12-04T03:53,11,oblique,Himawari-9 + GK-2A,67 / 71,1.53,,survey
+15139,bagana_20230707,Bagana,2023-07-07,16-18,oblique,Himawari-9 + GOES-18,18 / 76,0.44,"GK-2A + GOES-18 (oblique, 32 / 76, 0.41 km; open (AWS))",survey
+15139,bagana_20230714,Bagana,2023-07-14T21:30,16.4,oblique,Himawari-9 + GOES-18,18 / 76,0.44,"GK-2A + GOES-18 (oblique, 32 / 76, 0.41 km; open (AWS))",survey
+10733,fuego_20150901,Fuego,2015-09-01,4.9-6.1,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20151110,Fuego,2015-11-10,5.2-6.1,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20151129,Fuego,2015-11-29,4.9-5.8,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20151216,Fuego,2015-12-16,5.2-7.0,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160103,Fuego,2016-01-03,5.8-6.1,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160119,Fuego,2016-01-19,4.9-6.7,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160301,Fuego,2016-03-01,4.9-7.3,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160310,Fuego,2016-03-10,5.5,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160326,Fuego,2016-03-26,4.9-6.1,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160412,Fuego,2016-04-12T12:45,4.9-5.8,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160505,Fuego,2016-05-05T11:00,5.0,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160518,Fuego,2016-05-18T16:00,5.5,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160523,Fuego,2016-05-23,4.9-5.5,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160625,Fuego,2016-06-25,4.9-5.5,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160728,Fuego,2016-07-28,4.9-6.7,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160905,Fuego,2016-09-05,4.6-5.0,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20160927,Fuego,2016-09-27,4.8-5.2,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20161029,Fuego,2016-10-29,4.6-7.9,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20161121,Fuego,2016-11-21,4.5-5.6,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20161204,Fuego,2016-12-04T22:45,5.8-6.1,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20161221,Fuego,2016-12-21,5.2-5.5,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170125,Fuego,2017-01-25T19:45,4.9,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170225,Fuego,2017-02-25T03:30,4.5-7.6,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170401,Fuego,2017-04-01T21:15,6.4-9.1,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170505,Fuego,2017-05-05T13:15,12.2,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170807,Fuego,2017-08-07,4.6-4.9,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170819,Fuego,2017-08-19,4.6-4.9,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170913,Fuego,2017-09-13,4.6-5.0,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20170928,Fuego,2017-09-28,4.6-4.7,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20171004,Fuego,2017-10-04,4.9-5.2,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20171210,Fuego,2017-12-10,4.9-5.5,account,,,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))",survey
+10733,fuego_20180201,Fuego,2018-02-01,4.9-6.1,account,,,,"GOES-16 + GOES-15 (good, 25 / 53, 0.89 km; account (NOAA CLASS); open (AWS))",survey
+10733,fuego_20180603,Fuego,2018-06-03T17:30,15.2-19,account,,,,"GOES-16 + GOES-15 (good, 25 / 53, 0.89 km; account (NOAA CLASS); open (AWS))",survey
+10733,fuego_20181012,Fuego,2018-10-12,5.2,weak,GOES-17 + GOES-16,17 / 25,1.86,"GOES-16 + GOES-15 (good, 25 / 53, 0.89 km; account (NOAA CLASS); open (AWS))",survey
+10733,fuego_20181119,Fuego,2018-11-19T01:30,5.5-8.2,good,GOES-16 + GOES-17,25 / 55,0.49,,survey
+10733,fuego_20210923,Fuego,2021-09-23,4.9,good,GOES-16 + GOES-17,25 / 55,0.49,,survey
+10733,fuego_20220307,Fuego,2022-03-07T19:20,7.6,good,GOES-16 + GOES-17,25 / 55,0.49,,survey
+10733,fuego_20221023,Fuego,2022-10-23,5.2-6.1,good,GOES-16 + GOES-17,25 / 55,0.49,,survey
+10733,fuego_20221211,Fuego,2022-12-11T01:50,5.5-10.7,good,GOES-16 + GOES-17,25 / 55,0.49,,survey
+10733,fuego_20230504,Fuego,2023-05-04T11:20,5.2-7.6,good,GOES-16 + GOES-18,25 / 55,0.49,,survey
+10733,fuego_20250309,Fuego,2025-03-09T09:50,4.9-5.8,good,GOES-16 + GOES-18,25 / 55,0.49,,survey
+10733,fuego_20250605,Fuego,2025-06-05T13:50,5.5-6.4,good,GOES-19 + GOES-18,25 / 55,0.49,,survey
+10733,fuego_20260804,Fuego,2026-08-04T03:00,4.3-5.5,good,GOES-19 + GOES-18,25 / 55,0.49,,survey
+10733,fuego_20260814,Fuego,2026-08-14,4.6-5.5,good,GOES-19 + GOES-18,25 / 55,0.49,,survey
+14107,nyiragongo_20210522,Nyiragongo,2021-05-22T18:00,9.1-13.7,weak,Meteosat-8 + Meteosat-11,15 / 34,1.04,"Meteosat-11 + INSAT-3D (good, 34 / 60, 0.78 km; account (EUMETSAT); account (ISRO MOSDAC))",survey
+10556,popocatepetl_20151107,Popocatepetl,2015-11-07T19:49,9.1,account,,,,"GOES-13 + GOES-15 (good, 35 / 47, 0.98 km; account (NOAA CLASS))",survey
+10556,popocatepetl_20160329,Popocatepetl,2016-03-29T22:40,8.2-9.1,account,,,,"GOES-13 + GOES-15 (good, 35 / 47, 0.98 km; account (NOAA CLASS))",survey
+10556,popocatepetl_20160331,Popocatepetl,2016-03-31T21:30,9.8,account,,,,"GOES-13 + GOES-15 (good, 35 / 47, 0.98 km; account (NOAA CLASS))",survey
+10556,popocatepetl_20161125,Popocatepetl,2016-11-25T15:56,9.1-11.6,account,,,,"GOES-13 + GOES-15 (good, 35 / 47, 0.98 km; account (NOAA CLASS))",survey
+10556,popocatepetl_20161129,Popocatepetl,2016-11-29,7.3-9.8,account,,,,"GOES-13 + GOES-15 (good, 35 / 47, 0.98 km; account (NOAA CLASS))",survey
+10556,popocatepetl_20171007,Popocatepetl,2017-10-07T16:25,9.1,account,,,,"GOES-13 + GOES-15 (good, 35 / 47, 0.98 km; account (NOAA CLASS))",survey
+10556,popocatepetl_20180130,Popocatepetl,2018-01-30T22:20,9.1-10.4,account,,,,"GOES-16 + GOES-15 (good, 35 / 47, 0.83 km; account (NOAA CLASS); open (AWS))",survey
+10556,popocatepetl_20180731,Popocatepetl,2018-07-31T08:30,6.7-9.8,account,,,,"GOES-16 + GOES-15 (good, 35 / 47, 0.83 km; account (NOAA CLASS); open (AWS))",survey
+10556,popocatepetl_20180919,Popocatepetl,2018-09-19,6.7-9.1,good,GOES-17 + GOES-16,25 / 35,1.78,"GOES-16 + GOES-15 (good, 35 / 47, 0.83 km; account (NOAA CLASS); open (AWS))",survey
+10556,popocatepetl_20181208,Popocatepetl,2018-12-08T05:42,10.7,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190123,Popocatepetl,2019-01-23T03:05,9.1,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190316,Popocatepetl,2019-03-16T08:55,8.5-11.6,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190603,Popocatepetl,2019-06-03T14:26,9.8-11.3,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190614,Popocatepetl,2019-06-14T15:45,9.8,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190617a,Popocatepetl,2019-06-17T12:56,9.8-10.7,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190617b,Popocatepetl,2019-06-17T17:36,8.5-12.8,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20190720,Popocatepetl,2019-07-20T18:56,7.0-9.8,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20200109,Popocatepetl,2020-01-09T12:26,8.2-11.3,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20200215,Popocatepetl,2020-02-15T04:32,7.6-9.1,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20200223,Popocatepetl,2020-02-23T06:50,9.1,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20200309,Popocatepetl,2020-03-09,6.1-9.1,good,GOES-16 + GOES-17,35 / 49,0.48,,survey
+10556,popocatepetl_20230305,Popocatepetl,2023-03-05,8.5-9.4,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20230408,Popocatepetl,2023-04-08T21:41,9.1,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20230410,Popocatepetl,2023-04-10T12:30,7.3-9.8,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20230520,Popocatepetl,2023-05-20T20:53,8.2-11.0,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20230827,Popocatepetl,2023-08-27T14:51,9.1,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20230901,Popocatepetl,2023-09-01T19:31,9.1,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20240227,Popocatepetl,2024-02-27T18:56,8.5-9.1,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+10556,popocatepetl_20241025,Popocatepetl,2024-10-25T16:31,7.3-9.8,good,GOES-16 + GOES-18,35 / 49,0.48,,survey
+22215,tungurahua_20150825,Tungurahua,2015-08-25,9.1,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+22215,tungurahua_20151004,Tungurahua,2015-10-04T16:28,9.1,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+22215,tungurahua_20151110,Tungurahua,2015-11-10T21:14,9.1,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+22215,tungurahua_20160226,Tungurahua,2016-02-26T17:02,11.3-13.4,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+22215,tungurahua_20160305,Tungurahua,2016-03-05,9.1,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+22215,tungurahua_20160308,Tungurahua,2016-03-08T13:00,11.0,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+20759,colima_20161215,Colima,2016-12-15T00:00,7.6-9.1,account,,,,"GOES-13 + GOES-15 (good, 40 / 42, 0.98 km; account (NOAA CLASS))",survey
+20759,colima_20170123,Colima,2017-01-23T21:48,10.7,account,,,,"GOES-13 + GOES-15 (good, 40 / 42, 0.98 km; account (NOAA CLASS))",survey
+20759,colima_20170127,Colima,2017-01-27T04:00,7.9-9.1,account,,,,"GOES-13 + GOES-15 (good, 40 / 42, 0.98 km; account (NOAA CLASS))",survey
+20841,etna_20151204a,Etna,2015-12-04T09:10,9-13.4,weak,Meteosat-9 + Meteosat-10,44 / 46,3.45,"Meteosat-10 + Meteosat-7 (good, 46 / 62, 1.09 km; account (EUMETSAT))",survey
+20841,etna_20151204b,Etna,2015-12-04T20:30,12.5,weak,Meteosat-9 + Meteosat-10,44 / 46,3.45,"Meteosat-10 + Meteosat-7 (good, 46 / 62, 1.09 km; account (EUMETSAT))",survey
+20841,etna_20151205,Etna,2015-12-05T14:50,12.5,weak,Meteosat-9 + Meteosat-10,44 / 46,3.45,"Meteosat-10 + Meteosat-7 (good, 46 / 62, 1.09 km; account (EUMETSAT))",survey
+20841,etna_20160519,Etna,2016-05-19,11,weak,Meteosat-9 + Meteosat-10,44 / 46,3.45,"Meteosat-10 + Meteosat-7 (good, 46 / 62, 1.09 km; account (EUMETSAT))",survey
+20841,etna_20160521,Etna,2016-05-21T03:15,6.1-9.1,weak,Meteosat-9 + Meteosat-10,44 / 46,3.45,"Meteosat-10 + Meteosat-7 (good, 46 / 62, 1.09 km; account (EUMETSAT))",survey
+20841,etna_20201221,Etna,2020-12-21T09:11,7.6-11.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210217,Etna,2021-02-17T22:32,9.1-9.2,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210219,Etna,2021-02-19T08:16,10.1-11,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210220,Etna,2021-02-20T21:32,6.1-11.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210222,Etna,2021-02-22T21:17,9.1-11.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210223,Etna,2021-02-23T03:52,6.7-11.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210224,Etna,2021-02-24T18:56,9.1-11.2,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210228,Etna,2021-02-28T07:31,10.1-12.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210302,Etna,2021-03-02T11:23,8.9-10.7,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210304,Etna,2021-03-04T07:11,11-11.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210307,Etna,2021-03-07T04:10,10.7-11.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210309,Etna,2021-03-09T23:55,9.1,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210312,Etna,2021-03-12T07:35,9.1-10.8,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210319,Etna,2021-03-19T08:18,6.1-10.1,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210331,Etna,2021-03-31T19:30,6.9-9.1,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210619,Etna,2021-06-19T18:47,8.2-10.3,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210620,Etna,2021-06-20T22:40,6.1-10.2,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210622,Etna,2021-06-22T02:30,6.1-10.8,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210623a,Etna,2021-06-23T02:44,6.1-10.9,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210623b,Etna,2021-06-23T18:00,9.1-11.1,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210624,Etna,2021-06-24T09:45,9.1-11.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210625a,Etna,2021-06-25T00:38,6.1-9,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210625b,Etna,2021-06-25T18:40,9.1-9.2,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210626,Etna,2021-06-26T16:00,5.5-11.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210627,Etna,2021-06-27T08:53,9.1-10.1,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210628,Etna,2021-06-28T14:25,9.1-11.5,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210706,Etna,2021-07-06T22:16,6.1-8.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210708,Etna,2021-07-08T20:35,6.1-10.7,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210714,Etna,2021-07-14T10:45,9.1-10.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210720,Etna,2021-07-20T05:10,6.1-10.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210731,Etna,2021-07-31T19:44,9.1-9.6,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210809,Etna,2021-08-09T02:07,5.5-9.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210829,Etna,2021-08-29T16:24,8-9.1,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20210921,Etna,2021-09-21T07:21,9.1-10.4,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20211023,Etna,2021-10-23T08:20,9.1-13,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20220210,Etna,2022-02-10T18:40,9.8-11.5,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20841,etna_20220221,Etna,2022-02-21T11:11,9.1-11.8,good,Meteosat-11 + Meteosat-8,46 / 52,0.87,,survey
+20818,sinabung_20180219,Sinabung,2018-02-19,16-17,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,first inventory
+20818,sinabung_20180406,Sinabung,2018-04-06T09:11,15.2,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+20908,zhupanovsky_20150712,Zhupanovsky,2015-07-12T06:40,8-10.4,account,,,,"Himawari-8 + COMS (weak, 64 / 67, 2.67 km; account (KMA); open (AWS))",survey
+20956,manam_20150731,Manam,2015-07-31,20,account,,,,"Himawari-8 + Elektro-L N1 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",first inventory
+20956,manam_20170504,Manam,2017-05-04,12.5,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+20956,manam_20170526,Manam,2017-05-26,12.2,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+21088,cotopaxi_20150814,Cotopaxi,2015-08-14T09:30,12.2-15.2,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+21088,cotopaxi_20150822,Cotopaxi,2015-08-22,9.1,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+21088,cotopaxi_20150902,Cotopaxi,2015-09-02T19:14,11.9,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+21088,cotopaxi_20151020,Cotopaxi,2015-10-20T02:15,10.7,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+21088,cotopaxi_20151026,Cotopaxi,2015-10-26,9.1,account,,,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))",survey
+21095,klyuchevskoy_20160424,Klyuchevskoy,2016-04-24T02:28,9,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20160707,Klyuchevskoy,2016-07-07T03:10,7.5-10.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20160719,Klyuchevskoy,2016-07-19T01:41,9.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20160906,Klyuchevskoy,2016-09-06T20:30,7.5-11.3,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20160908,Klyuchevskoy,2016-09-08T05:00,6-9.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20161017,Klyuchevskoy,2016-10-17T01:30,9.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20170302,Klyuchevskoy,2017-03-02T01:42,9.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+21095,klyuchevskoy_20180514,Klyuchevskoy,2018-05-14T15:30,10.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+22514,zhupanovsky_20151130,Zhupanovsky,2015-11-30T03:47,9.1,account,,,,"Himawari-8 + COMS (weak, 64 / 67, 2.67 km; account (KMA); open (AWS))",survey
+22514,zhupanovsky_20160124,Zhupanovsky,2016-01-24T00:22,8-9.1,account,,,,"Himawari-8 + COMS (weak, 64 / 67, 2.67 km; account (KMA); open (AWS))",survey
+22514,zhupanovsky_20160212,Zhupanovsky,2016-02-12T20:22,10-10.4,account,,,,"Himawari-8 + COMS (weak, 64 / 67, 2.67 km; account (KMA); open (AWS))",survey
+22105,soputan_20160104,Soputan,2016-01-04T22:38,8.3-12.8,account,,,,"Himawari-8 + Meteosat-7 (oblique, 19 / 76, 1.07 km; account (EUMETSAT); open (AWS))",survey
+22174,asosan_20161007,Asosan,2016-10-07T16:46,11-11.9,account,,,,"Himawari-8 + INSAT-3D (weak, 40 / 64, 0.91 km; account (ISRO MOSDAC); open (AWS))",survey
+22171,ulawun_20161011,Ulawun,2016-10-11,,account,,,,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22158,sabancaya_20161107,Sabancaya,2016-11-07T01:40,9.0,account,,,,"GOES-13 + GOES-15 (oblique, 19 / 73, 0.99 km; account (NOAA CLASS))",survey
+22158,sabancaya_20161113,Sabancaya,2016-11-13T14:12,9.0,account,,,,"GOES-13 + GOES-15 (oblique, 19 / 73, 0.99 km; account (NOAA CLASS))",survey
+22158,sabancaya_20161124,Sabancaya,2016-11-24T10:33,10.0-10.3,account,,,,"GOES-13 + GOES-15 (oblique, 19 / 73, 0.99 km; account (NOAA CLASS))",survey
+22158,sabancaya_20161226,Sabancaya,2016-12-26,10.5,account,,,,"GOES-13 + GOES-15 (oblique, 19 / 73, 0.99 km; account (NOAA CLASS))",survey
+22158,sabancaya_20190702,Sabancaya,2019-07-02T14:10,9.1,oblique,GOES-16 + GOES-17,19 / 75,0.49,"GOES-16 + GOES-15 (good, 19 / 65, 1.02 km; account (NOAA CLASS); open (AWS))",survey
+22158,sabancaya_20190805,Sabancaya,2019-08-05,9.4,oblique,GOES-16 + GOES-17,19 / 75,0.49,"GOES-16 + GOES-15 (good, 19 / 65, 1.02 km; account (NOAA CLASS); open (AWS))",survey
+22496,bezymianny_20170309,Bezymianny,2017-03-09T03:00,8-10.1,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+22496,bezymianny_20170616,Bezymianny,2017-06-16T04:53,12-12.2,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+22496,bezymianny_20171220,Bezymianny,2017-12-20T03:45,15-15.2,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+22496,bezymianny_20190120,Bezymianny,2019-01-20T16:10,10.1-11,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+22496,bezymianny_20190315,Bezymianny,2019-03-15T17:11,15-15.2,account,,,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))",survey
+22496,bezymianny_20201021,Bezymianny,2020-10-21T20:22,9-9.4,account,,,,"Himawari-8 + GK-2A (good, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22182,bogoslof_20161219,Bogoslof,2016-12-19T15:14,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161221,Bogoslof,2016-12-21T00:38,11,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161222a,Bogoslof,2016-12-22T01:22,10.7,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161222b,Bogoslof,2016-12-22T11:41,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161223,Bogoslof,2016-12-23T18:33,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161226,Bogoslof,2016-12-26T23:22,<9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161229,Bogoslof,2016-12-29T03:29,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161230,Bogoslof,2016-12-30T08:35,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20161231,Bogoslof,2016-12-31T07:25,6.1,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170102,Bogoslof,2017-01-02T22:56,<9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170104,Bogoslof,2017-01-04T06:19,7.6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170105,Bogoslof,2017-01-05T22:30,8.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170109,Bogoslof,2017-01-09T07:26,10.7,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170112a,Bogoslof,2017-01-12T20:23,10.7,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170112b,Bogoslof,2017-01-12T21:31,5.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170115,Bogoslof,2017-01-15T06:40,4.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170117a,Bogoslof,2017-01-17T14:30,<3,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170117b,Bogoslof,2017-01-17T16:40,4.6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170118,Bogoslof,2017-01-18T22:19,4.6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170120,Bogoslof,2017-01-20T22:18,9.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170122,Bogoslof,2017-01-22T23:00,10,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170124,Bogoslof,2017-01-24T13:51,9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170126,Bogoslof,2017-01-26T16:05,8,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170127,Bogoslof,2017-01-27T17:25,9.8,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170131,Bogoslof,2017-01-31T05:18,7,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170203,Bogoslof,2017-02-03T14:00,7,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170204,Bogoslof,2017-02-04T01:50,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170213,Bogoslof,2017-02-13T16:24,6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170217,Bogoslof,2017-02-17T19:05,<3,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170218a,Bogoslof,2017-02-18T00:34,11,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170218b,Bogoslof,2017-02-18T14:00,7.6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170220,Bogoslof,2017-02-20T02:08,7.6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170308,Bogoslof,2017-03-08T07:37,10.7,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170313,Bogoslof,2017-03-13T11:31,5.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170517,Bogoslof,2017-05-17T06:29,11,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170528,Bogoslof,2017-05-28T22:16,13,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170601,Bogoslof,2017-06-01T02:44,7.3,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170605a,Bogoslof,2017-06-05T15:50,6.1,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170605b,Bogoslof,2017-06-05T20:29,1.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170606,Bogoslof,2017-06-06T13:59,1.8,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170607,Bogoslof,2017-06-07T14:28,3,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170608,Bogoslof,2017-06-08T05:28,<3,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170609,Bogoslof,2017-06-09T00:58,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170610,Bogoslof,2017-06-10T10:48,10.4,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170613a,Bogoslof,2017-06-13T01:44,7.6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170613b,Bogoslof,2017-06-13T16:15,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170624a,Bogoslof,2017-06-24T00:49,10,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170624b,Bogoslof,2017-06-24T03:19,9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170627a,Bogoslof,2017-06-27T00:44,7.2,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170627b,Bogoslof,2017-06-27T11:17,9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170630,Bogoslof,2017-06-30T01:34,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170702,Bogoslof,2017-07-02T20:47,10,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170705a,Bogoslof,2017-07-05T00:51,9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170705b,Bogoslof,2017-07-05T03:05,9.8,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170708,Bogoslof,2017-07-08T18:15,9,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170710a,Bogoslof,2017-07-10T07:46,6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170710b,Bogoslof,2017-07-10T17:59,<2.1,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170711,Bogoslof,2017-07-11T01:07,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170807,Bogoslof,2017-08-07T17:39,11.3,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170814,Bogoslof,2017-08-14T16:49,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170822,Bogoslof,2017-08-22T12:06,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170827a,Bogoslof,2017-08-27T00:28,8.2,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170827b,Bogoslof,2017-08-27T23:08,8,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170828a,Bogoslof,2017-08-28T11:22,,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170828b,Bogoslof,2017-08-28T19:17,8.5,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22182,bogoslof_20170830,Bogoslof,2017-08-30T12:30,6,account,,,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))",survey
+22230,karymsky_20170727,Karymsky,2017-07-27T01:05,10.1,account,,,,"Himawari-8 + COMS (weak, 64 / 68, 2.67 km; account (KMA); open (AWS))",survey
+22225,ulawun_20170611,Ulawun,2017-06-11,,account,,,,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22240,ambae_20180331,Ambae (Aoba; Manaro Voui),2018-03-31,13.7,account,,,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))",survey
+22240,ambae_20180405,Ambae,2018-04-05,14-16,account,,,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))",first inventory
+22240,ambae_20180411,Ambae (Aoba; Manaro Voui),2018-04-11,4.9-9.1,account,,,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))",survey
+22240,ambae_20180716,Ambae (Aoba; Manaro Voui),2018-07-16T03:30,6-9.1,account,,,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))",survey
+22240,ambae_20180727,Ambae,2018-07-27,17,account,,,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))",first inventory
+22240,ambae_20180901,Ambae (Aoba; Manaro Voui),2018-09-01,10.7,account,,,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))",survey
+22239,tinakula_20171020,Tinakula,2017-10-20,14-16,account,,,,"Himawari-8 + GOES-15 (good, 32 / 68, 0.79 km; account (NOAA CLASS); open (AWS))",first inventory
+22241,agung_20171125,Agung,2017-11-25T09:30,9.1,account,,,,"Himawari-8 + INSAT-3DR (weak, 31 / 49, 0.80 km; account (ISRO MOSDAC); open (AWS))",survey
+22241,agung_20190531,Agung,2019-05-31T03:42,9.1,account,,,,"Himawari-8 + INSAT-3DR (weak, 31 / 49, 0.80 km; account (ISRO MOSDAC); open (AWS))",survey
+22241,agung_20190612,Agung,2019-06-12T17:40,9.1,account,,,,"Himawari-8 + INSAT-3DR (weak, 31 / 49, 0.80 km; account (ISRO MOSDAC); open (AWS))",survey
+22250,mayon_20180122,Mayon,2018-01-22T05:01,7.6-11.0,account,,,,"Himawari-8 + INSAT-3DR (weak, 25 / 58, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22257,kirishimayama_20180306,Kirishimayama (Shinmoedake),2018-03-06T05:27,5.9-6.1,account,,,,"Himawari-8 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22257,kirishimayama_20180404,Kirishimayama (Shinmoedake),2018-04-04T18:31,6.4-10.1,account,,,,"Himawari-8 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22257,kirishimayama_20180514,Kirishimayama (Shinmoedake),2018-05-14T05:44,4.7-7.6,account,,,,"Himawari-8 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22257,kirishimayama_20180622,Kirishimayama (Shinmoedake),2018-06-22T00:09,4-4.3,account,,,,"Himawari-8 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22264,merapi_20180511,Merapi,2018-05-11T00:40,15,oblique,Himawari-8 + Meteosat-8,36 / 78,0.61,,survey
+22264,merapi_20180523,Merapi,2018-05-23T19:56,9.0,oblique,Himawari-8 + Meteosat-8,36 / 78,0.61,,survey
+22264,merapi_20180601,Merapi,2018-06-01T01:20,9.0-11.6,oblique,Himawari-8 + Meteosat-8,36 / 78,0.61,,survey
+22264,merapi_20200302,Merapi,2020-03-02T22:22,9.0-10.7,oblique,Himawari-8 + Meteosat-8,36 / 78,0.61,,survey
+22264,merapi_20200621,Merapi,2020-06-21T02:13,9.0,oblique,Himawari-8 + Meteosat-8,36 / 78,0.61,,survey
+22285,ulawun_20180608,Ulawun,2018-06-08,,account,,,,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22578,manam_20180824,Manam,2018-08-24T20:00,15-15.2,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20181005,Manam,2018-10-05T12:48,10.4,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20181129,Manam,2018-11-29T17:30,13.7,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20181208,Manam,2018-12-08T03:00,13.7-15.2,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20190107,Manam,2019-01-07T21:00,15.2-16.7,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20190111,Manam,2019-01-11T04:25,15.2,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20190124,Manam,2019-01-24T16:00,16.7,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20190627,Manam,2019-06-27T15:00,12.2-15.2,account,,,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20211019,Manam,2021-10-19T22:30,15.2,account,,,,"Himawari-8 + Elektro-L N3 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20211221,Manam,2021-12-21T14:30,10.7,account,,,,"Himawari-8 + Elektro-L N3 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20220308,Manam,2022-03-08T09:50,15.2,account,,,,"Himawari-8 + Elektro-L N3 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20220417,Manam,2022-04-17T16:20,13.7,account,,,,"Himawari-8 + Elektro-L N3 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22578,manam_20221114,Manam,2022-11-14,10.7,account,,,,"Himawari-8 + Elektro-L N3 (oblique, 7 / 78, 0.95 km; closed; open (AWS))",survey
+22275,anakkrakatau_20181222,Anak Krakatau,2018-12-22,16-18,oblique,Himawari-8 + Meteosat-8,41 / 72,0.56,,first inventory
+22275,anakkrakatau_20190102,Anak Krakatau,2019-01-02,15.2,oblique,Himawari-8 + Meteosat-8,41 / 72,0.56,,survey
+22275,anakkrakatau_20200410,Anak Krakatau,2020-04-10T14:58,14.3,oblique,Himawari-8 + Meteosat-8,41 / 72,0.56,,survey
+22286,ulawun_20180921,Ulawun,2018-09-21,,account,,,,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22293,soputan_20181003,Soputan,2018-10-03T00:47,5.8-7.8,account,,,,"Himawari-8 + INSAT-3DR (weak, 19 / 58, 0.86 km; account (ISRO MOSDAC); open (AWS))",survey
+22293,soputan_20181215,Soputan,2018-12-15T17:02,8.8-9.3,account,,,,"Himawari-8 + INSAT-3DR (weak, 19 / 58, 0.86 km; account (ISRO MOSDAC); open (AWS))",survey
+22296,kuchinoerabujima_20181218,Kuchinoerabujima,2018-12-18T07:37,4.9-5,account,,,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+22296,kuchinoerabujima_20190117,Kuchinoerabujima,2019-01-17T00:19,6.4-6.6,account,,,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+22296,kuchinoerabujima_20190129,Kuchinoerabujima,2019-01-29T08:13,4.6-4.9,account,,,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+22616,semeru_20200516,Semeru,2020-05-16T12:25,14,limb,Himawari-8 + Meteosat-8,34 / 80,0.63,"Himawari-8 + INSAT-3DR (weak, 34 / 46, 0.78 km; account (ISRO MOSDAC); open (AWS))",survey
+22616,semeru_20201130,Semeru,2020-11-30T18:23,6.1,limb,Himawari-8 + Meteosat-8,34 / 80,0.63,"Himawari-8 + INSAT-3DR (weak, 34 / 46, 0.78 km; account (ISRO MOSDAC); open (AWS))",survey
+22616,semeru_20210116,Semeru,2021-01-16T10:24,5.5-5.7,limb,Himawari-8 + Meteosat-8,34 / 80,0.63,"Himawari-8 + INSAT-3DR (weak, 34 / 46, 0.78 km; account (ISRO MOSDAC); open (AWS))",survey
+22616,semeru_20211204,Semeru,2021-12-04,15,limb,Himawari-8 + Meteosat-8,34 / 80,0.63,"Himawari-8 + INSAT-3DR (weak, 34 / 46, 0.78 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22616,semeru_20221204,Semeru,2022-12-04,15,oblique,Himawari-8 + Meteosat-9,34 / 76,0.61,,first inventory
+22616,semeru_20251119,Semeru,2025-11-19T08:00,16.5-17.9,oblique,Himawari-8 + Meteosat-9,34 / 76,0.61,,survey
+22616,semeru_20260213,Semeru,2026-02-13T22:54,5.7,oblique,Himawari-9 + Meteosat-9,34 / 76,0.61,,survey
+22312,sangay_20200920,Sangay,2020-09-20T09:20,12.2-15.2,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20201007,Sangay,2020-10-07,10.7,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210306,Sangay,2021-03-06T03:00,10.7-12.2,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210311,Sangay,2021-03-11T08:15,12.5-13.7,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210316,Sangay,2021-03-16,9.1,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210413,Sangay,2021-04-13T00:30,12.2,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210418,Sangay,2021-04-18T16:10,10.7,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210428,Sangay,2021-04-28,9.8,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210429,Sangay,2021-04-29,9.8,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210507,Sangay,2021-05-07T15:00,10.7,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210516,Sangay,2021-05-16T09:40,11.3-12.2,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210520,Sangay,2021-05-20,9.4,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210522,Sangay,2021-05-22,9.1,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210525,Sangay,2021-05-25T04:00,9.8,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210709,Sangay,2021-07-09T23:15,11.0,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20210719,Sangay,2021-07-19T07:40,10.7,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20211202,Sangay,2021-12-02T09:02,13.7-15.2,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20220208,Sangay,2022-02-08T08:30,9.1,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20220322,Sangay,2022-03-22,11.6,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20221104,Sangay,2022-11-04T11:30,9.8-12.8,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22312,sangay_20230418,Sangay,2023-04-18,9.1,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20230421a,Sangay,2023-04-21T03:00,14.3,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20230421b,Sangay,2023-04-21T16:50,10.1-13.1,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20230422,Sangay,2023-04-22T14:40,12.2-13.1,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20230423,Sangay,2023-04-23,13.1,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20230529,Sangay,2023-05-29T11:15,12.2,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20231111,Sangay,2023-11-11,9.1,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20240106,Sangay,2024-01-06T19:50,12.2-14.0,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20240429,Sangay,2024-04-29T12:18,12.2,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22312,sangay_20250423,Sangay,2025-04-23,9.1,good,GOES-19 + GOES-18,4 / 67,0.49,,survey
+22310,klyuchevskoy_20200413,Klyuchevskoy,2020-04-13T01:35,7-9.1,account,,,,"Himawari-8 + GK-2A (oblique, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22310,klyuchevskoy_20200526,Klyuchevskoy,2020-05-26T03:59,12.2,account,,,,"Himawari-8 + GK-2A (oblique, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22310,klyuchevskoy_20201203,Klyuchevskoy,2020-12-03T00:30,6-9.1,account,,,,"Himawari-8 + GK-2A (oblique, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22310,klyuchevskoy_20210124,Klyuchevskoy,2021-01-24T03:20,7.5-10.4,account,,,,"Himawari-8 + GK-2A (oblique, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22310,klyuchevskoy_20210205,Klyuchevskoy,2021-02-05T06:05,9.1,account,,,,"Himawari-8 + GK-2A (oblique, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22316,sinabung_20190524,Sinabung,2019-05-24T19:53,15,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+22316,sinabung_20190609,Sinabung,2019-06-09T09:28,9.5-16.8,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+22321,raikoke_20190621,Raikoke,2019-06-21,13-17,account,,,,"Himawari-8 + FY-4A (oblique, 57 / 72, 1.23 km; account (CMA NSMC); open (AWS))",first inventory
+22324,ubinas_20190719,Ubinas,2019-07-19T07:28,12.1-12.2,oblique,GOES-16 + GOES-17,20 / 76,0.49,"GOES-16 + GOES-15 (good, 20 / 67, 1.02 km; account (NOAA CLASS); open (AWS))",survey
+22324,ubinas_20190723,Ubinas,2019-07-23T04:34,9.3,oblique,GOES-16 + GOES-17,20 / 76,0.49,"GOES-16 + GOES-15 (good, 20 / 67, 1.02 km; account (NOAA CLASS); open (AWS))",survey
+22319,ulawun_20190626,Ulawun,2019-06-26,19-22,limb,Himawari-8 + GOES-17,14 / 80,0.45,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22319,ulawun_20190803,Ulawun,2019-08-03,19,limb,Himawari-8 + GOES-17,14 / 80,0.45,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22319,ulawun_20190930,Ulawun,2019-09-30,6.1,limb,Himawari-8 + GOES-17,14 / 80,0.45,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22330,shishaldin_20191212,Shishaldin,2019-12-12T16:10,6.1-7.6,limb,GOES-17 + Himawari-8,67 / 79,0.40,"GOES-17 + GOES-15 (weak, 67 / 70, 3.56 km; account (NOAA CLASS); open (AWS))",survey
+22330,shishaldin_20200103,Shishaldin,2020-01-03,6.1-7.3,limb,GOES-17 + Himawari-8,67 / 79,0.40,"GOES-17 + GOES-15 (weak, 67 / 70, 3.56 km; account (NOAA CLASS); open (AWS))",survey
+22330,shishaldin_20200107,Shishaldin,2020-01-07T14:00,7.0-8.2,limb,GOES-17 + Himawari-8,67 / 79,0.40,"GOES-17 + GOES-15 (weak, 67 / 70, 3.56 km; account (NOAA CLASS); open (AWS))",survey
+22330,shishaldin_20200119,Shishaldin,2020-01-19T09:30,6.1,limb,GOES-17 + Himawari-8,67 / 79,0.40,"GOES-17 + GOES-15 (weak, 67 / 70, 3.56 km; account (NOAA CLASS); open (AWS))",survey
+22345,kuchinoerabujima_20200111,Kuchinoerabujima,2020-01-11T06:05,2.7-3,account,,,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+22345,kuchinoerabujima_20200202,Kuchinoerabujima,2020-02-02T20:31,7.6-7.9,account,,,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))",survey
+22344,taal_20200112,Taal,2020-01-12,15-17,account,,,,"Himawari-8 + INSAT-3DR (weak, 28 / 56, 0.83 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22360,karymsky_20211103,Karymsky,2021-11-03T07:30,7.9-9.5,account,,,,"Himawari-8 + GK-2A (good, 64 / 68, 1.54 km; account (KMA); open (AWS))",survey
+22360,karymsky_20220419,Karymsky,2022-04-19T20:10,8.5-10,account,,,,"Himawari-8 + GK-2A (good, 64 / 68, 1.54 km; account (KMA); open (AWS))",survey
+22360,karymsky_20220428,Karymsky,2022-04-28T02:10,10.1,account,,,,"Himawari-8 + GK-2A (good, 64 / 68, 1.54 km; account (KMA); open (AWS))",survey
+22360,karymsky_20220713,Karymsky,2022-07-13T11:00,8.5-12.2,account,,,,"Himawari-8 + GK-2A (good, 64 / 68, 1.54 km; account (KMA); open (AWS))",survey
+22360,karymsky_20220801,Karymsky,2022-08-01T21:43,5.5-9.1,account,,,,"Himawari-8 + GK-2A (good, 64 / 68, 1.54 km; account (KMA); open (AWS))",survey
+22365,sinabung_20200810,Sinabung,2020-08-10T03:16,7.5-9.8,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+22365,sinabung_20210301,Sinabung,2021-03-01T23:42,12.2,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+22365,sinabung_20210513,Sinabung,2021-05-13,10.7-12.2,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+22365,sinabung_20210606,Sinabung,2021-06-06T16:35,9.1,good,Himawari-8 + Meteosat-8,49 / 65,0.51,,survey
+22380,kilauea_20201221,Kilauea,2020-12-21T07:30,9.1,oblique,GOES-17 + Himawari-8,31 / 74,0.43,,survey
+22385,soufrierestvincent_20210409a,Soufriere St. Vincent,2021-04-09T12:36,13.0-22.4,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210409b,Soufriere St. Vincent,2021-04-09T18:59,14.3-15.9,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410a,Soufriere St. Vincent,2021-04-10T06:37,10.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410b,Soufriere St. Vincent,2021-04-10T07:24,14.0-20.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410c,Soufriere St. Vincent,2021-04-10T09:35,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410d,Soufriere St. Vincent,2021-04-10T10:47,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410e,Soufriere St. Vincent,2021-04-10T12:02,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410f,Soufriere St. Vincent,2021-04-10T12:54,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410g,Soufriere St. Vincent,2021-04-10T14:27,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410h,Soufriere St. Vincent,2021-04-10T16:20,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410i,Soufriere St. Vincent,2021-04-10T18:50,15.2-19.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410j,Soufriere St. Vincent,2021-04-10T21:20,16.0-18.6,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210410k,Soufriere St. Vincent,2021-04-10T23:02,16.2-18.4,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411a,Soufriere St. Vincent,2021-04-11T00:51,16.1-17.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411b,Soufriere St. Vincent,2021-04-11T02:44,16.1-17.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411c,Soufriere St. Vincent,2021-04-11T04:59,15.7-18.7,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411d,Soufriere St. Vincent,2021-04-11T07:55,14.8-19.5,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411e,Soufriere St. Vincent,2021-04-11T10:36,14.9-19.5,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411f,Soufriere St. Vincent,2021-04-11T13:24,14.5-19.9,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411g,Soufriere St. Vincent,2021-04-11T18:20,13.6-20.5,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210411h,Soufriere St. Vincent,2021-04-11T20:22,14.0-20.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210412a,Soufriere St. Vincent,2021-04-12T00:39,14.0-20.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210412b,Soufriere St. Vincent,2021-04-12T07:59,14.3-20.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210412c,Soufriere St. Vincent,2021-04-12T20:53,12.2-25.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210413,Soufriere St. Vincent,2021-04-13T10:23,14.0-19.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210414a,Soufriere St. Vincent,2021-04-14T02:27,13.5-20.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210414b,Soufriere St. Vincent,2021-04-14T15:31,13.0-20.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210416,Soufriere St. Vincent,2021-04-16T10:16,5.2,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210418,Soufriere St. Vincent,2021-04-18T20:49,5.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22385,soufrierestvincent_20210422,Soufriere St. Vincent,2021-04-22T15:09,5.0,oblique,GOES-16 + Meteosat-11,23 / 70,0.65,,survey
+22394,sancristobal_20210319,San Cristobal,2021-03-19T23:10,12.2,good,GOES-16 + GOES-17,20 / 59,0.49,,survey
+22381,merapi_20210127,Merapi,2021-01-27T06:40,12.2,oblique,Himawari-8 + Meteosat-8,36 / 78,0.61,,survey
+22381,merapi_20230311,Merapi,2023-03-11T05:12,6.0-6.1,oblique,Himawari-9 + Meteosat-9,36 / 74,0.59,,survey
+22426,anakkrakatau_20220424,Anak Krakatau,2022-04-24,3.1-6.1,oblique,Himawari-8 + Meteosat-8,41 / 72,0.56,,survey
+22414,ulawun_20210709,Ulawun,2021-07-09,,limb,Himawari-8 + GOES-17,14 / 80,0.45,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22408,fukutokuokanoba_20210813,Fukutoku-Oka-no-Ba,2021-08-13,16-19,account,,,,"Himawari-8 + INSAT-3D (oblique, 28 / 71, 0.97 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22417,lapalma_20210919,La Palma,2021-09-19T14:10,4.6-6.5,good,Meteosat-10 + GOES-16,45 / 70,0.44,,survey
+22417,lapalma_20210928,La Palma,2021-09-28,5-6.1,good,Meteosat-10 + GOES-16,45 / 70,0.44,,survey
+22417,lapalma_20211213,La Palma,2021-12-13,7-8.5,good,Meteosat-10 + GOES-16,45 / 70,0.44,,survey
+22429,hungatongahungahaapai_20211220,Hunga Tonga-Hunga Ha'apai,2021-12-20,12.2-18,good,GOES-17 + Himawari-8,49 / 55,0.39,"GOES-17 + GK-2A (good, 49 / 67, 0.38 km; account (KMA); open (AWS))",survey
+22429,hunga_20220113,Hunga,2022-01-13,18-20,good,GOES-17 + Himawari-8,49 / 55,0.39,"GOES-17 + GK-2A (good, 49 / 67, 0.38 km; account (KMA); open (AWS))",first inventory
+22429,hunga_20220115,Hunga,2022-01-15,55-58,good,GOES-17 + Himawari-8,49 / 55,0.39,"GOES-17 + GK-2A (good, 49 / 67, 0.38 km; account (KMA); open (AWS))",first inventory
+22586,bezymianny_20220315,Bezymianny,2022-03-15T12:53,11.6-12,account,,,,"Himawari-8 + GK-2A (good, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22586,bezymianny_20220528,Bezymianny,2022-05-28,15,account,,,,"Himawari-8 + GK-2A (good, 66 / 70, 1.53 km; account (KMA); open (AWS))",first inventory
+22586,bezymianny_20221023,Bezymianny,2022-10-23T11:40,8.5-10,account,,,,"Himawari-8 + GK-2A (good, 66 / 70, 1.53 km; account (KMA); open (AWS))",survey
+22586,bezymianny_20230407,Bezymianny,2023-04-07T05:38,12-12.2,good,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22586,bezymianny_20231018,Bezymianny,2023-10-18T04:30,10.7-11,good,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22586,bezymianny_20240724,Bezymianny,2024-07-24T15:10,12-12.2,good,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22453,ulawun_20220602,Ulawun,2022-06-02,,limb,Himawari-8 + GOES-17,14 / 80,0.45,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22486,cotopaxi_20221022,Cotopaxi,2022-10-22T02:50,8.2-8.5,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22486,cotopaxi_20221126,Cotopaxi,2022-11-26,7.9,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22486,cotopaxi_20221211,Cotopaxi,2022-12-11T14:30,9.1,good,GOES-16 + GOES-17,4 / 67,0.49,,survey
+22486,cotopaxi_20230113,Cotopaxi,2023-01-13,8.2,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22486,cotopaxi_20230117,Cotopaxi,2023-01-17T17:20,7.9,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22486,cotopaxi_20230328,Cotopaxi,2023-03-28,7.9,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22486,cotopaxi_20230424,Cotopaxi,2023-04-24,7.9,good,GOES-16 + GOES-18,4 / 67,0.49,,survey
+22492,maunaloa_20221128,Mauna Loa,2022-11-28T09:30,9.1-13.7,oblique,GOES-17 + Himawari-8,31 / 74,0.43,,survey
+22494,etna_20230521,Etna,2023-05-21T05:30,7.6-11.5,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20230813,Etna,2023-08-13T18:40,8.5,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20231201,Etna,2023-12-01T17:00,6-9.1,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20240707,Etna,2024-07-07T02:00,9-10.1,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20240715,Etna,2024-07-15T17:42,6.1-8.8,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20240804,Etna,2024-08-04T02:30,10-12.2,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20240814,Etna,2024-08-14T22:30,9.1-10.1,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20241110,Etna,2024-11-10T09:40,7.3-9.1,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,,survey
+22494,etna_20250602,Etna,2025-06-02T08:05,6.4-11,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,"Meteosat-12 + Meteosat-9 (good, 46 / 54, 0.73 km; account (EUMETSAT))",survey
+22494,etna_20251227a,Etna,2025-12-27T09:00,8-11,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,"Meteosat-12 + Meteosat-9 (good, 46 / 54, 0.73 km; account (EUMETSAT))",survey
+22494,etna_20251227b,Etna,2025-12-27T14:15,10-11.6,good,Meteosat-10 + Meteosat-9,46 / 54,0.81,"Meteosat-12 + Meteosat-9 (good, 46 / 54, 0.73 km; account (EUMETSAT))",survey
+22493,lascar_20221210,Lascar,2022-12-10T15:36,11.5-11.6,limb,GOES-16 + GOES-17,29 / 80,0.48,,survey
+22508,ulawun_20230328,Ulawun,2023-03-28,3.4,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22538,klyuchevskoy_20231029,Klyuchevskoy,2023-10-29T05:26,14,oblique,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22542,ubinas_20230704,Ubinas,2023-07-04T14:55,11.2,oblique,GOES-16 + GOES-18,20 / 76,0.49,,survey
+22542,ubinas_20230721,Ubinas,2023-07-21T14:22,10.7,oblique,GOES-16 + GOES-18,20 / 76,0.49,,survey
+22542,ubinas_20230723,Ubinas,2023-07-23T18:24,11.2-11.7,oblique,GOES-16 + GOES-18,20 / 76,0.49,,survey
+22539,shishaldin_20230714,Shishaldin,2023-07-14T09:09,9-12,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230716,Shishaldin,2023-07-16T05:00,4.6-6.1,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230718,Shishaldin,2023-07-18T15:00,7.3-9.1,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230723,Shishaldin,2023-07-23T07:30,9.1,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230726,Shishaldin,2023-07-26T10:00,4.6,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230804,Shishaldin,2023-08-04T13:20,7.6-9.4,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230815,Shishaldin,2023-08-15T10:00,7.6,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230825,Shishaldin,2023-08-25T19:30,8.5-9.1,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230905,Shishaldin,2023-09-05T16:30,9.1-9.7,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230916,Shishaldin,2023-09-16T01:10,12.8,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20230925,Shishaldin,2023-09-25T13:42,13.7,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20231003,Shishaldin,2023-10-03T13:50,12.2,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22539,shishaldin_20231103,Shishaldin,2023-11-03T03:40,6.1,limb,GOES-18 + Himawari-9,67 / 79,0.40,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))",survey
+22535,ulawun_20230718,Ulawun,2023-07-18,,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22535,ulawun_20230914,Ulawun,2023-09-14,,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22535,ulawun_20230925,Ulawun,2023-09-25,,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22535,ulawun_20231102,Ulawun,2023-11-02,,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22535,ulawun_20231120,Ulawun,2023-11-20,15,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22535,ulawun_20231231,Ulawun,2023-12-31,2.7,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22550,marapi_20231203,Marapi,2023-12-03,15,good,Himawari-9 + Meteosat-9,47 / 63,0.52,,first inventory
+22550,marapi_20240326,Marapi,2024-03-26T17:13,4.4,good,Himawari-9 + Meteosat-9,47 / 63,0.52,,survey
+22550,marapi_20240530,Marapi,2024-05-30T06:04,4.9-6.1,good,Himawari-9 + Meteosat-9,47 / 63,0.52,,survey
+22550,marapi_20241105,Marapi,2024-11-05T22:44,,good,Himawari-9 + Meteosat-9,47 / 63,0.52,,survey
+22550,marapi_20260205,Marapi,2026-02-05T15:25,5.9,good,Himawari-9 + Meteosat-9,47 / 63,0.52,,survey
+22550,marapi_20260314,Marapi,2026-03-14T16:29,6.7-12.8,good,Himawari-9 + Meteosat-9,47 / 63,0.52,,survey
+22556,lewotobilakilaki_20231222,Lewotobi Laki-laki,2023-12-22T22:13,3.1,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20240101,Lewotobi Laki-laki,2024-01-01,4.3,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20241103,Lewotobi Laki-laki,2024-11-03T15:57,12.2-15.2,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20241108a,Lewotobi Laki-laki,2024-11-08T05:10,9.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20241108b,Lewotobi Laki-laki,2024-11-08T20:47,11.6-15.2,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20241109a,Lewotobi Laki-laki,2024-11-09T00:50,7.6-15.8,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20241109b,Lewotobi Laki-laki,2024-11-09T11:42,7.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20241112,Lewotobi Laki-laki,2024-11-12T05:59,10.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250320,Lewotobi Laki-laki,2025-03-20T14:56,9.6-16.1,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250518,Lewotobi Laki-laki,2025-05-18T03:49,7.7-9.1,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250519,Lewotobi Laki-laki,2025-05-19T07:47,6.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250617,Lewotobi Laki-laki,2025-06-17T09:35,11.6-16.2,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250707,Lewotobi Laki-laki,2025-07-07T11:31,14.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250801a,Lewotobi Laki-laki,2025-08-01T12:48,11.2-11.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250801b,Lewotobi Laki-laki,2025-08-01T17:05,19.2-19.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250817,Lewotobi Laki-laki,2025-08-17T16:38,9.6-9.8,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250818,Lewotobi Laki-laki,2025-08-18T09:12,7.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20250919,Lewotobi Laki-laki,2025-09-19T14:46,7.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20251001,Lewotobi Laki-laki,2025-10-01T06:30,6.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20251008,Lewotobi Laki-laki,2025-10-08T12:53,6.6,weak,GK-2A + Himawari-9,12 / 23,2.15,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20251014a,Lewotobi Laki-laki,2025-10-14T15:18,10.6-13.7,weak,GK-2A + Himawari-8,12 / 23,2.15,"Himawari-8 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20251014b,Lewotobi Laki-laki,2025-10-14T17:35,11.6,weak,GK-2A + Himawari-8,12 / 23,2.15,"Himawari-8 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22556,lewotobilakilaki_20251015,Lewotobi Laki-laki,2025-10-15T00:35,9.6,weak,GK-2A + Himawari-8,12 / 23,2.15,"Himawari-8 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22562,ruang_20240416,Ruang,2024-04-16T17:08,12.2-13.7,weak,GK-2A + Himawari-9,4 / 18,2.18,"Himawari-9 + INSAT-3DR (weak, 18 / 59, 0.87 km; account (ISRO MOSDAC); open (AWS))",survey
+22562,ruang_20240430,Ruang,2024-04-30,19,weak,GK-2A + Himawari-9,4 / 18,2.18,"Himawari-9 + INSAT-3DR (weak, 18 / 59, 0.87 km; account (ISRO MOSDAC); open (AWS))",first inventory
+22567,kanlaon_20240603,Kanlaon,2024-06-03T10:51,7.6,weak,GK-2A + Himawari-9,14 / 24,2.14,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22581,karymsky_20240830,Karymsky,2024-08-30T08:00,10.1,good,Himawari-9 + GK-2A,64 / 68,1.54,,survey
+22594,kanlaon_20241209,Kanlaon,2024-12-09T07:03,6.7,weak,GK-2A + Himawari-9,14 / 24,2.14,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22594,kanlaon_20250407,Kanlaon,2025-04-07T21:51,6.7,weak,GK-2A + Himawari-9,14 / 24,2.14,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22594,kanlaon_20250512,Kanlaon,2025-05-12T18:18,7.0-14.0,weak,GK-2A + Himawari-9,14 / 24,2.14,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22594,kanlaon_20260315,Kanlaon,2026-03-15T10:07,7.6,weak,GK-2A + Himawari-9,14 / 24,2.14,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22594,kanlaon_20261010,Kanlaon,2026-10-10T04:46,7.6,weak,GK-2A + Himawari-9,14 / 24,2.14,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))",survey
+22597,kilauea_20251206,Kilauea,2025-12-06T18:45,10.7,oblique,GOES-18 + Himawari-9,31 / 74,0.43,,survey
+22597,kilauea_20260124,Kilauea,2026-01-24T21:10,9.8-11.6,oblique,GOES-18 + Himawari-9,31 / 74,0.43,,survey
+22597,kilauea_20260215,Kilauea,2026-02-15T23:50,10.7,oblique,GOES-18 + Himawari-9,31 / 74,0.43,,survey
+22597,kilauea_20260310,Kilauea,2026-03-10T19:17,7.6-9.8,oblique,GOES-18 + Himawari-9,31 / 74,0.43,,survey
+22605,bezymianny_20250423a,Bezymianny,2025-04-23T01:45,7-9,good,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22605,bezymianny_20250423b,Bezymianny,2025-04-23T20:11,11,good,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22605,bezymianny_20251126,Bezymianny,2025-11-26T02:20,10.1-11.4,good,Himawari-8 + GK-2A,66 / 70,1.53,,survey
+22606,ulawun_20250327,Ulawun,2025-03-27,,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3DS (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22606,ulawun_20250404,Ulawun,2025-04-04,,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3DS (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22610,klyuchevskoy_20250802,Klyuchevskoy,2025-08-02T04:23,11.5-12.2,oblique,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22614,kirishimayama_20250622,Kirishimayama (Shinmoedake),2025-06-22T06:25,3,weak,GK-2A + Himawari-9,37 / 39,1.88,"Himawari-9 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22614,kirishimayama_20250703,Kirishimayama (Shinmoedake),2025-07-03T04:49,6.4-6.7,weak,GK-2A + Himawari-9,37 / 39,1.88,"Himawari-9 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22614,kirishimayama_20250827,Kirishimayama (Shinmoedake),2025-08-27T19:53,6.9-7,weak,GK-2A + Himawari-9,37 / 39,1.88,"Himawari-9 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))",survey
+22617,kronotsky_20251003,Kronotsky,2025-10-03T22:30,9.2,good,Himawari-9 + GK-2A,65 / 69,1.54,,survey
+22625,sabancaya_20250913,Sabancaya,2025-09-13T21:25,>11,oblique,GOES-19 + GOES-18,19 / 75,0.49,,survey
+22631,hayligubbi_20251123,Hayli Gubbi,2025-11-23,13-15,good,Meteosat-9 + Meteosat-10,17 / 49,0.93,"Meteosat-9 + Meteosat-12 (good, 17 / 49, 0.72 km; account (EUMETSAT))",first inventory
+22632,ambae_20260825,Ambae (Aoba; Manaro Voui),2026-08-25T09:40,12.8-16.5,good,Himawari-9 + GOES-18,36 / 64,0.41,"GK-2A + GOES-18 (good, 49 / 64, 0.37 km; open (AWS))",survey
+22632,ambae_20260831,Ambae (Aoba; Manaro Voui),2026-08-31T15:00,12.5,good,Himawari-9 + GOES-18,36 / 64,0.41,"GK-2A + GOES-18 (good, 49 / 64, 0.37 km; open (AWS))",survey
+22674,bezymianny_20260518,Bezymianny,2026-05-18T18:20,9.1-10,good,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22667,anakkrakatau_20260702,Anak Krakatau,2026-07-02T07:05,0.36,good,Himawari-9 + Meteosat-9,41 / 68,0.55,,survey
+22667,anakkrakatau_20260904,Anak Krakatau,2026-09-04T16:07,15.2-20,good,Himawari-9 + Meteosat-9,41 / 68,0.55,,survey
+22667,anakkrakatau_20260906,Anak Krakatau,2026-09-06,15-17,good,Himawari-9 + Meteosat-9,41 / 68,0.55,,first inventory
+22661,ulawun_20260723,Ulawun,2026-07-23,3.7,weak,Himawari-9 + GK-2A,14 / 28,2.12,"Himawari-9 + INSAT-3DS (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))",survey
+22675,klyuchevskoy_20260816,Klyuchevskoy,2026-08-16T23:23,7-9.1,oblique,Himawari-9 + GK-2A,66 / 70,1.53,,survey
+22664,sinabung_20260831,Sinabung,2026-08-31T03:17,6.0,good,Himawari-9 + Meteosat-9,49 / 61,0.50,,survey

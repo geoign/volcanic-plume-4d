@@ -1,0 +1,33 @@
+{
+  "id": "sangay_20210516",
+  "event_date": "2021-05-16",
+  "onset_utc": "2021-05-16T09:40",
+  "onset_en": "onset at 09:40 UTC, by night",
+  "onset_ja": "09:40 UTC に噴火開始 (夜間)",
+  "reported_km": "11.3-12.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The eruption cloud is only a few pixels wide (15 to 25 km2 colder than 245 K): only its highest nodes, 10.5 to 11.8 km, are measured, close to the reported 11.3 to 12.2 km.",
+  "rank_reason_ja": "噴煙は数画素の幅 (245 K より冷たい部分が 15〜25 km2) しかなく、測れたのは最も高い節点の 10.5〜11.8 km だけです。報告値 11.3〜12.2 km に近い値です。",
+  "summary_en": "GOES-16 with GOES-17. The eruption began at 09:40 UTC by night; the coldest pixel over the vent falls from 258 K to 231 K in the scan of 09:55 and to 224 K at 10:05, and is back at 253 K at 10:35. The cloud is a few pixels wide: 15 to 25 km2 are colder than 245 K. It drifts north, 20 km from the vent at 10:15 and 52 km at 10:55, and its highest nodes stand at 10.5 to 11.8 km, above a cloud layer at 7.5 km that lies north of the volcano all morning. No median is given for so small a cloud; 11.3 to 12.2 km were reported.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火は 09:40 UTC の夜間に始まり、火口上の最低輝度温度は 09:55 の走査で 258 K から 231 K へ、10:05 に 224 K へ下がり、10:35 には 253 K に戻ります。雲は数画素の幅しかなく、245 K より冷たい部分は 15〜25 km2 です。雲は北へ流れ (10:15 に火口から 20 km、10:55 に 52 km)、最も高い節点は 10.5〜11.8 km で、朝のあいだ火山の北にある 7.5 km の雲の層の上にあります。これほど小さい雲には中央値を出していません。報告値は 11.3〜12.2 km です。",
+  "caveats_en": [
+    "Only the highest nodes of a cloud of a few pixels are measured; there is no median or percentile.",
+    "The report gives no test of the level against a cloud-free surface or the cloud temperature for this event."
+  ],
+  "caveats_ja": [
+    "測れたのは数画素の雲の最も高い節点だけで、中央値やパーセンタイルはありません。",
+    "報告書には、この噴火について雲のない地表や雲の温度による高さの検証がありません。"
+  ],
+  "check_en": [
+    "The tracker reports no followed cloud at a reference slot: confirm that the small cloud drifting north from the vent from 10:15 to 10:55 is the eruption cloud and that its highest nodes lie on it.",
+    "A followed cloud is listed until 15:10: check whether that later outline is still the eruption cloud or the cloud layer north of the volcano."
+  ],
+  "check_ja": [
+    "基準時刻の追跡した雲がありません。10:15〜10:55 に火口から北へ流れる小さな雲が噴煙で、最も高い節点がその上にあるかを確かめてください。",
+    "追跡した雲は 15:10 まで記録されています。後半の輪郭がまだ噴煙なのか、火山の北にある雲の層なのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

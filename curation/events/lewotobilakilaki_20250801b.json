@@ -1,0 +1,31 @@
+{
+  "id": "lewotobilakilaki_20250801b",
+  "event_date": "2025-08-01",
+  "onset_utc": "2025-08-01T17:05",
+  "onset_en": "second eruption of the day at 17:05 UTC, lasting 14 minutes, by night",
+  "onset_ja": "この日 2 回目の噴火、17:05 UTC から 14 分間 (夜間)",
+  "reported_km": "19.2-19.6",
+  "reported_en": "18 km above the summit by observers on the ground; 63,000 ft in the advisory",
+  "reported_ja": "地上の観測者による山頂上 18 km、航空路火山灰情報で 63,000 ft",
+  "rank": "B",
+  "rank_reason_en": "The spreading cloud is tied to cloud-free land and agrees with its temperature, but the column of the first two scans has no accepted node, and the reported 19.2-19.6 km top is not measured.",
+  "rank_reason_ja": "広がる雲は雲のない陸地で補正でき温度とも合いますが、最初の 2 回の走査の噴煙柱は点が採用されず、報告値 19.2〜19.6 km の頂部は測れていません。",
+  "summary_en": "Himawari-9 with GK-2A, by night; this is the second eruption of the day. On the coastline the GK-2A image sits 1.45 columns east of the Himawari image, and cloud-free land (13,000 nodes a slot, at -0.3 to +1.3 km from one slot to the next) gives each slot its offset. The cloud appears at the vent in the scan of 17:15 UTC (coldest pixel 222 K) and is 212 K at its coldest at 17:25, but no node of it is accepted in these two scans. From 17:35 to 18:45 it is followed, 300 to 670 km2, drifting west-north-west at 5 m/s; in the reference slot (17:40 UTC, scan 17:45) it covers 460 km2 at 11.41 km in the median, 12.80 km at the 90th percentile and 12.93 km at the 99th (coldest pixel 217.4 K). At 18:15 the median is 10.6 km, and at 18:55 the cloud is gone. 19.2 to 19.6 km were reported; the coldest pixel of 212 K corresponds to 14.0 km, and the tropopause was at 16.97 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組で解析した、この日 2 回目の夜間の噴火です。海岸線で測ると GK-2A の画像はひまわりの画像より 1.45 列東にあり、観測枠ごとに -0.3〜+1.3 km に解ける雲のない陸地 (1 観測枠 13,000 点) の値で各観測枠を下げています。雲は 17:15 UTC の走査で火口上に現れ (最も冷たい画素 222 K)、17:25 に最も冷たくなります (212 K) が、この 2 回の走査ではステレオの点が採用されませんでした。17:35〜18:45 には 300〜670 km2 の雲を追跡でき、雲は西北西へ 5 m/s で流れ、基準時刻 (17:40 UTC、走査 17:45) では 460 km2 で中央値 11.41 km、90 パーセンタイル 12.80 km、99 パーセンタイル 12.93 km です (最も冷たい画素 217.4 K)。18:15 には中央値 10.6 km となり、18:55 には雲が消えています。報告値は 19.2〜19.6 km ですが、最も冷たい画素 212 K に対応する高度は 14.0 km で、圏界面は 16.97 km でした。",
+  "caveats_en": [
+    "The column of the first two scans (17:15 and 17:25 UTC) is not matched; the heights are those of the cloud that spreads from it.",
+    "The reported 19.2 to 19.6 km is not seen in the infrared."
+  ],
+  "caveats_ja": [
+    "最初の 2 回の走査 (17:15 と 17:25 UTC) の噴煙柱は対応がとれず、高度はそこから広がった雲のものです。",
+    "報告値 19.2〜19.6 km の高さは赤外では見えません。"
+  ],
+  "check_en": [
+    "In the scans of 17:15 and 17:25 UTC, is there a narrow column above the spreading cloud that this pair cannot match?"
+  ],
+  "check_ja": [
+    "17:15 と 17:25 UTC の走査で、広がる雲の上にこの組では対応のとれない細い噴煙柱がないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,31 @@
+{
+  "id": "marapi_20260314",
+  "event_date": "2026-03-14",
+  "onset_utc": "2026-03-14T16:29",
+  "onset_en": "onset at 16:29 UTC, by night",
+  "onset_ja": "16:29 UTC の噴火開始 (夜間)",
+  "reported_km": "6.7-12.8",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "A thunderstorm anvil of 30,000 km2 covers the volcano from before the onset; the cloud over the vent only warms after it, and a column of the reported height ends inside the anvil.",
+  "rank_reason_ja": "噴火前から 30,000 km2 のかなとこ雲が火山を覆い、噴火後も火口上の雲は暖まるだけでした。報告値の高さの噴煙柱はかなとこ雲の中で止まります。",
+  "summary_en": "Himawari-9 with Meteosat-9, at 47 and 63 degrees from the zenith, by night. A thunderstorm anvil of 30,000 km2 covers the volcano from before the onset. Within 25 km of the vent the coldest pixel is 209.8 K in the slot of 15:50 UTC and warms after the onset (212.7 K at 16:30, 217.0 K at 17:00, 220.9 K at 17:30); no colder spot appears. The followed cloud is this anvil, and the outline in the maps is not the eruption cloud: in the reference slot, the last scan before the onset (16:20 UTC, scan 16:23), it covers 32,524 km2 at 12.39 km in the median, 13.64 km at the 90th percentile and 14.58 km at the 99th, and its coldest tenth (210.6 K) is met at 13.89 km in the reanalysis and stands at 13.63 km in the stereo. 6.7 to 12.8 km were reported: a column of that height ends inside the anvil.",
+  "summary_ja": "ひまわり 9 号と Meteosat-9 (天頂角 47 度と 63 度) の組による夜間の解析です。噴火の前から 30,000 km2 のかなとこ雲が火山を覆っていました。火口から 25 km 以内の最も冷たい画素は 15:50 UTC の観測枠で 209.8 K、噴火後は 16:30 に 212.7 K、17:00 に 217.0 K、17:30 に 220.9 K と暖まり、より冷たい部分は現れません。追跡した雲はこのかなとこ雲で、地図の輪郭は噴煙ではありません。噴火前の最後の走査である基準時刻 (16:20 UTC、走査 16:23) では 32,524 km2 を覆って中央値 12.39 km、90 パーセンタイル 13.64 km、99 パーセンタイル 14.58 km で、最も冷たい 1 割 (210.6 K) は再解析で 13.89 km、ステレオで 13.63 km にあたります。報告値は 6.7〜12.8 km で、その高さの噴煙柱はかなとこ雲の中で止まります。",
+  "caveats_en": [
+    "The outline in the maps is the thunderstorm anvil, not the eruption cloud.",
+    "The registration measured on the next morning (+1.50 columns) is wrong at this coast and was not used; the images move against each other by about 1.2 columns during the night, so each slot is tied to the cold cloud around and the level is not fixed to better than 1 km."
+  ],
+  "caveats_ja": [
+    "地図の輪郭はかなとこ雲で、噴煙ではありません。",
+    "翌朝に測った位置合わせ (+1.50 列) はこの海岸では誤りで、使っていません。夜の間に画像は互いに約 1.2 列ずれるため、各観測枠を周りの冷たい雲に合わせており、高度の確かさは 1 km より粗いです。"
+  ],
+  "check_en": [
+    "The track follows thunderstorm anvils: can the eruption cloud be told apart in the maps, and where is it?"
+  ],
+  "check_ja": [
+    "追跡はかなとこ雲をたどっています。地図の上で噴煙を見分けられるか、どこにあるかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

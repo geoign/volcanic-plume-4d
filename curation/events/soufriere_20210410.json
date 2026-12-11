@@ -1,0 +1,37 @@
+{
+  "id": "soufriere_20210410",
+  "event_date": "2021-04-10",
+  "onset_utc": null,
+  "onset_en": "a series of explosions on 10 and 11 April (about 20 listed by Sparks et al. 2023), by day and by night",
+  "onset_ja": "4 月 10〜11 日の一連の爆発 (Sparks ほか 2023 は約 20 回を挙げています)。昼夜にわたります",
+  "reported_km": "13-20",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "Height not fixed: no surface is free of the veil on either day, so the level is known to about 1 km only; the jumps of the outline are new explosions joining the umbrella.",
+  "rank_reason_ja": "両日とも薄い雲に覆われない地表がなく、高度は 1 km ほどの精度でしか決まりません。輪郭の跳びは新しい爆発の雲が傘型噴煙に加わったものです。",
+  "summary_en": "The pair is GOES-16 with Meteosat-11 at 70 degrees from the zenith, in 121 slots from 06:00 UTC on 10 April to 12:00 on 11 April. The cloud over the vent turns colder than 200 K in a dozen slots, each a new explosion or a pulse of one, and the cloud of each joins the umbrella, which grows to 70,000 km2 at 19:00 on 10 April and drifts east and south-east. No surface is free of the veil, so the series is solved with the registration that held on 9 April. At the reference slot, set by hand to 12:30 on 10 April (17,300 km2), the heights are 13.0 km in the median, 18.5 km at the 90th percentile and 21.6 km at the 99th; the coldest tenth (198.5 K) stands at 15.2 km, where the reanalysis has that temperature at 15.5 km below the cold point (191.6 K at 16.6 km) and at about 18.5 km above it. The umbrella may reach into the stratosphere, but this pair cannot tell an overshooting top from a match at the cloud rim; the median (11.5 to 13 km in nearly every slot) lies up to 1 km above the height of its temperature. 13 to 20 km were reported, and the tropopause is at 16.73 km.",
+  "summary_ja": "GOES-16 と Meteosat-11 (天頂角 70 度) の組で、4 月 10 日 06:00 UTC から 11 日 12:00 までの 121 枠を解いています。火口上の雲は十数回 200 K より冷たくなり、そのたびに新しい爆発かその脈動の雲が傘型噴煙に加わって、傘型噴煙は 10 日 19:00 に 70,000 km2 に広がり、東から南東へ流れます。薄い雲に覆われない地表がないため、9 日に成り立った位置合わせで解いています。手で選んだ基準時刻 10 日 12:30 (17,300 km2) は中央値 13.0 km、90 パーセンタイル 18.5 km、99 パーセンタイル 21.6 km で、最も冷たい 1 割 (198.5 K) は 15.2 km にあり、再解析ではこの温度が寒冷点 (16.6 km で 191.6 K) より下では 15.5 km、上では約 18.5 km に当たります。傘型噴煙が成層圏に届いている可能性はありますが、この組ではオーバーシュートした雲頂と雲の縁での誤対応を区別できず、中央値 (ほぼどの枠も 11.5〜13 km) はその温度に対応する高度より最大 1 km 高く出ます。報告値は 13〜20 km、圏界面は 16.73 km です。",
+  "caveats_en": [
+    "Height not fixed to better than 1 km: there is no cloud-free surface on either day, and the series is solved with the registration of 9 April.",
+    "The 90th and 99th percentiles (16 to 18 km at the 90th in most slots) may be an overshooting top or false matches at the cloud rim; this pair cannot tell them apart.",
+    "In most later slots the coldest tenth stands 0.5 to 2 km above the height of its temperature below the cold point."
+  ],
+  "caveats_ja": [
+    "高度は 1 km より良くは決まりません。両日とも雲のない地表がなく、9 日の位置合わせで解いています。",
+    "90 パーセンタイルと 99 パーセンタイル (多くの枠で 90 パーセンタイルが 16〜18 km) は、オーバーシュートした雲頂か雲の縁での誤対応の可能性があり、この組では区別できません。",
+    "後の多くの枠で、最も冷たい 1 割は寒冷点より下でその温度に対応する高度より 0.5〜2 km 高く出ます。"
+  ],
+  "check_en": [
+    "The reference slot (12:30 UTC on 10 April) was set by hand: confirm that the outline there is on the umbrella.",
+    "At the reference slot the followed cloud is centred 153 km from the vent: confirm that it is still the umbrella of the eruption.",
+    "The outline jumps by 38 to 61 km in several slots (for example 21:30 to 21:50 and 22:30 to 22:50 UTC): confirm that these are new explosions joining the umbrella."
+  ],
+  "check_ja": [
+    "基準時刻 (4 月 10 日 12:30 UTC) は手で選んだものです。その輪郭が傘型噴煙をとらえているか確かめてください。",
+    "基準時刻の追跡した雲は中心が火口から 153 km にあります。まだ噴火の傘型噴煙か確かめてください。",
+    "輪郭の中心がいくつかの枠で 38〜61 km 跳びます (例: 21:30〜21:50 UTC、22:30〜22:50 UTC)。新しい爆発の雲が傘型噴煙に加わったものか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

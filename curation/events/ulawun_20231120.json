@@ -1,0 +1,33 @@
+{
+  "id": "ulawun_20231120",
+  "event_date": "2023-11-20",
+  "onset_utc": "2023-11-20T06:30",
+  "onset_en": "eruption from about 06:30 UTC (press release of the Japan Meteorological Agency), by day, among thunderstorm anvils",
+  "onset_ja": "06:30 UTC ごろに噴火開始 (気象庁の報道発表、日中、かなとこ雲の中)",
+  "reported_km": "15-18",
+  "reported_en": "advisories: 15 km in the first, 18 km later in the day",
+  "reported_ja": "航空路火山灰情報 (最初の情報で 15 km、同日の後の情報で 18 km)",
+  "rank": "B",
+  "rank_reason_en": "Without a cloud-free surface each slot is tied to the anvils, so the level is known to about 1 km, and the top of a few pixels over the vent is not resolved; the temperature agrees.",
+  "rank_reason_ja": "雲のない地表がなく各観測枠をかなとこ雲に合わせたため、高度は約 1 km の精度です。火口上の数画素の頂部は解像できていません。温度とは合います。",
+  "summary_en": "Himawari-9 and GK-2A observed the eruption that began at about 06:30 UTC on 20 November 2023, by day, among thunderstorm anvils and a veil; before the eruption an anvil lies over the vent. In the scan of 06:35 a cloud colder than 218 K stands 13 km west of the vent (220 km2); it grows to 1,130 km2 at 07:25, drifts to 38 km west of the vent by 08:05 and shrinks to 270 km2 by 08:25, standing at 12.2 to 13.1 km in the median from 07:25. At the reference slot, set by hand to 07:00 UTC (scan 07:05), it covers 788 km2 at 14.11 km in the median, 14.66 km at the 90th percentile and 14.91 km at the 99th. Its temperature says the same or a little more: the median (211 K) is met at 14.0 km and the coldest tenth (206 to 208 K) at 14.3 to 14.6 km in the reanalysis, while over the vent the coldest pixels of 202 to 203 K (15.3 km) and of 195.7 K at 06:55 (16.6 km) are a top of a few pixels that this pair does not resolve. 15 km was reported in the first advisory and 18 km later in the day; the tropopause is at 17.09 km in the reanalysis.",
+  "summary_ja": "ひまわり 9 号と GK-2A で、2023 年 11 月 20 日 06:30 UTC ごろ、日中にかなとこ雲と薄い雲の中で始まったウラウンの噴火を観測しました (噴火前から火口上にはかなとこ雲があります)。06:35 の走査で火口の西 13 km に 218 K より冷たい雲 (220 km2) が現れ、07:25 に 1,130 km2 まで広がり、08:05 には火口の西 38 km に流れ、08:25 には 270 km2 に縮みます (07:25 以降の中央値は 12.2〜13.1 km)。手で選んだ基準時刻 07:00 UTC (走査 07:05) では 788 km2、中央値 14.11 km、90 パーセンタイル 14.66 km、99 パーセンタイル 14.91 km です。再解析では輝度温度の中央値 (211 K) が 14.0 km、最も冷たい 1 割 (206〜208 K) が 14.3〜14.6 km に当たり、温度も同じかやや高い値を示します。火口上の最も冷たい画素 202〜203 K (15.3 km) と 06:55 の 195.7 K (16.6 km) は数画素の頂部で、この衛星の組では解像できません。報告値は最初の航空路火山灰情報で 15 km、同日の後の情報で 18 km、再解析の圏界面は 17.09 km です。",
+  "caveats_en": [
+    "No cloud-free surface: each slot is tied to the anvils (a tie of -0.4 to -2.4 km, with steps of 1 km from slot to slot), and the level is known to about 1 km.",
+    "The top of a few pixels over the vent (195.7 K at 06:55 UTC, 16.6 km by its temperature) is not resolved.",
+    "Cloud-free land is not used: it holds the veil and would put the cloud at 10.6 to 10.7 km, where the air is 236 K against the cloud's 211 K."
+  ],
+  "caveats_ja": [
+    "雲のない地表がなく、各観測枠をかなとこ雲に合わせています (補正量 -0.4〜-2.4 km、観測枠ごとに 1 km の段差)。高度は約 1 km の精度です。",
+    "火口上の数画素の頂部 (06:55 UTC に 195.7 K、温度では 16.6 km) は解像できていません。",
+    "陸地の値は使っていません。陸地の点は薄い雲を拾っており、それで下げると雲は 10.6〜10.7 km となり、気温 236 K の高さで雲の 211 K と合いません。"
+  ],
+  "check_en": [
+    "The reference slot (07:00 UTC) is set by hand: check that the outline there is on the eruption cloud and not on the anvil that lay over the vent before the eruption."
+  ],
+  "check_ja": [
+    "基準時刻 (07:00 UTC) は手で選んでいます。そこでの輪郭が、噴火前から火口上にあったかなとこ雲ではなく噴煙に乗っているか確かめてください。"
+  ],
+  "vis_en": "In the visible bands, tied to the anvils in the same way, the cloud is there in the scan of 06:25, 10 km west of the vent and before the given onset; from 06:35 to 07:15 it stands at 14.0 to 14.3 km in the median and 14.5 to 14.9 km at the 90th percentile, with its highest nodes at 15.0 to 15.3 km within 5 km of the vent from 06:55 to 07:15. That top agrees with the coldest pixels of 202 to 203 K (15.3 km) and with the 15 km of the first advisory; the infrared series has the cloud up to 0.8 km lower until 07:25.",
+  "vis_ja": "同じようにかなとこ雲に合わせた可視バンドでは、示された開始時刻より前の 06:25 の走査で火口の西 10 km に雲が現れ、06:35〜07:15 には中央値 14.0〜14.3 km、90 パーセンタイル 14.5〜14.9 km、06:55〜07:15 の最も高い点は火口から 5 km 以内で 15.0〜15.3 km です。この頂部は 202〜203 K の最も冷たい画素 (15.3 km) とも、最初の航空路火山灰情報の 15 km とも合い、赤外の系列は 07:25 まで最大 0.8 km 低くなります。"
+}

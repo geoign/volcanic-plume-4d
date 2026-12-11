@@ -1,0 +1,35 @@
+{
+  "id": "lewotobilakilaki_20241108b",
+  "event_date": "2024-11-08",
+  "onset_utc": "2024-11-08T20:47",
+  "onset_en": "explosion at 20:47 UTC, before dawn",
+  "onset_ja": "20:47 UTC の爆発 (夜明け前)",
+  "reported_km": "11.6-15.2",
+  "reported_en": "reported heights; the Darwin VAAC gave 15.2 km for this explosion",
+  "reported_ja": "報告値 (この爆発についてダーウィン VAAC の航空路火山灰情報は 15.2 km)",
+  "rank": "B",
+  "rank_reason_en": "The level is tied to the thunderstorm anvils, not to the ground, and is not fixed to better than 1 km; the reference slot was set by hand where stereo and temperature agree.",
+  "rank_reason_ja": "高度は地表でなくかなとこ雲に合わせたもので、確かさは 1 km より粗いです。基準時刻は手で選び、そこではステレオと温度が合います。",
+  "summary_en": "Himawari-9 with GK-2A; the explosion of 20:47 UTC came before dawn. Cloud colder than 245 K is followed from 21:10 UTC, 3 to 8 km west of the vent, and grows from 210 km2 to 990 km2 at 22:20 and 2,900 km2 at 03:00 as it drifts west; its coldest pixel is 203.0 K in the scan of 21:25. Land warmer than 290 K solves at +3.6 to +6.0 km until 22:50, which is cloud, not the ground, so each slot is tied to the thunderstorm anvils around (cloud of 200 to 216 K farther than 150 km from the vent, at the height of its temperature in the reanalysis). In the first hour (21:10 to 22:10) the umbrella stands 1.2 to 1.8 km above the height of its temperature and is not quoted. In the reference slot, set by hand at 22:20 UTC, it covers 988 km2 at 14.38 km in the median, 14.96 km at the 90th percentile and 15.35 km at the 99th; its coldest tenth (207.1 K) stands at 14.47 km in the stereo and 14.30 km in the reanalysis. The Darwin VAAC gave 15.2 km, and the tropopause was at 16.40 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組で、20:47 UTC の爆発は夜明け前でした。245 K より冷たい雲を 21:10 UTC から火口の西 3〜8 km で追跡し、雲は西へ流れながら 210 km2 から 22:20 に 990 km2、03:00 に 2,900 km2 へ広がりました (最も冷たい画素は 21:25 の走査で 203.0 K)。290 K より暖かい陸地は 22:50 まで +3.6〜+6.0 km に解け、地表ではなく雲なので、各観測枠を周りのかなとこ雲 (火口から 150 km 以上離れた 200〜216 K の雲を、再解析でその温度に対応する高度に置いたもの) に合わせています。最初の 1 時間 (21:10〜22:10) の傘型噴煙はその温度に対応する高度より 1.2〜1.8 km 高く、値として使いません。手で選んだ基準時刻 22:20 UTC では 988 km2 を覆い、中央値 14.38 km、90 パーセンタイル 14.96 km、99 パーセンタイル 15.35 km で、最も冷たい 1 割 (207.1 K) はステレオで 14.47 km、再解析で 14.30 km です。ダーウィン VAAC の航空路火山灰情報は 15.2 km、圏界面は 16.40 km でした。",
+  "caveats_en": [
+    "Height not fixed to better than 1 km: the ground could not be used, and each slot is tied to the thunderstorm anvils around.",
+    "The first hour after the explosion (21:10 to 22:10 UTC) stands 1.2 to 1.8 km above the height of its temperature and is not quoted.",
+    "The slots of 01:00 to 03:10 UTC have no tie of their own while the images move between them.",
+    "From 00:50 UTC a second explosion rises into this cloud; it is a separate record."
+  ],
+  "caveats_ja": [
+    "高度の確かさは 1 km より粗いです。地表が使えず、各観測枠を周りのかなとこ雲に合わせています。",
+    "爆発後の最初の 1 時間 (21:10〜22:10 UTC) はその温度に対応する高度より 1.2〜1.8 km 高く、値として使いません。",
+    "01:00〜03:10 UTC の観測枠には個別の補正値がなく、その間に画像どうしがずれています。",
+    "00:50 UTC から 2 回目の爆発の噴煙がこの雲の中へ上がります (別の記録)。"
+  ],
+  "check_en": [
+    "The reference slot (22:20 UTC) was set by hand: is the outline there on the eruption cloud?"
+  ],
+  "check_ja": [
+    "基準時刻 (22:20 UTC) は手で選んでいます。その時刻の輪郭が噴煙をとらえているかを確かめてください。"
+  ],
+  "vis_en": "From 22:36 UTC the 0.5 km visible bands see this cloud as an ash cloud of 6,100 km2 over eastern Flores, at 10.8 to 11.6 km in the median and 13.2 to 14.0 km at the 90th percentile until 00:46, highest within 15 km west of the vent (13.0 to 13.7 km in the median from 22:36 to 00:26). As it thins it warms: 207.7 K at 22:36 (14.2 km by its temperature, stereo 13.2 km in the median of that part), 212 K at 23:36 (13.7 km, stereo 13.4 km) and 220 K at 00:56 (12.8 km, stereo 12.5 km).",
+  "vis_ja": "22:36 UTC からは 0.5 km の可視バンドでこの雲を見られ、フローレス島東部を覆う 6,100 km2 の火山灰雲として、00:46 まで中央値 10.8〜11.6 km、90 パーセンタイル 13.2〜14.0 km にあり、火口の西 15 km 以内が最も高い (22:36〜00:26 に中央値 13.0〜13.7 km) です。雲は薄くなりながら暖まり、22:36 に 207.7 K (その温度に対応する高度 14.2 km、その部分のステレオ中央値 13.2 km)、23:36 に 212 K (13.7 km、ステレオ 13.4 km)、00:56 に 220 K (12.8 km、ステレオ 12.5 km) でした。"
+}

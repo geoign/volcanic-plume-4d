@@ -1,0 +1,37 @@
+{
+  "id": "semeru_20251119",
+  "event_date": "2025-11-19",
+  "onset_utc": "2025-11-19T08:00",
+  "onset_en": "onset at 08:00 UTC, by day",
+  "onset_ja": "08:00 UTC の噴火開始 (昼間)",
+  "reported_km": "16.5-17.9",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The followed cloud is the thunderstorm anvils; the only reading of the eruption cloud is a cloud over the vent that stands about 2 km above the anvils around it from 10:00 to 11:00 UTC.",
+  "rank_reason_ja": "追跡した雲はかなとこ雲です。噴煙は、10:00〜11:00 UTC に火口上の雲が周りのかなとこ雲より約 2 km 高く立ったことからしか読めません。",
+  "summary_en": "Himawari-8 with Meteosat-9, which sees the volcano at 76 degrees from the zenith. Thunderstorm anvils cover Java from the first slot, and the tracker follows them (22,000 to 185,000 km2 at 13.4 to 14.4 km in the median): the outline in the maps and its heights at the reference slot (08:10 UTC, 255 km from the vent) are not the eruption cloud. Over the vent the cloud stands at or below the level of the anvils until 09:40 (11.4 to 14.5 km against 13.7 to 15.7 km in the ring 60 to 120 km around). From 10:00 to 11:00 it is above them: the median temperature over the vent falls from 219 to 192 K, and the height is 16.2 to 17.3 km in the median and 16.9 to 18.5 km at the 90th percentile, against 14.4 to 15.4 km in the ring. By 11:30 it is back at 14.1 km. 16.5 to 17.9 km were reported, and the tropopause was at 16.61 km in the reanalysis.",
+  "summary_ja": "ひまわり 8 号と、天頂角 76 度で火山を見る Meteosat-9 の組です。最初の観測枠からかなとこ雲がジャワ島を覆い、追跡したのはこの雲 (22,000〜185,000 km2、中央値 13.4〜14.4 km) なので、地図の輪郭と基準時刻 (08:10 UTC、火口から 255 km) の高度は噴煙のものではありません。火口の上の雲は 09:40 までは周りのかなとこ雲と同じか低い高さでした (11.4〜14.5 km、周り 60〜120 km の輪では 13.7〜15.7 km)。10:00〜11:00 には周りより高くなり、火口上の中央の温度は 219 K から 192 K へ下がって、高度は中央値 16.2〜17.3 km、90 パーセンタイル 16.9〜18.5 km と、輪の 14.4〜15.4 km を上回りました。11:30 には 14.1 km に戻っています。報告値は 16.5〜17.9 km、再解析の圏界面は 16.61 km です。",
+  "caveats_en": [
+    "The outline in the maps follows thunderstorm anvils, not the eruption cloud.",
+    "The stereo cannot tell an eruption column from a thunderstorm tower that overshoots at the same place.",
+    "The registration could not be measured on that day (one Meteosat column is 2.65 km of height); the difference between vent and ring does not depend on it."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は噴煙ではなくかなとこ雲をたどっています。",
+    "ステレオでは、噴煙柱と同じ場所で突き抜ける雷雲の塔を見分けられません。",
+    "この日は位置合わせを測れませんでした (Meteosat の 1 列が高度 2.65 km)。ただし火口上と周りの輪の差は位置合わせに左右されません。"
+  ],
+  "check_en": [
+    "The track follows thunderstorm anvils: can the eruption cloud be told apart in the maps, and where is it?",
+    "At the reference slot the followed cloud is centred 255 km from the vent, and its centre jumps 108 km from 08:00 to 08:10 UTC and 99 km from 08:40 to 09:00 UTC: confirm that the outline holds anvils only.",
+    "Is the cloud that rises above the anvils over the vent from 10:00 to 11:00 UTC, two hours after the reported onset, the eruption column or an overshooting thunderstorm tower?"
+  ],
+  "check_ja": [
+    "追跡はかなとこ雲をたどっています。地図の上で噴煙を見分けられるか、どこにあるかを確かめてください。",
+    "基準時刻の追跡した雲の中心は火口から 255 km にあり、中心は 08:00〜08:10 UTC に 108 km、08:40〜09:00 UTC に 99 km 飛びます。輪郭がかなとこ雲だけを含むことを確かめてください。",
+    "報告された噴火開始の 2 時間後、10:00〜11:00 UTC に火口上でかなとこ雲より高く立った雲が、噴煙柱か突き抜けた雷雲の塔かを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

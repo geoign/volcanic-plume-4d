@@ -1,0 +1,27 @@
+{
+  "id": "sangay_20230421a",
+  "event_date": "2023-04-21",
+  "onset_utc": "2023-04-21T03:00",
+  "onset_en": "onset reported at 03:00 UTC, by night",
+  "onset_ja": "報告された噴火開始は 03:00 UTC (夜間)",
+  "reported_km": "14.3",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "Both pulses are followed from the vent apart from the cloud around them; the heights agree with the reported 14.3 km and stand 0.6 to 0.9 km below the height of the cloud's temperature.",
+  "rank_reason_ja": "2 回の噴出を周りの雲と分けて火口から追跡できました。高さは報告値 14.3 km と合い、雲の温度に対応する高度より 0.6〜0.9 km 低いだけです。",
+  "summary_en": "GOES-16 with GOES-18 (at 67 degrees from the zenith); the onset was reported at 03:00 UTC, by night, while middle cloud of 240 to 256 K covered the volcano. A spot of 195 K appears 8 km from the vent in the scan of 04:24 and a second one of 197 K at 05:44: two pulses, each of which grows at the vent and drifts west at 15 m/s, and they are followed apart from the cloud around them. The first stands at 14.7 to 14.9 km in the median and 14.9 to 15.2 km at the 90th percentile from 04:34 to 05:14; at the reference slot, 06:00, after the second has joined, the cloud covers 855 km2 at 14.74 km in the median, 15.19 km at the 90th percentile and 15.25 km at the 99th (coldest pixel 194.3 K). Then it sinks to 12.6 to 12.9 km from 07:14 to 08:24, 110 km west of the vent, while its median temperature rises from 200 K to 213 K. 14.3 km was reported; the stereo stands 0.6 to 0.9 km below the height of the cloud's temperature, and the tropopause is at 16.50 km.",
+  "summary_ja": "報告されたサンガイの噴火開始は 03:00 UTC (夜間) で、GOES-16 と GOES-18 (天頂角 67 度) の画像では火山が 240〜256 K の中層雲に覆われていました。04:24 の走査で火口から 8 km に 195 K の点が、05:44 に 197 K の 2 つめの点が現れます。これは 2 回の噴出で、どちらも火口で広がって 15 m/s で西へ流れ、周りの雲と分けて追跡できました。最初の噴煙は 04:34〜05:14 に中央値 14.7〜14.9 km、90 パーセンタイル 14.9〜15.2 km で、2 回目が加わった基準時刻 06:00 には 855 km2 で、中央値 14.74 km、90 パーセンタイル 15.19 km、99 パーセンタイル 15.25 km (最低輝度温度 194.3 K) です。その後、雲は 07:14〜08:24 に火口の西 110 km で 12.6〜12.9 km まで下がり、輝度温度の中央値は 200 K から 213 K に上がります。報告値は 14.3 km で、ステレオは雲の温度に対応する高度より 0.6〜0.9 km 低く、圏界面は 16.50 km です。",
+  "caveats_en": [
+    "No surface is cloud-free, so the level is tested only against the temperature of the cloud.",
+    "The stereo stands 0.6 to 0.9 km below the height of the cloud's temperature."
+  ],
+  "caveats_ja": [
+    "雲のない地表がないため、高さは雲の温度とだけ比べています。",
+    "ステレオの高さは、雲の温度に対応する高度より 0.6〜0.9 km 低くなっています。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "popocatepetl_20190617b",
+  "event_date": "2019-06-17",
+  "onset_utc": "2019-06-17T17:36",
+  "onset_en": "emission from 17:36 UTC, by day",
+  "onset_ja": "17:36 UTC からの噴出 (日中)",
+  "reported_km": "8.5-12.8",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The reference slot is set by hand because the cloud stays below 300 km2, but there the infrared, the visible bands (11.9 and 12.1 km) and the temperature of the coldest pixel (12.3 km) agree.",
+  "rank_reason_ja": "雲が 300 km2 に届かず基準時刻は手で選びましたが、その時刻の赤外と可視バンド (11.9 km と 12.1 km)、最も低い輝度温度に対応する高度 (12.3 km) が一致します。",
+  "summary_en": "The pair is GOES-16 with GOES-17. Over the vent the coldest pixel falls from 273 K at 17:30 UTC to 226 K at 17:50 and stays at 218 K from 18:10 to 18:30, but the column is too narrow for the infrared match until 18:40. From then to 20:10 the followed cloud drifts 39 km to the north-east; at 19:00, the reference slot (set by hand, as the cloud never reaches 300 km2), it covers 250 km2 at 11.9 km in the median, 12.3 km at the 90th percentile and 12.4 km at the 99th. Cloud-free land solves 0.9 to 1.3 km above the terrain by the same amount at every terrain height, which is a shift of the two images, and each slot is lowered by its land value. The coldest pixel at 19:00 (221.7 K) is met at 12.3 km in the reanalysis; 8.5 to 12.8 km were reported, and the tropopause is at 16.31 km. Thunderstorms take over from 20:50, and the track is ended at 20:10.",
+  "summary_ja": "GOES-16 と GOES-17 の組です。火口上の最も低い輝度温度は 17:30 UTC の 273 K から 17:50 に 226 K へ下がり、18:10〜18:30 は 218 K ですが、噴煙柱が細く 18:40 までは赤外で対応がとれません。その後 20:10 まで北東へ 39 km 流れる雲を追跡し、雲が 300 km2 に届かないため手で選んだ基準時刻 19:00 には面積 250 km2、中央値 11.9 km、90 パーセンタイル 12.3 km、99 パーセンタイル 12.4 km です。雲のない陸地はどの地形高度でも同じだけ 0.9〜1.3 km 高く解かれ、これは 2 つの画像のずれなので、観測枠ごとにその値だけ下げています。19:00 の最も低い輝度温度 221.7 K に対応する高度は再解析で 12.3 km、報告値は 8.5〜12.8 km、圏界面は 16.31 km です。20:50 から雷雲が優勢になるため、追跡は 20:10 で終えています。",
+  "caveats_en": [
+    "The column is too narrow for the infrared match until 18:40 UTC; the first hour is known from the visible bands.",
+    "Cloud-free land solves 0.9 to 1.3 km above the terrain at every terrain height (a shift of the two images); each slot is lowered by it.",
+    "Thunderstorms take over from 20:50 UTC; the track is ended at 20:10."
+  ],
+  "caveats_ja": [
+    "噴煙柱が細く、18:40 UTC までは赤外で対応がとれません。最初の 1 時間は可視バンドの結果です。",
+    "雲のない陸地がどの地形高度でも 0.9〜1.3 km 高く解かれ (2 つの画像のずれ)、観測枠ごとにその値だけ下げています。",
+    "20:50 UTC から雷雲が優勢になるため、追跡は 20:10 で終えています。"
+  ],
+  "check_en": [
+    "The reference slot (19:00 UTC) was set by hand: confirm that the outline there is on the eruption cloud."
+  ],
+  "check_ja": [
+    "基準時刻 (19:00 UTC) は手で選んだものです。その輪郭が噴煙をとらえているか確かめてください。"
+  ],
+  "vis_en": "With the land of each slot taken out (+1.4 to +1.6 km), the visible bands have the column at 11.8 km in the median at 18:13 UTC, 37 minutes after the emission began, and at 12.4 to 12.5 km from 18:23 to 18:43; the cloud that spreads from it is at 10.9 km by 19:33. At 19:00 they give 12.1 km in the median against 11.9 km in the infrared; their 99th percentile is not quoted because of false matches at the vent side.",
+  "vis_ja": "観測枠ごとに陸地の高さ (+1.4〜+1.6 km) を差し引くと、可視バンドでは噴出開始から 37 分後の 18:13 UTC に噴煙柱が中央値 11.8 km、18:23〜18:43 に 12.4〜12.5 km で、そこから広がる雲は 19:33 に 10.9 km です。19:00 の中央値は可視 12.1 km、赤外 11.9 km で、可視の 99 パーセンタイルは火口側の誤対応のため引用しません。"
+}

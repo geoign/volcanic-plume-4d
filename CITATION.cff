@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this database, please cite it as below."
+type: dataset
+title: "VolcanicPlume4D: a database of eruption cloud heights from geostationary stereo (beta)"
+authors:
+  - family-names: Ikegami
+    given-names: Fumihiko
+date-released: 2026-12-11
+url: "https://geoign.github.io/volcanic-plume-4d/"
+repository-code: "https://github.com/geoign/volcanic-plume-4d"
+license: CC-BY-4.0
+keywords:
+  - volcanic plume
+  - eruption cloud
+  - cloud-top height
+  - geostationary satellite
+  - stereo

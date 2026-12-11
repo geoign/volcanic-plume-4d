@@ -1,0 +1,27 @@
+{
+  "id": "shishaldin_20231003",
+  "event_date": "2023-10-03",
+  "onset_utc": "2023-10-03T13:50",
+  "onset_en": "onset at 13:50 UTC",
+  "onset_ja": "13:50 UTC の噴火開始",
+  "reported_km": "12.2",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The cloud is followed from the vent, each slot is tied to land or coast, and the heights agree with the reported 12.2 km and, as far as it can tell, with the temperature.",
+  "rank_reason_ja": "雲を火口から追跡し、観測枠ごとに陸地か海岸で高度を結び付けました。高度は報告値 12.2 km と合い、温度とも判定できる範囲で合います。",
+  "summary_en": "GOES-18 at 67 degrees from the zenith with Himawari-9 at 79 degrees; the eruption began at 13:50 UTC. The two images shift from slot to slot: land stands between -0.1 and +1.5 km and the sea near the coast within 0.5 km of it, and in the slots of 14:00 and 15:00 land, coast and open sea all stand 0.7 to 0.9 km higher than in the slots before and after, so each slot is lowered by its land or coast value. A cloud of 221 to 226 K rises at the vent in the slot of 14:00, the reference slot: 430 km2 at 10.3 km in the median, 12.5 km at the 90th percentile and 12.7 km at the 99th. It grows to 2,500 km2 at 15:00 and drifts south-east (54 km from the vent at 15:00, 80 km at 15:40); until 15:40 its median stays at 8.8 to 9.8 km, the 90th percentile at 11.0 to 12.0 km and the 99th at 12.0 to 12.6 km, against 12.2 km reported. The temperature fits as far as it can tell: in the reanalysis the air cools to 221.8 K at 10.3 km and stays at 221 to 222 K up to 14 km (tropopause 10.17 km), so the coldest pixels (221 to 224 K) say only that the top is above 10 km, and the median temperature (226 to 229 K) is met at 8.6 to 9.0 km. Then the part colder than 235 K shrinks to 70 km2 at 9 km and the track ends at 16:00, while a longer tongue of cloud at 5 to 9 km leaves the volcano to the south-south-east.",
+  "summary_ja": "GOES-18 (天頂角 67 度) とひまわり 9 号 (79 度) の組で、噴火は 13:50 UTC に始まりました。2 つの画像は観測枠ごとにずれ、陸地は -0.1〜+1.5 km、海岸近くの海面はそこから 0.5 km 以内にあり、14:00 と 15:00 の枠では陸地・海岸・外洋がそろって前後の枠より 0.7〜0.9 km 高く出るため、各枠をその陸地か海岸の値で下げています。14:00 の観測枠 (基準時刻) で 221〜226 K の雲が火口で立ち上がり、430 km2 を覆って中央値 10.3 km、90 パーセンタイル 12.5 km、99 パーセンタイル 12.7 km にあります。雲は 15:00 に 2,500 km2 に広がって南東へ流れ (15:00 に火口から 54 km、15:40 に 80 km)、15:40 までの中央値は 8.8〜9.8 km、90 パーセンタイルは 11.0〜12.0 km、99 パーセンタイルは 12.0〜12.6 km で、報告値は 12.2 km です。再解析では気温が 10.3 km で 221.8 K まで下がって 14 km まで 221〜222 K のまま (圏界面 10.17 km) なので、雲の最も冷たい画素 (221〜224 K) は上端が 10 km より上にあることしか示しませんが、輝度温度の中央値 (226〜229 K) は 8.6〜9.0 km にあたり、温度は判定できる範囲で高度と合います。その後 235 K より冷たい部分は 9 km で 70 km2 まで縮んで追跡は 16:00 で終わり、同じころ 5〜9 km の細長い雲が南南東へ火口を離れていきます。",
+  "caveats_en": [
+    "The two images shift from slot to slot; each slot is lowered by its own land or coast value.",
+    "The temperature says only that the top is above 10 km: the air stays at 221 to 222 K from 10.3 to 14 km."
+  ],
+  "caveats_ja": [
+    "2 つの画像は観測枠ごとにずれます。各枠をその枠の陸地か海岸の値で下げています。",
+    "10.3〜14 km の気温が 221〜222 K でほぼ一定のため、温度からは上端が 10 km より上にあることしかわかりません。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

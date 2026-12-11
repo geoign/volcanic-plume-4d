@@ -1,0 +1,27 @@
+{
+  "id": "etna_20240804",
+  "event_date": "2024-08-04",
+  "onset_utc": "2024-08-04T02:30",
+  "onset_en": "eruption from 02:30 UTC; the series covers night and day",
+  "onset_ja": "02:30 UTC に噴火開始 (夜から日中にかけての観測)",
+  "reported_km": "10-12.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The plume is measured and each slot is lowered by cloud-free land, but it is a few Meteosat pixels wide and stands 0.2 to 1.0 km below its temperature: height not fixed to better than 1 km.",
+  "rank_reason_ja": "噴煙は測れ、各観測枠を雲のない陸地で補正していますが、幅は Meteosat の数画素で、温度より 0.2〜1.0 km 低く、高度は 1 km より良くは決まりません。",
+  "summary_en": "Meteosat-10 and Meteosat-9 (46 and 54 degrees from the zenith) observed the eruption that began at 02:30 UTC on 4 August 2024. Over the vent the coldest pixel falls to 236.4 K in the scan of 03:25 and 227.6 K at 03:40 and stays at 228 to 239 K until 07:10; the plume drifts south-east, 13 to 31 km across and up to 750 km2, and is followed from 03:30 to 07:00. Cloud-free land stands at +0.8 to +1.4 km at every terrain height, a shift of the images, and each slot is lowered by it; the plume then stands at 9.2 to 9.9 km in the median of every slot. At the reference slot, 03:45 UTC (scan 03:55), it covers 473 km2 at 9.43 km in the median, 9.61 km at the 90th percentile and 9.81 km at the 99th. Its coldest tenth (229 to 234 K) is met at 10.0 to 10.6 km in the Trapani sounding of 12:00 UTC, 0.2 to 1.0 km above the lowered stereo, and 10 to 12.2 km were reported. The tropopause is at 13.31 km in the reanalysis.",
+  "summary_ja": "Meteosat-10 と Meteosat-9 (天頂角 46 度と 54 度) で、2024 年 8 月 4 日 02:30 UTC に始まったエトナの噴火を観測しました。火口上の最も冷たい画素は 03:25 の走査で 236.4 K、03:40 で 227.6 K に下がり、07:10 まで 228〜239 K を保ちます。噴煙は南東へ流れ、幅 13〜31 km、最大 750 km2 で、03:30 から 07:00 まで追跡しました。雲のない陸地は地形の高さによらず +0.8〜+1.4 km にあり、これは画像のずれなので各観測枠をその値で下げています。補正後の噴煙はどの観測枠でも中央値 9.2〜9.9 km で、基準時刻 03:45 UTC (走査 03:55) では 473 km2、中央値 9.43 km、90 パーセンタイル 9.61 km、99 パーセンタイル 9.81 km です。最も冷たい 1 割 (229〜234 K) はトラパニの 12:00 UTC のラジオゾンデで 10.0〜10.6 km に当たり、補正後のステレオ高度より 0.2〜1.0 km 高く、報告値は 10〜12.2 km、再解析の圏界面は 13.31 km です。",
+  "caveats_en": [
+    "Height not fixed to better than 1 km: a plume a few Meteosat pixels wide is solved up to 1 km too low.",
+    "Each slot is lowered by its cloud-free land (+0.96 km at the reference slot); as solved, the stereo is level with the height of the temperature."
+  ],
+  "caveats_ja": [
+    "高度の基準は 1 km より良くは決まりません。幅が Meteosat の数画素しかない噴煙は、最大 1 km 低く解かれます。",
+    "各観測枠を雲のない陸地の値で下げています (基準時刻で +0.96 km)。補正前のステレオ高度は、温度に対応する高度と同じ高さです。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

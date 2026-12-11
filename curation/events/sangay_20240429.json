@@ -1,0 +1,33 @@
+{
+  "id": "sangay_20240429",
+  "event_date": "2024-04-29",
+  "onset_utc": "2024-04-29T12:18",
+  "onset_en": "onset at 12:18 UTC, by day",
+  "onset_ja": "12:18 UTC に噴火開始 (日中)",
+  "reported_km": "12.2",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "From 13:05 infrared stereo, visible stereo and the cloud temperature agree, but the column of the first half hour (13.2 to 13.5 km by its temperature) is not resolved by the stereo.",
+  "rank_reason_ja": "13:05 以降は赤外と可視のステレオと雲の温度が合いますが、最初の 30 分の噴煙柱 (温度では 13.2〜13.5 km) はステレオで測れていません。",
+  "summary_en": "GOES-16 with GOES-18 (at 67 degrees from the zenith); the onset was at 12:18 UTC, by day. The coldest pixel over the vent falls from 259 K at 12:25 to 214.4 K at 12:35 and is 216.5 K at 12:45, but in the scans of 12:35 to 12:55 hardly a node of the cold column is accepted. From 13:05 the cloud is followed, 180 to 300 km2, drifting south-west at 6 m/s; at the reference slot, 13:30, set by hand because the cloud is smaller than 300 km2, it covers 242 km2 at 12.57 km in the median, 13.00 km at the 90th percentile and 13.12 km at the 99th, and it sinks to 11.6 to 12.0 km by 14:35. From 13:05 three measures agree: the infrared stereo (12.7 km in the median, 12.8 km at the 90th percentile), the visible bands (12.6 km in the median) and the temperature of the coldest pixel (220.3 K, 12.8 km in the reanalysis); 12.2 km was reported, and the tropopause is at 17.47 km. The track ends at 15:30, before it would take thunderstorms 160 km south-east of the volcano.",
+  "summary_ja": "GOES-16 と GOES-18 (天頂角 67 度) で解析しました。サンガイの噴火は 12:18 UTC の日中に始まり、火口上の最低輝度温度は 12:25 の 259 K から 12:35 に 214.4 K、12:45 に 216.5 K へ下がりますが、12:35〜12:55 の走査では冷たい噴煙柱の節点がほとんど採用されません。13:05 からは 180〜300 km2 の雲が 6 m/s で南西へ流れるのを追跡でき、雲が 300 km2 より小さいため手で決めた基準時刻 13:30 には 242 km2 で、中央値 12.57 km、90 パーセンタイル 13.00 km、99 パーセンタイル 13.12 km です。その後 14:35 までに 11.6〜12.0 km に下がります。13:05 以降は、赤外のステレオ (中央値 12.7 km、90 パーセンタイル 12.8 km)、可視バンド (中央値 12.6 km)、最低輝度温度 (220.3 K、再解析で 12.8 km) の 3 つが合い、報告値は 12.2 km、圏界面は 17.47 km です。追跡は、火山の南東 160 km の雷雲を取り込む前の 15:30 で終えています。",
+  "caveats_en": [
+    "The column of the first half hour is not resolved in the infrared stereo; by the temperature of its coldest pixel it stood at 13.2 to 13.5 km.",
+    "Cloud-free land stands at +0.8 km in the median of 23 slots and the sea near the coast at 0.0 km; the series is not lowered.",
+    "After 14:35 the cloud is smaller than 80 km2 and has no height."
+  ],
+  "caveats_ja": [
+    "最初の 30 分の噴煙柱は赤外のステレオで測れていません。最低輝度温度からは 13.2〜13.5 km にありました。",
+    "雲のない陸地は 23 観測枠の中央値で +0.8 km、海岸近くの海は 0.0 km です。系列は下げていません。",
+    "14:35 より後は雲が 80 km2 より小さく、高さが出ません。"
+  ],
+  "check_en": [
+    "The reference slot (13:30) was set by hand because the cloud is small: confirm that the outline there is on the eruption cloud drifting south-west."
+  ],
+  "check_ja": [
+    "基準時刻 13:30 は雲が小さいため手で決めたものです。そこでの輪郭が南西へ流れる噴煙に乗っているかを確かめてください。"
+  ],
+  "vis_en": "The visible bands have the column from 12:25 (45 km2 at 9.8 km) and the drifting cloud from 13:05 at 12.6 km in the median, then 11.8 to 12.3 km until 13:55; their heights above 13.5 km in the first half hour (14.8 km in the median at 12:35, 14.3 km at 12:45) are not supported by the temperature of the cloud and are not quoted.",
+  "vis_ja": "可視バンドでは 12:25 から噴煙柱 (45 km2、9.8 km) が写り、13:05 から流れる雲は中央値 12.6 km、13:55 までに 11.8〜12.3 km です。最初の 30 分の 13.5 km を超える高さ (12:35 に中央値 14.8 km、12:45 に 14.3 km) は雲の温度に支持されないため引用しません。"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "sinabung_20190609",
+  "event_date": "2019-06-09",
+  "onset_utc": "2019-06-09T09:28",
+  "onset_en": "eruption at 09:28 UTC, by day",
+  "onset_ja": "09:28 UTC の噴火 (昼間)",
+  "reported_km": "9.5-16.8",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The eruption cloud is followed as a cold spot among anvils, but it is three Meteosat-8 pixels wide (solved up to 1 km too low), and its first two scans have no accepted node.",
+  "rank_reason_ja": "噴煙はかなとこ雲の中の冷たい部分として追跡できましたが、幅が Meteosat-8 の 3 画素しかなく (最大 1 km 低く解ける)、最初の 2 回の走査では点が採用されていません。",
+  "summary_en": "Himawari-8 with Meteosat-8, paired at :00, :20, :30 and :50 of each hour. Thunderstorm anvils fill the box, and the eruption cloud is a spot colder than the cloud around it: over the vent the coldest pixel is 244 to 249 K in the scans of 09:23 and 09:35 UTC and 205 K at 09:53, when 150 km2 colder than 212 K lie 21 km west of the vent. No node of the spot is accepted at 09:53 and 10:05; with a limit of 220 K it is followed from 10:23 to 11:05 while it drifts west-south-west at 15 m/s, 49 to 88 km from the vent, and then it warms to 214 K and is lost among the anvils. In the reference slot, set by hand (10:30 UTC, scan 10:35), it covers 405 km2 at 12.64 km in the median, 13.75 km at the 90th percentile and 13.84 km at the 99th (coldest pixel 206.3 K). In the reanalysis the coldest pixel (205 to 206 K) is met at 14.3 to 14.7 km and the median temperature of the cloud (210 K) at 13.8 km, where the stereo has its top at 13.8 to 14.0 km and its median at 12.3 to 12.7 km. 9.5 to 16.8 km were reported, and the tropopause was at 16.29 km.",
+  "summary_ja": "ひまわり 8 号と Meteosat-8 の組 (毎時 :00、:20、:30、:50 の観測枠) で、領域を埋めるかなとこ雲の中で、噴煙は周りより冷たい部分として見えます。火口上の最も冷たい画素は 09:23 と 09:35 UTC の走査で 244〜249 K、09:53 に 205 K で、このとき 212 K より冷たい 150 km2 の雲が火口の西 21 km にありました。09:53 と 10:05 にはこの雲の点が採用されず、220 K を境に 10:23〜11:05 に追跡でき、雲は西南西へ 15 m/s で火口から 49〜88 km まで流れたのち 214 K に暖まって、かなとこ雲に紛れました。手で選んだ基準時刻 (10:30 UTC、走査 10:35) では 405 km2 で中央値 12.64 km、90 パーセンタイル 13.75 km、99 パーセンタイル 13.84 km です (最も冷たい画素 206.3 K)。再解析では最も冷たい画素 (205〜206 K) が 14.3〜14.7 km、雲の中央の温度 (210 K) が 13.8 km にあたり、これに対しステレオでは頂部が 13.8〜14.0 km、中央値が 12.3〜12.7 km です。報告値は 9.5〜16.8 km、圏界面は 16.29 km です。",
+  "caveats_en": [
+    "The cloud is three Meteosat-8 pixels wide, and so narrow a cloud is solved up to 1 km too low.",
+    "No surface is cloud-free in these slots; the registration was measured on the coastline in the morning.",
+    "The track covers four slots (10:20 to 11:00 UTC)."
+  ],
+  "caveats_ja": [
+    "雲の幅は Meteosat-8 の 3 画素で、このように細い雲は最大 1 km 低く解けます。",
+    "これらの観測枠には雲のない地表がなく、位置合わせは朝の海岸線で測ったものです。",
+    "追跡は 4 観測枠 (10:20〜11:00 UTC) だけです。"
+  ],
+  "check_en": [
+    "The reference slot (10:30 UTC) was set by hand: is the outline there on the eruption cloud?"
+  ],
+  "check_ja": [
+    "基準時刻 (10:30 UTC) は手で選んでいます。その時刻の輪郭が噴煙をとらえているかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

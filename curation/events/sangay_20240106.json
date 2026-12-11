@@ -1,0 +1,29 @@
+{
+  "id": "sangay_20240106",
+  "event_date": "2024-01-06",
+  "onset_utc": "2024-01-06T19:50",
+  "onset_en": "onset at 19:50 UTC, by day",
+  "onset_ja": "19:50 UTC に噴火開始 (日中)",
+  "reported_km": "12.2-14.0",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "Both pulses are followed from the vent and agree with their temperature (0.3 to 0.8 km) and with the visible bands; the flagged jump at 22:40 coincides with the second pulse appearing over the vent.",
+  "rank_reason_ja": "2 回の噴出を火口から追跡でき、温度 (0.3〜0.8 km) や可視バンドと合います。22:40 の中心の跳びは、2 回目の噴煙が火口上に現れた時刻と一致します。",
+  "summary_en": "GOES-16 with GOES-18; the onset was at 19:50 UTC, by day. There are two pulses: a cloud of 330 km2 at 12.7 km at 21:10 that drifts west and sinks, and a second one that stands over the vent from about 22:40. At the reference slot, 22:50, the second pulse covers 405 km2 at 14.28 km in the median, 15.07 km at the 90th percentile and 15.46 km at the 99th (coldest pixel 215.4 K); it drifts west and sinks to 11.7 km within an hour. In the reanalysis the coldest pixel of the first pulse (222.3 K) is met at 12.4 km and that of the second (215 K) at 13.5 km, 0.3 to 0.8 km below the stereo medians. 12.2 to 14.0 km were reported, and the tropopause is at 17.42 km.",
+  "summary_ja": "GOES-16 と GOES-18 で解析しました。サンガイの噴火は 19:50 UTC の日中に始まり、噴出は 2 回ありました。1 回目は 21:10 に 330 km2、12.7 km の雲で、西へ流れながら下がります。2 回目は 22:40 ごろから火口上に現れ、基準時刻 22:50 に 405 km2 で中央値 14.28 km、90 パーセンタイル 15.07 km、99 パーセンタイル 15.46 km (最低輝度温度 215.4 K) で、その後西へ流れて1 時間以内に 11.7 km まで下がります。再解析では、1 回目の最低輝度温度 222.3 K は 12.4 km、2 回目の 215 K は 13.5 km に対応し、ステレオの中央値より 0.3〜0.8 km 低い値です。報告値は 12.2〜14.0 km、圏界面は 17.42 km です。",
+  "caveats_en": [
+    "By day the warm mountain land is not usable as a check; the sea near the coast stands at +0.45 km and the series is not lowered."
+  ],
+  "caveats_ja": [
+    "日中の暖かい山地は地表の検証に使えません。海岸近くの海は +0.45 km で、系列は下げていません。"
+  ],
+  "check_en": [
+    "The followed cloud centre moves 63 km from 22:30 to 22:40: confirm that this is the change from the first pulse, which has drifted west, to the second pulse over the vent."
+  ],
+  "check_ja": [
+    "追跡した雲の中心が 22:30 から 22:40 の間に 63 km 動きます。西へ流れた 1 回目の噴煙から、火口上の 2 回目の噴煙への切り替わりであることを確かめてください。"
+  ],
+  "vis_en": "By day the visible bands have the first pulse at 12.8 km in the median and 13.4 km at the 90th percentile at 21:05, sinking to 9.6 km at 22:45 as it drifts 75 km west, within 0.4 km of the infrared heights until 21:40 and 1 km above them afterwards; the second pulse stands over the vent at 22:45 at 14.5 km in the median and 14.8 km at the 90th percentile.",
+  "vis_ja": "日中の可視バンドでは、1 回目の噴煙が 21:05 に中央値 12.8 km、90 パーセンタイル 13.4 km で、西へ 75 km 流れながら 22:45 に 9.6 km まで下がり、21:40 までは赤外の高さと 0.4 km 以内、その後は 1 km 高い値です。2 回目の噴煙は 22:45 に火口上で中央値 14.5 km、90 パーセンタイル 14.8 km です。"
+}

@@ -1,0 +1,6 @@
+# local tooling that is not part of the published database
+.claude/
+__pycache__/
+*.pyc
+/local.toml
+/build/

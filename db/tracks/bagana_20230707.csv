@@ -1,0 +1,2 @@
+slot,scan_utc,area_km2,h_p50_km,h_p90_km,h_p99_km,h_max_km,bt_min_K,bt_median_K,centre_lon,centre_lat,centre_km,centre_bearing,extent_km,bt_cold_tenth_K,h_stereo_cold_tenth_km,dt_pair_s,at_ceiling_pct,clipped,reference
+2023-07-07T09:30,09:35:30,26335,15.14,16.36,18.31,20.65,184.1,209.5,155.040,-5.156,110,351,183,194.3,15.63,+42,0.0,,yes

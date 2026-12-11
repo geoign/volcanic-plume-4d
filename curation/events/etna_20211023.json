@@ -1,0 +1,31 @@
+{
+  "id": "etna_20211023",
+  "event_date": "2021-10-23",
+  "onset_utc": "2021-10-23T08:20",
+  "onset_en": "eruption from 08:20 UTC, by day",
+  "onset_ja": "08:20 UTC に噴火開始 (日中)",
+  "reported_km": "9.1-13",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "No surface could be checked on this cloudy day, so the series is solved without a shift and its level is not fixed to better than 1 km; the temperature agrees within 0.5 km.",
+  "rank_reason_ja": "曇りの日で地表による確認ができず、画像のずれを入れずに解いたため、高度の基準は 1 km より良くは決まりません。温度とは 0.5 km 以内で合います。",
+  "summary_en": "Meteosat-11 and Meteosat-8 (46 and 52 degrees from the zenith) observed the eruption that began at 08:20 UTC on 23 October 2021. The cloud shows in the scan of 09:10 (23 km2, 226 K) and is followed from the scan of 09:25, drifting east at 20 m/s: 1,697 km2 at the reference slot, 3,200 km2 at 10:40 and 300 km from the volcano at 13:10. At the reference slot, 09:45 UTC (scan 09:55), it stands at 11.94 km in the median, 13.36 km at the 90th percentile and 14.13 km at the 99th; its median stays between 10.6 and 12.2 km except from 10:55 to 11:25 (8.9 to 10.0 km). The coldest tenth (214.0 K) stands at 12.66 km, within 0.5 km of the height of its temperature in the Trapani sounding of 12:00 UTC (12.24 km), and 9.1 to 13 km were reported. The tropopause is at 13.53 km in the reanalysis and 11.79 km in the Trapani sounding.",
+  "summary_ja": "Meteosat-11 と Meteosat-8 (天頂角 46 度と 52 度) で、2021 年 10 月 23 日 08:20 UTC に始まったエトナの噴火を観測しました。雲は 09:10 の走査に現れ (23 km2、226 K)、09:25 の走査から追跡しました。雲は 20 m/s で東へ流れ、基準時刻に 1,697 km2、10:40 に 3,200 km2 となり、13:10 には火山から 300 km 離れています。基準時刻 09:45 UTC (走査 09:55) の高度は中央値 11.94 km、90 パーセンタイル 13.36 km、99 パーセンタイル 14.13 km で、中央値は 10:55〜11:25 (8.9〜10.0 km) を除き 10.6〜12.2 km にあります。最も冷たい 1 割 (214.0 K) は 12.66 km で、トラパニの 12:00 UTC のラジオゾンデでその温度に対応する高度 (12.24 km) と 0.5 km 以内で合い、報告値は 9.1〜13 km です。圏界面は再解析で 13.53 km、トラパニのゾンデで 11.79 km です。",
+  "caveats_en": [
+    "A cloudy day: land and sea stand at +5 to +8 km and give no surface check.",
+    "The shift of -0.34 column measured between the two images is the parallax of low cloud, so the series is solved without a shift (the two Meteosats agree to 0.04 column at Sicily on a clear day); the height is not fixed to better than 1 km."
+  ],
+  "caveats_ja": [
+    "曇りの日で、陸地と海は +5〜+8 km に解かれ、地表による確認ができません。",
+    "2 つの画像の間で測った -0.34 列のずれは下層雲の視差でした。そのためずれを入れずに解いています (晴れた日のシチリアでは 2 機は 0.04 列以内で一致します)。高度の基準は 1 km より良くは決まりません。"
+  ],
+  "check_en": [
+    "From 10:55 to 11:25 UTC the median drops to 8.9 to 10.0 km: check whether a lower cloud has joined the outline in those slots."
+  ],
+  "check_ja": [
+    "10:55〜11:25 UTC に中央値が 8.9〜10.0 km に下がります。この観測枠で低い雲が輪郭に加わっていないか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

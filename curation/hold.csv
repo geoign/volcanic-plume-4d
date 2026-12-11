@@ -1,0 +1,3 @@
+# Events whose analysis is under way: listed in the catalogue as "not analysed yet", without files. Remove the row when the series is solved and tracked.
+id,lon,lat,pair,reason_en,reason_ja
+fukutokuokanoba_20210814,141.481,24.285,H08+GK2A,"Analysis under way: the intermittent eruption clouds of 13 to 15 August 2021 are being solved (Himawari-8 with GEO-KOMPSAT-2A).","解析中です。2021 年 8 月 13〜15 日の間欠的な噴煙を、ひまわり 8 号と GK-2A の組で解いているところです。"

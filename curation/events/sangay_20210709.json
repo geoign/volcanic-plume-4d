@@ -1,0 +1,25 @@
+{
+  "id": "sangay_20210709",
+  "event_date": "2021-07-09",
+  "onset_utc": "2021-07-09T23:15",
+  "onset_en": "onset at 23:15 UTC, by night",
+  "onset_ja": "23:15 UTC に噴火開始 (夜間)",
+  "reported_km": "11.0",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "No cold cloud rises over the vent: the coldest pixel falls only by 6 K to 260 K, nothing colder than 245 K appears, and no cloud is followed.",
+  "rank_reason_ja": "火口上に冷たい雲が上がりません。最低輝度温度は 6 K 下がって 260 K になるだけで、245 K より冷たい雲は現れず、追跡できる雲がありません。",
+  "summary_en": "GOES-16 with GOES-17; the onset was at 23:15 UTC, by night. There is no result: the coldest pixel over the vent falls from 266 K to 260 K in the slot of 23:20 and is back at 263 to 264 K in the next ones. No cloud colder than 245 K appears, and the tracker follows nothing. The cloud over the vent stands at 5.6 to 6.6 km at its 90th percentile, a kilometre above the summit, while 11.0 km was reported.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火開始は 23:15 UTC (夜間) ですが、結果は得られませんでした。火口上の最低輝度温度は 23:20 の観測枠で 266 K から 260 K に下がり、次の観測枠では 263〜264 K に戻ります。245 K より冷たい雲は現れず、追跡できる雲はありません。火口上の雲は 90 パーセンタイルで 5.6〜6.6 km と山頂より 1 km 上にあるだけで、報告値は 11.0 km です。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: look at the slots after 23:20 for an eruption cloud leaving the vent that the stereo could have measured."
+  ],
+  "check_ja": [
+    "追跡した雲がありません。23:20 以降の観測枠に、ステレオで測れたはずの火口を離れる噴煙がないかを見てください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

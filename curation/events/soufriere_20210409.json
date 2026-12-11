@@ -1,0 +1,37 @@
+{
+  "id": "soufriere_20210409",
+  "event_date": "2021-04-09",
+  "onset_utc": "2021-04-09T12:41",
+  "onset_en": "first explosion at 12:41 UTC, by day",
+  "onset_ja": "12:41 UTC の最初の爆発 (日中)",
+  "reported_km": "16-20",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The jumps of the outline are later explosions joining and the level agrees with the temperature, but Meteosat-11 could not be registered and the first column is not resolved.",
+  "rank_reason_ja": "輪郭の跳びは後の爆発の雲が加わったもので、高度は温度と合います。ただし Meteosat-11 の位置合わせができず、最初の爆発の噴煙柱は解けていません。",
+  "summary_en": "The pair is GOES-16 with Meteosat-11 at 70 degrees from the zenith, in 70 slots to 06:00 UTC on 10 April. The column of the first explosion is a few pixels wide and not matched; its cloud is followed from 13:50, 83 km east-north-east of the vent (611 km2, 14.5 km in the median), and in this first hour its coldest tenth stands 1.1 to 1.5 km above the height of its temperature. A second, larger explosion comes before the scan of 19:20 (198.3 K over the vent, 14.0 to 15.4 km in the median there until 21:20), and from 16:50 the followed cloud takes in the clouds of the later explosions and grows to 20,000 to 30,000 km2 overnight; from 16:00 to 01:00 its coldest tenth stands within 0.4 km of the height of its temperature. At the reference slot, 03:00 on 10 April (24,500 km2), it gives 12.9 km in the median, 15.7 km at the 90th percentile and 17.4 km at the 99th; its median temperature (218.7 K) is met at 12.8 km and its coldest tenth (198.1 K) at 15.9 km, 1.0 km above the stereo. 16 to 20 km were reported, and the tropopause is at 16.85 km.",
+  "summary_ja": "GOES-16 と Meteosat-11 (天頂角 70 度) の組で、4 月 10 日 06:00 UTC までの 70 枠を解いています。最初の爆発の噴煙柱は数画素の幅で対応がとれず、その雲を 13:50 から火口の東北東 83 km で追跡し (611 km2、中央値 14.5 km)、この最初の 1 時間は最も冷たい 1 割がその温度に対応する高度より 1.1〜1.5 km 高く出ます。19:20 の走査の前にさらに大きな爆発があり (火口上 198.3 K、21:20 まで火口上の中央値 14.0〜15.4 km)、16:50 からは後の爆発の雲が追跡した雲に加わって、夜のうちに 20,000〜30,000 km2 に広がります。16:00〜01:00 の最も冷たい 1 割は、その温度に対応する高度と 0.4 km 以内で合います。基準時刻 4 月 10 日 03:00 (24,500 km2) は中央値 12.9 km、90 パーセンタイル 15.7 km、99 パーセンタイル 17.4 km で、温度の中央値 218.7 K は 12.8 km、最も冷たい 1 割 (198.1 K) はステレオより 1.0 km 高い 15.9 km に対応します。報告値は 16〜20 km、圏界面は 16.85 km です。",
+  "caveats_en": [
+    "Meteosat-11 could not be registered on the coasts; the images are solved as they are, with cloud-free land at -0.2 to +1.0 km by day and no offset applied.",
+    "The column of the first explosion is a few pixels wide and not matched; in the first hour the cloud stands 1.1 to 1.5 km above the height of its temperature.",
+    "From 16:50 UTC the followed cloud is the umbrella of several explosions.",
+    "Points above 20 km stand at the rim and are not quoted."
+  ],
+  "caveats_ja": [
+    "Meteosat-11 は海岸線で位置合わせができず、画像はそのまま解いています。日中の雲のない陸地は -0.2〜+1.0 km で、補正はしていません。",
+    "最初の爆発の噴煙柱は数画素の幅で対応がとれません。最初の 1 時間は雲がその温度に対応する高度より 1.1〜1.5 km 高く出ます。",
+    "16:50 UTC 以降の追跡した雲は、複数の爆発による傘型噴煙です。",
+    "20 km を超える点は雲の縁にあり、引用しません。"
+  ],
+  "check_en": [
+    "The outline moves 196 km from 16:30 to 16:50 UTC and 90 km from 17:00 to 17:20: confirm that this is the cloud of later explosions joining.",
+    "At the reference slot (03:00 UTC on 10 April) the followed cloud is centred 157 km from the vent: confirm that it is still the umbrella of the eruption."
+  ],
+  "check_ja": [
+    "輪郭の中心が 16:30〜16:50 UTC に 196 km、17:00〜17:20 に 90 km 動きます。後の爆発の雲が加わったものか確かめてください。",
+    "基準時刻 (4 月 10 日 03:00 UTC) の追跡した雲は中心が火口から 157 km にあります。まだ噴火の傘型噴煙か確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

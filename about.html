@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>About and sources | VolcanicPlume4D</title>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap prose">
+  <p id="beta-note"></p>
+
+  <div data-lang="en">
+    <h1>About and sources</h1>
+
+    <h2 id="about">About this site</h2>
+    <p>VolcanicPlume4D is a database of the height and shape of volcanic eruption clouds, derived from the images of two geostationary weather satellites. When two satellites see the same cloud from different directions, its position in the two images differs, and the difference grows with the height of the cloud. The cloud-top height follows from this difference (the parallax). No temperature profile is assumed, so the height is found for a cloud in the stratosphere as well.</p>
+    <p>This site is a beta. Most events are trial solves that no person has checked by eye yet. Its pages, data files and ranks may change without notice. Do not use it for aviation or hazard decisions.</p>
+
+    <h2 id="method">Method</h2>
+    <p>The satellites are Himawari-8 and -9 (JMA), GOES-16 to GOES-19 (NOAA), GK-2A (KMA) and Meteosat (EUMETSAT). Two of them that see the same volcano at the same time form a pair. Mainly the infrared bands near 10 µm are used (2 km pixels, 3 km for Meteosat), so a height is obtained by day and by night every 10 minutes (every 15 minutes with Meteosat). One such pair of images is called a slot on this site.</p>
+    <p>Heights are found at the nodes of a longitude–latitude grid with a spacing of 0.02 degrees (about 2 km). Candidate heights are placed above a node one after the other; for each, the image patterns at the two places where a point of that height would appear are compared, and the height with the best agreement is taken. The difference between the times at which the two satellites scan a place, and the motion of the cloud in that time, are corrected. Nodes with a weak match and nodes that disagree with their neighbours are rejected.</p>
+    <p>Among the solved nodes, the cold cloud that stays connected to the vent from slot to slot is followed as the eruption cloud. The numbers of an event (median, 90th and 99th percentile, area) are computed from the nodes of this followed cloud. The reference slot is the slot in which the median brightness temperature of the followed cloud is lowest, and the heights that stand for an event are those of this slot: the cloud is then most opaque, and the stereo height is closest to the cloud top.</p>
+    <p>When the two images are shifted against each other, all heights come out too high or too low. Each slot is therefore checked for cloud-free land and sea that solve near sea level, and the difference is subtracted. Where no surface is visible, as on nights in the tropics, the slot is corrected so that the thunderstorm anvils around stand at the height of their temperature.</p>
+    <p>A dense eruption cloud in daylight is also solved in the visible band at 0.64 µm (0.5 km pixels) and compared with the infrared result. The tropopause shown for comparison comes from the NCEP/NCAR reanalysis or from a radiosonde nearby.</p>
+
+    <h2 id="scope">What is in the database</h2>
+    <p>Two kinds of eruptions are listed. The first are all events that this project tried to analyse. The second are all eruptions in Volcanoes of the World of the Global Volcanism Program (GVP, Smithsonian Institution) with a Volcanic Explosivity Index (VEI) of 3 or more whose activity reaches 7 July 2015 or later. Himawari-8 began operation on 7 July 2015. An eruption of the second kind that was not analysed has a page as well, with the reason.</p>
+    <p>The eruption of Hunga Tonga–Hunga Ha'apai of 15 January 2022 is a finished product: it was screened by comparison with the slots before and after, and checked against other observations. The other events are trial solves, made by one run of the same method.</p>
+
+    <h2 id="ranks">Ranks</h2>
+    <p>Events are sorted into five ranks by how far the result can be trusted. A rank was assigned from the notes of the analysis and has not been checked by eye yet. Once an event has been checked, its page says that the rank was set after a check by eye.</p>
+  </div>
+
+  <div data-lang="ja">
+    <h1>概要と出典</h1>
+
+    <h2 id="about-ja">このサイトについて</h2>
+    <p>VolcanicPlume4D は火山の噴煙の高度と形を 2 機の静止気象衛星の画像から求めて収めたデータベースです。同じ雲を 2 機の衛星が別の方向から見ると、雲が高いほど 2 枚の画像の上で位置が大きくずれます。このずれ (視差) から雲頂の高度を求めます。気温の分布を仮定しないので、成層圏に届いた噴煙でも高度が決まります。</p>
+    <p>このサイトはベータ版です。大半の噴火は試し解きの段階で、人の目による確認はまだ済んでいません。ページ、データファイル、ランクは予告なく変わることがあります。航空の運航や防災の判断には使わないでください。</p>
+
+    <h2 id="method-ja">求め方</h2>
+    <p>使う衛星はひまわり 8 号・9 号 (気象庁)、GOES-16 から GOES-19 (NOAA)、GK-2A (韓国気象庁)、Meteosat (EUMETSAT) です。このうち同じ火山を同じ時刻に見ている 2 機の画像を組にします。主に 10 µm 前後の赤外バンド (解像度は 2 km、Meteosat は 3 km) を使うので、昼も夜も 10 分ごと (Meteosat は 15 分ごと) に高度が得られます。この 1 回分の画像の組を、このサイトでは観測枠と呼びます。</p>
+    <p>高度は、経度と緯度が 0.02 度 (約 2 km) おきの格子の節点ごとに求めます。節点の上に高度の候補を順に置き、その高度の点が 2 枚の画像に写る位置の模様を比べて、最もよく合う高度を選びます。2 機の衛星が同じ場所を走査する時刻の差と、そのあいだの雲の動きは補正します。模様の合い方が弱い節点と、周りの節点と食い違う節点は除きます。</p>
+    <p>解けた節点のうち、火口から時間を追ってつながっている冷たい雲を、噴煙として追跡します。噴火ごとの数値 (中央値、90 パーセンタイル、99 パーセンタイル、面積) は、追跡した雲の節点から計算しています。追跡した雲の輝度温度の中央値が最も低い観測枠を基準時刻とし、噴火を代表する高度にはこの時刻の値を使います。雲が最も不透明で、ステレオの高度が雲頂に近い時刻だからです。</p>
+    <p>2 枚の画像の位置が互いにずれていると、高度は全体に高く、または低く出ます。そこで、雲のない陸地や海が海抜 0 km の近くに解けているかを観測枠ごとに調べ、ずれている分を引いています。地表が見えない夜の熱帯などでは、周囲のかなとこ雲の高度がその雲の温度に対応する高度と合うように補正します。</p>
+    <p>昼間の濃い噴煙は 0.64 µm の可視バンド (解像度 0.5 km) でも解いて赤外の結果と比べています。比較のために示す圏界面の高度は NCEP/NCAR 再解析か、近くのラジオゾンデの観測から求めた値です。</p>
+
+    <h2 id="scope-ja">収録の範囲</h2>
+    <p>収めている噴火は 2 種類です。1 つは本研究で解析を試みたすべての噴火です。もう 1 つはスミソニアン協会の Global Volcanism Program (GVP) がまとめた Volcanoes of the World にある噴火のうち、火山爆発指数 (VEI) が 3 以上で、活動が 2015 年 7 月 7 日以降に及ぶすべての噴火です。2015 年 7 月 7 日は、ひまわり 8 号が運用を始めた日です。後者のうち解析していない噴火にもページがあり、解析していない理由を書いています。</p>
+    <p>フンガ・トンガ＝フンガ・ハアパイの 2022 年 1 月 15 日の噴火は、前後の時刻との比較による選別と、他の観測との照合を済ませた完成版のプロダクトです。ほかの噴火は同じ手法で 1 回解いただけの試し解きです。</p>
+
+    <h2 id="ranks-ja">ランク</h2>
+    <p>結果をどこまで信頼できるかによって、噴火を 5 つのランクに分けています。ランクは解析の記録をもとに付けたもので、目視での確認はまだ済んでいません。確認が済んだ噴火のページには、目視で確認したランクであることを表示します。</p>
+  </div>
+
+  <table id="rank-table"></table>
+
+  <div data-lang="en">
+    <h2 id="limits">Limits of the numbers</h2>
+    <p>In thin cloud the infrared stereo returns a height between the cloud and the layer below it. Read such a height as a lower limit. At Hunga this holds from about 10:00 UTC on 15 January and for all of 16 January: the lidar of the CALIPSO satellite saw layers at 26 to 31 km where this product has 22 to 25 km.</p>
+    <p>An eruption cloud only a few pixels wide is not solved, or is solved too low. The narrow column of the first minutes of an eruption is of this kind.</p>
+    <p>A pair of satellites that stand close together (such as Himawari with GK-2A in the tropics) has an expected error above 2 km.</p>
+    <p>In an event marked † the followed outline belongs to thunderstorm cloud or other cloud around, not to the eruption cloud; the text of its page gives the height of the eruption cloud. In an event marked ‡ the height is known to 1 km or worse.</p>
+    <p>Every number is a cloud-top height. It says nothing about the thickness of the cloud or the amount of ash.</p>
+
+    <h2 id="licence">Terms of use</h2>
+    <p>The figures, numbers and height files of this site are results of this work and are offered under CC BY 4.0. When you use them, name this database as under “How to cite” below, and name the satellite data as given on each page. The programs of the site are published under the MIT licence.</p>
+    <p>The satellite images themselves are not redistributed. For events with a Meteosat as the reference satellite, figures with the image in the background are not shown either. Fields that come from GVP (dates of an eruption, VEI, volcano number) are data of GVP and are not covered by CC BY 4.0.</p>
+    <p>The data of this site were derived in this work from the satellite data of the agencies; they are not an official product of any agency.</p>
+
+    <h2 id="cite">How to cite</h2>
+    <p class="cite" id="cite-en"></p>
+    <p>When you cite a single event, add the URL of its page.</p>
+
+    <h2 id="contact">Contact</h2>
+    <p>Please report errors and ask questions in the Issues of the <a class="repo-link" href="#">GitHub repository</a>.</p>
+  </div>
+
+  <div data-lang="ja">
+    <h2 id="limits-ja">数値の限界</h2>
+    <p>薄い雲では、赤外のステレオは雲とその下にある層のあいだの高度を返します。この高度は下限として読んでください。フンガの噴火では 1 月 15 日 10 時 (UTC) ごろ以降と 16 日がこれに当たります。CALIPSO 衛星のライダーが 26〜31 km に観測した層を、このプロダクトは 22〜25 km としています。</p>
+    <p>幅が数画素しかない噴煙は、解けないか、実際より低く解けます。噴火が始まった直後の細い噴煙がこれに当たります。</p>
+    <p>2 機の衛星の間隔が狭い組 (熱帯でのひまわりと GK-2A など) では、見込みの誤差が 2 km を超えます。</p>
+    <p>† の付いた噴火では、追跡した輪郭は周囲の積乱雲などのもので、噴煙のものではありません。噴煙の高度は各ページの本文に書いています。‡ の付いた噴火では、高度の確かさが 1 km より粗くなっています。</p>
+    <p>どの数値も雲頂の高度で、雲の厚さや火山灰の量は表しません。</p>
+
+    <h2 id="licence-ja">データの利用条件</h2>
+    <p>このサイトの図、数値、高度のファイルは本研究の成果で、CC BY 4.0 で提供します。利用するときは下の「引用のしかた」のとおりにこのデータベースを示し、各ページにある衛星データの出典もあわせて示してください。サイトのプログラムは MIT ライセンスで公開しています。</p>
+    <p>衛星の画像そのものは再配布していません。Meteosat を基準の衛星にした噴火では、画像を背景にした図も載せていません。GVP に由来する項目 (噴火の期間、VEI、火山番号) は GVP のデータで、CC BY 4.0 の対象ではありません。</p>
+    <p>このサイトのデータは本研究で各機関の衛星データから導出したもので、どの機関の公式なプロダクトでもありません。</p>
+
+    <h2 id="cite-ja-h">引用のしかた</h2>
+    <p class="cite" id="cite-ja"></p>
+    <p>個々の噴火を引用するときは、その噴火のページの URL を添えてください。</p>
+
+    <h2 id="contact-ja">連絡先</h2>
+    <p>誤りの指摘や質問は、<a class="repo-link" href="#">GitHub のリポジトリ</a>の Issues に書いてください。</p>
+  </div>
+
+  <h2 id="sources"><span data-lang="en">Sources</span><span data-lang="ja">出典</span></h2>
+
+  <h3><span data-lang="en">Satellite images</span><span data-lang="ja">衛星画像</span></h3>
+  <ul class="refs">
+    <li>Himawari-8 and Himawari-9 AHI: Japan Meteorological Agency (JMA). JMA Himawari-8/9, accessed in 2026 from the NOAA Open Data Dissemination archive, <a href="https://registry.opendata.aws/noaa-himawari" rel="noopener">https://registry.opendata.aws/noaa-himawari</a>.</li>
+    <li>GOES-16, -17, -18 and -19 ABI: National Oceanic and Atmospheric Administration (NOAA). NOAA Geostationary Operational Environmental Satellites (GOES) 16, 17, 18 &amp; 19, accessed in 2026 from <a href="https://registry.opendata.aws/noaa-goes" rel="noopener">https://registry.opendata.aws/noaa-goes</a>.</li>
+    <li>GEO-KOMPSAT-2A (GK-2A) AMI: Korea Meteorological Administration (KMA). Source: Korea Meteorological Administration (KMA), GEO-KOMPSAT-2A; accessed in 2026 from <a href="https://registry.opendata.aws/noaa-gk2a-pds" rel="noopener">https://registry.opendata.aws/noaa-gk2a-pds</a> (images from February 2023) and from the KMA API hub, <a href="https://apihub.kma.go.kr/" rel="noopener">https://apihub.kma.go.kr/</a> (earlier images).</li>
+    <li>Meteosat-8, -9, -10 and -11 SEVIRI: EUMETSAT. High Rate SEVIRI Level 1.5 Image Data, MSG, 0 degree and Indian Ocean services, from the EUMETSAT Data Store, <a href="https://data.eumetsat.int/" rel="noopener">https://data.eumetsat.int/</a>. Contains modified EUMETSAT Meteosat data (2018–2026). The image data are not redistributed on this site.</li>
+  </ul>
+
+  <h3><span data-lang="en">Other data</span><span data-lang="ja">そのほかのデータ</span></h3>
+  <ul class="refs">
+    <li>Eruptions, their dates and VEI: Global Volcanism Program. Volcanoes of the World (database; eruption table taken from the GVP web service on 11 December 2026). Smithsonian Institution, compiled by Venzke, E. <a href="https://volcano.si.edu/" rel="noopener">https://volcano.si.edu/</a>.</li>
+    <li>Tropopause and temperature profiles: Kalnay, E., et al. (1996). The NCEP/NCAR 40-year reanalysis project. <i>Bulletin of the American Meteorological Society</i>, 77, 437–471. NCEP-NCAR Reanalysis 1 data provided by the NOAA Physical Sciences Laboratory, Boulder, Colorado, USA, <a href="https://psl.noaa.gov/" rel="noopener">https://psl.noaa.gov/</a>.</li>
+    <li>Radiosondes: Durre, I., Yin, X., Vose, R. S., Applequist, S., Arnfield, J., Korzeniewski, B., Hundermark, B. (2016). Integrated Global Radiosonde Archive (IGRA), Version 2. NOAA National Centers for Environmental Information. <a href="https://doi.org/10.7289/V5X63K0Q" rel="noopener">https://doi.org/10.7289/V5X63K0Q</a>.</li>
+    <li>Lidar profiles used to check the Hunga product: NASA/LARC/SD/ASDC. CALIPSO Lidar Level 1B profile data, V4-51. <a href="https://doi.org/10.5067/CALIOP/CALIPSO/CAL_LID_L1-Standard-V4-51" rel="noopener">https://doi.org/10.5067/CALIOP/CALIPSO/CAL_LID_L1-Standard-V4-51</a>.</li>
+    <li>Coastline in maps: Wessel, P., Smith, W. H. F. (1996). A global, self-consistent, hierarchical, high-resolution shoreline database. <i>Journal of Geophysical Research</i>, 101(B4), 8741–8743. <a href="https://doi.org/10.1029/96JB00104" rel="noopener">https://doi.org/10.1029/96JB00104</a> (GSHHG, LGPL).</li>
+    <li>Land mask for the registration of the images: GEBCO Compilation Group (2026). GEBCO 2026 Grid. <a href="https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa" rel="noopener">https://doi.org/10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa</a>.</li>
+    <li>Reported cloud heights and onset times: Volcanic Ash Advisories of the Volcanic Ash Advisory Centres, bulletins of the volcano observatories, and the Weekly Volcanic Activity Report and Bulletin of the Global Volcanism Program, as named on each page.</li>
+  </ul>
+
+  <h3><span data-lang="en">Published work used for comparison and method</span><span data-lang="ja">比較と手法に用いた文献</span></h3>
+  <ul class="refs">
+    <li>Carn, S. A., Krotkov, N. A., Fisher, B. L., Li, C. (2022). Out of the blue: Volcanic SO<sub>2</sub> emissions during the 2021–2022 eruptions of Hunga Tonga–Hunga Ha'apai (Tonga). <i>Frontiers in Earth Science</i>, 10, 976962. <a href="https://doi.org/10.3389/feart.2022.976962" rel="noopener">https://doi.org/10.3389/feart.2022.976962</a>.</li>
+    <li>Carr, J. L., Wu, D. L., Daniels, J., Friberg, M. D., Bresky, W., Madani, H. (2020). GEO–GEO stereo-tracking of atmospheric motion vectors (AMVs) from the geostationary ring. <i>Remote Sensing</i>, 12, 3779. <a href="https://doi.org/10.3390/rs12223779" rel="noopener">https://doi.org/10.3390/rs12223779</a>.</li>
+    <li>Carr, J. L., Horváth, Á., Wu, D. L., Friberg, M. D. (2022). Stereo plume height and motion retrievals for the record-setting Hunga Tonga-Hunga Ha'apai eruption of 15 January 2022. <i>Geophysical Research Letters</i>, 49, e2022GL098131. <a href="https://doi.org/10.1029/2022GL098131" rel="noopener">https://doi.org/10.1029/2022GL098131</a>.</li>
+    <li>Gupta, A. K., Bennartz, R., Fauria, K. E., Mittal, T. (2022). Eruption chronology of the December 2021 to January 2022 Hunga Tonga-Hunga Ha'apai eruption sequence. <i>Communications Earth &amp; Environment</i>, 3, 314. <a href="https://doi.org/10.1038/s43247-022-00606-3" rel="noopener">https://doi.org/10.1038/s43247-022-00606-3</a>.</li>
+    <li>Marchese, F., et al. (2021). Mt. Etna paroxysms of February–April 2021 monitored and quantified through a multi-platform satellite observing system. <i>Remote Sensing</i>, 13, 3074. <a href="https://doi.org/10.3390/rs13163074" rel="noopener">https://doi.org/10.3390/rs13163074</a>.</li>
+    <li>Proud, S. R., Prata, A. T., Schmauß, S. (2022). The January 2022 eruption of Hunga Tonga-Hunga Ha'apai volcano reached the mesosphere. <i>Science</i>, 378, 554–557. <a href="https://doi.org/10.1126/science.abo4076" rel="noopener">https://doi.org/10.1126/science.abo4076</a>.</li>
+  </ul>
+
+  <h3><span data-lang="en">Software in the pages</span><span data-lang="ja">ページで使っているソフトウェア</span></h3>
+  <ul class="refs">
+    <li>Leaflet 1.9.4 (BSD 2-Clause licence), <a href="https://leafletjs.com/" rel="noopener">https://leafletjs.com/</a>; three.js r170 (MIT licence), <a href="https://threejs.org/" rel="noopener">https://threejs.org/</a>. Heights are coloured with the viridis colour map of matplotlib (CC0).</li>
+  </ul>
+  <noscript><p>This site needs JavaScript for its language switch and data pages. / 言語の切り替えとデータのページには JavaScript が必要です。</p></noscript>
+</main>
+<footer id="site-footer"></footer>
+<script type="module" src="assets/js/about.js"></script>
+</body>
+</html>

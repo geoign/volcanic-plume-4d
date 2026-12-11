@@ -1,0 +1,31 @@
+{
+  "id": "sangay_20210719",
+  "event_date": "2021-07-19",
+  "onset_utc": "2021-07-19T07:40",
+  "onset_en": "onset reported at 07:40 UTC, by night; the cloud is in the scan of 07:35 already",
+  "onset_ja": "報告された噴火開始は 07:40 UTC (夜間)。雲は 07:35 の走査にすでに写っています",
+  "reported_km": "10.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "A small cloud (188 km2) followed for a few scans with a limit and a reference slot set by hand; its heights agree with the reported 10.7 km and with its temperature within about 1 km.",
+  "rank_reason_ja": "小さな雲 (188 km2) を、手で決めた基準と基準時刻で数回の走査だけ追跡しました。高さは報告値 10.7 km と雲の温度に約 1 km 以内で合います。",
+  "summary_en": "GOES-16 with GOES-17. The onset was reported at 07:40 UTC by night, but the coldest pixel over the vent falls from 262 K to 228 K in the scan of 07:35 already, is 230 to 233 K in the next two scans and 248 K at 08:15. With a limit of 250 K the cloud is followed from 07:35 to 08:15 within 11 km of the vent: 120 km2 at 10.9 km in the median and 11.4 km at the 90th percentile at 07:45, and at the reference slot, 07:50, 188 km2 at 10.82 km in the median, 11.86 km at the 90th percentile and 11.99 km at the 99th; its highest nodes are at 11.4 to 12.2 km in every scan. In the profile of 6 March 2021, 228 K is the temperature of 11.4 km, and 10.7 km was reported; the tropopause is at 16.44 km. From 09:10 a cloud of 27,000 km2 at 11.5 km arrives from the east, and the track ends at 08:40.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火開始は 07:40 UTC (夜間) と報告されていますが、火口上の最低輝度温度は 07:35 の走査ですでに 262 K から 228 K に下がり、次の 2 回の走査で 230〜233 K、08:15 に 248 K です。250 K の基準で、07:35〜08:15 に火口から 11 km 以内の雲を追跡しました。07:45 に 120 km2 で中央値 10.9 km、90 パーセンタイル 11.4 km、基準時刻 07:50 に 188 km2 で中央値 10.82 km、90 パーセンタイル 11.86 km、99 パーセンタイル 11.99 km で、最も高い節点はどの走査でも 11.4〜12.2 km です。2021 年 3 月 6 日のプロファイルでは 228 K は 11.4 km の温度で、報告値は 10.7 km、圏界面は 16.44 km です。09:10 から東より 27,000 km2、11.5 km の雲が来るので、追跡は 08:40 で終えています。",
+  "caveats_en": [
+    "A small cloud, 188 km2 at the reference slot, measured over a few scans within 11 km of the vent.",
+    "The temperature comparison uses the profile of 6 March 2021, not one of this day."
+  ],
+  "caveats_ja": [
+    "基準時刻で 188 km2 の小さな雲を、火口から 11 km 以内で数回の走査だけ測っています。",
+    "温度との比較には、この日ではなく 2021 年 3 月 6 日のプロファイルを使っています。"
+  ],
+  "check_en": [
+    "The reference slot (07:50) was set by hand: confirm that the outline there is on the eruption cloud over the vent."
+  ],
+  "check_ja": [
+    "基準時刻 07:50 は手で決めたものです。そこでの輪郭が火口上の噴煙に乗っているかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

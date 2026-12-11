@@ -1,0 +1,25 @@
+{
+  "id": "ubinas_20230723",
+  "event_date": "2023-07-23",
+  "onset_utc": "2023-07-23T18:24",
+  "onset_en": "explosion at 18:24 UTC, by day",
+  "onset_ja": "18:24 UTC の爆発 (日中)",
+  "reported_km": "11.2-11.7",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "A cloud field at 7 to 10 km covers the plateau; the heights over the vent do not change after the explosion, the ash streak is not matched, and the tracker follows a patch of the field.",
+  "rank_reason_ja": "高原を 7〜10 km の雲の群れが覆い、爆発の後も火口上の高度は変わりません。火山灰の筋は対応がとれず、追跡したのは雲の群れの一部です。",
+  "summary_en": "The pair is GOES-16 with GOES-18 at 76 degrees from the zenith. A cloud field at 7 to 10 km covers the plateau on that day. Over the vent the coldest pixel is 250 K ten minutes before the explosion and 247 to 249 K in the hour after it, and the heights there stay at 7.0 to 7.5 km in the median and 8.0 to 9.0 km at the 90th percentile. The tracker takes a patch of the field 36 to 72 km north of the vent from 20:40 UTC (120 to 350 km2 at 9.2 to 9.5 km), so the outline in the maps is not the eruption cloud. 11.2 to 11.7 km were reported; cloud-free land solves at +0.5 km.",
+  "summary_ja": "GOES-16 と GOES-18 (天頂角 76 度) の組です。この日は 7〜10 km の雲の群れが高原を覆っています。火口上の最も低い輝度温度は爆発の 10 分前に 250 K、爆発後の 1 時間に 247〜249 K で、そこの高度は中央値 7.0〜7.5 km、90 パーセンタイル 8.0〜9.0 km のままです。追跡したのは 20:40 UTC からの火口の北 36〜72 km の雲の群れの一部 (面積 120〜350 km2、9.2〜9.5 km) で、地図の輪郭は噴煙ではありません。報告値は 11.2〜11.7 km、雲のない陸地は +0.5 km です。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "Look for the ash cloud east of the vent after 18:24 UTC (a dark streak in the visible images) that stands apart from the cloud field."
+  ],
+  "check_ja": [
+    "18:24 UTC 以降、雲の群れと区別できる火山灰の雲 (可視画像では火口の東の暗い筋) がないか確かめてください。"
+  ],
+  "vis_en": "No result in the visible bands: the 0.64 µm images of 18:36 and 18:46 UTC show the ash as a dark streak east of the vent that is not matched, and from 18:56 to 19:26 only 4 to 14 km2 next to the vent stand above the cloud field, at 10.1 km.",
+  "vis_ja": "可視バンドでも結果はありません。18:36 と 18:46 UTC の 0.64 µm 画像では火山灰が火口の東の暗い筋として見えますが対応がとれず、18:56〜19:26 に雲の群れより高いのは火口に接する 4〜14 km2 (10.1 km) だけです。"
+}

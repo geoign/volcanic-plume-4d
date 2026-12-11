@@ -1,0 +1,33 @@
+{
+  "id": "kilauea_20251206",
+  "event_date": "2025-12-06",
+  "onset_utc": "2025-12-06T18:45",
+  "onset_en": "lava fountain from 18:45 UTC, by day",
+  "onset_ja": "18:45 UTC からの溶岩噴泉 (日中)",
+  "reported_km": "10.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The infrared series follows only a small part (110 to 250 km2) of the thin cloud of a lava fountain with a warmer limit, at a reference slot set by hand; the temperature gives only the least height.",
+  "rank_reason_ja": "溶岩噴泉の薄い雲の小さな部分 (110〜250 km2) だけを高めのしきい値で追跡し、基準時刻は手で選びました。温度からは雲頂の最低高度しか分かりません。",
+  "summary_en": "The pair is GOES-18 at 31 degrees from the zenith with Himawari-9 at 74 degrees. The cloud of the fountain is small and thin: the ground at the vent is seen until 19:40 UTC, and the coldest pixel within 25 km is 242 K at 20:00, 235 K at 20:20 and 20:30, and 241 to 247 K until 22:00. Followed with a limit of 262 K, it covers 110 to 250 km2 from 20:30 to 22:00, 9 to 18 km east-south-east of the vent, at 8.0 to 10.6 km in the median and 10.0 to 11.5 km at the 90th percentile; the median stands for the thin rim and the upper percentiles for the core. At 20:50, the reference slot (set by hand, the largest cloud), it is at 9.6 km in the median, 10.9 km at the 90th percentile and 11.1 km at the 99th. In the reanalysis 235 K is met at 9.9 km, the least height of the top; 10.7 km was reported, cloud-free land is at +0.3 km, and the tropopause is at 16.37 km.",
+  "summary_ja": "GOES-18 (天頂角 31 度) とひまわり 9 号 (74 度) の組です。溶岩噴泉の雲は小さく薄く、火口の地面は 19:40 UTC まで見え、25 km 以内の最も低い輝度温度は 20:00 に 242 K、20:20 と 20:30 に 235 K、22:00 まで 241〜247 K です。しきい値 262 K で追跡すると、20:30〜22:00 に火口の東南東 9〜18 km で面積 110〜250 km2、中央値 8.0〜10.6 km、90 パーセンタイル 10.0〜11.5 km で、中央値は薄い縁、上位のパーセンタイルは中心部を表します。最も大きな雲となる手で選んだ基準時刻 20:50 には、中央値 9.6 km、90 パーセンタイル 10.9 km、99 パーセンタイル 11.1 km です。再解析で 235 K は 9.9 km にあり (雲頂の最低高度)、報告値は 10.7 km、雲のない陸地は +0.3 km、圏界面は 16.37 km です。",
+  "caveats_en": [
+    "The median stands for the thin rim of the cloud; the 90th and 99th percentiles are its core.",
+    "The infrared series has the cloud from 20:30 UTC only; the fountain began at 18:45.",
+    "The track is ended at 23:20 UTC, before it would take a cloud that arrives 230 km south-south-east of the volcano."
+  ],
+  "caveats_ja": [
+    "中央値は雲の薄い縁を表し、90 パーセンタイルと 99 パーセンタイルが中心部です。",
+    "赤外で雲が見えるのは 20:30 UTC からで、噴泉は 18:45 に始まっています。",
+    "火山の南南東 230 km に来る別の雲を拾う前の 23:20 UTC で、追跡を終えています。"
+  ],
+  "check_en": [
+    "The reference slot (20:50 UTC) was set by hand: confirm that the outline there is on the cloud of the fountain."
+  ],
+  "check_ja": [
+    "基準時刻 (20:50 UTC) は手で選んだものです。その輪郭が噴泉の雲をとらえているか確かめてください。"
+  ],
+  "vis_en": "The visible bands have the cloud from 20:02 UTC, bright at the vent and spreading east; separated by hand from false matches and lowered by the land of each slot (+0.3 to +0.8 km), it is at 10.2 to 10.7 km in the median until 20:22, at 9.0 to 9.6 km from 20:32 to 20:52 (90th percentile 10.5 to 12.5 km) and at 7.0 to 8.9 km from 21:02 to 21:42. The infrared series gives 9.9 km in the median and 11.2 km at the 90th percentile at 20:30.",
+  "vis_ja": "可視バンドでは 20:02 UTC から、火口で明るく東へ広がる雲が見えます。誤対応から手で切り分け、観測枠ごとに陸地 (+0.3〜+0.8 km) で補正すると、20:22 まで中央値 10.2〜10.7 km、20:32〜20:52 に 9.0〜9.6 km (90 パーセンタイル 10.5〜12.5 km)、21:02〜21:42 に 7.0〜8.9 km で、赤外は 20:30 に中央値 9.9 km、90 パーセンタイル 11.2 km です。"
+}

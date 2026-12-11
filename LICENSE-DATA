@@ -1,0 +1,35 @@
+Data of the VolcanicPlume4D database
+====================================
+
+Copyright (c) 2026 Fumihiko Ikegami
+
+The data of this work are licensed under the Creative Commons Attribution 4.0
+International Licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+This covers the folder db/ of this repository (heights, areas, time series,
+texts, thumbnails), the texts in curation/, and the files served from
+https://gis.ikgm.net/volcanicplume4d/ (height fields, GeoTIFFs, outlines,
+figures, tables, animations and the NetCDF product).
+
+How to give credit:
+
+  Ikegami, F. (2026). VolcanicPlume4D: a database of eruption cloud heights
+  from geostationary stereo (beta). https://geoign.github.io/volcanic-plume-4d/
+
+and name the satellite data as stated on the page of each event, for example
+"Derived from Himawari-8 (JMA) and GOES-17 (NOAA) data".
+
+Not covered:
+
+- Fields taken from Volcanoes of the World (eruption numbers, dates of
+  eruptions, Volcanic Explosivity Index, volcano numbers; db/gvp_eruptions.csv):
+  Global Volcanism Program, Smithsonian Institution.
+- The satellite images themselves, which are not redistributed here. They
+  belong to JMA, NOAA, KMA and EUMETSAT and are available from those agencies
+  under their own terms.
+- The land outline assets/data/land.json and the coastlines in the maps:
+  GSHHG (Wessel and Smith, 1996), GNU Lesser General Public Licence.
+
+The data were derived in this work and are not an official product of any
+agency. They are provided without warranty and are not meant for aviation or
+hazard decisions.

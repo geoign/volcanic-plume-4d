@@ -1,0 +1,35 @@
+{
+  "id": "sangay_20211202",
+  "event_date": "2021-12-02",
+  "onset_utc": "2021-12-02T09:02",
+  "onset_en": "onset at 09:02 UTC, by night",
+  "onset_ja": "09:02 UTC に噴火開始 (夜間)",
+  "reported_km": "13.7-15.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "A thin cloud followed with limits and a reference slot set by hand; its median agrees with the reported 13.7 to 15.2 km and land is at +0.1 km, but the outline jumps at 13:50 to 14:10 unexplained.",
+  "rank_reason_ja": "薄い雲を、手で決めた基準と基準時刻で追跡しました。中央値は報告値 13.7〜15.2 km と合い、陸地は +0.1 km ですが、13:50〜14:10 の輪郭の跳びには説明がありません。",
+  "summary_en": "GOES-16 with GOES-17; the onset was at 09:02 UTC, by night. The eruption cloud is thin: its 10 µm brightness temperature is 272 to 285 K in the median, so it is followed above 11.5 km whatever its temperature. It leaves the vent at 09:20 and drifts 250 km to the south-south-west by 16:00, growing from 500 to 5,800 km2, at a median of 12.9 to 14.8 km throughout (its coldest tenth at 12.5 to 14.6 km); the track ends an hour before the cloud meets thunderstorms. The reference slot was set by hand to 09:40, when the cloud is most opaque: 998 km2 at 14.09 km in the median and 15.16 km at the 90th percentile. 13.7 to 15.2 km were reported, cloud-free land stands at +0.1 km, and the tropopause is at 16.85 km.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火は 09:02 UTC の夜間に始まりました。噴煙は薄く、10 µm の輝度温度の中央値は 272〜285 K なので、温度によらず 11.5 km より上の部分を追跡しました。噴煙は 09:20 に火口を離れ、16:00 までに南南西へ 250 km 流れて 500 km2 から 5,800 km2 に広がり、中央値はずっと 12.9〜14.8 km (最も冷たい 1 割は 12.5〜14.6 km) です。基準時刻は雲が最も不透明な 09:40 に手で決め、998 km2 で中央値 14.09 km、90 パーセンタイル 15.16 km です。報告値は 13.7〜15.2 km、雲のない陸地は +0.1 km、圏界面は 16.85 km です。",
+  "caveats_en": [
+    "A thin cloud; the reference slot was set by hand to the slot in which it is most opaque.",
+    "Later the upper percentiles hold strips of false heights at the eastern rim and are not quoted; the median stands for the cloud.",
+    "The track ends at 16:00, an hour before the cloud meets thunderstorms."
+  ],
+  "caveats_ja": [
+    "薄い雲で、基準時刻は雲が最も不透明な観測枠に手で決めています。",
+    "後半は東の縁に誤った高さの帯が入るため上位のパーセンタイルは引用せず、中央値で雲を代表させます。",
+    "追跡は、雲が雷雲に出会う 1 時間前の 16:00 で終えています。"
+  ],
+  "check_en": [
+    "The reference slot (09:40) was set by hand: confirm that the outline there is on the eruption cloud.",
+    "The followed cloud centre moves 41 km from 13:50 to 14:00 and 46 km from 14:00 to 14:10: decide whether another cloud joined or the outline jumped; the report does not explain it."
+  ],
+  "check_ja": [
+    "基準時刻 09:40 は手で決めたものです。そこでの輪郭が噴煙に乗っているかを確かめてください。",
+    "追跡した雲の中心が 13:50〜14:00 に 41 km、14:00〜14:10 に 46 km 動きます。別の雲が加わったのか、輪郭が跳んだのかを判断してください。報告書には説明がありません。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

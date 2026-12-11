@@ -1,0 +1,27 @@
+{
+  "id": "bagana_20230714",
+  "event_date": "2023-07-14",
+  "onset_utc": "2023-07-14T21:30",
+  "onset_en": "eruption reported at 21:30 UTC, by day",
+  "onset_ja": "21:30 UTC に噴火の報告 (日中)",
+  "reported_km": "16.4",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The eruption cloud is followed alone above the cloud deck from the vent, and its heights agree with the height of its temperature in the reanalysis and with the reported 16.4 km.",
+  "rank_reason_ja": "雲の層の上に出た噴煙だけを火口から追跡でき、高度は再解析でその温度に対応する高度とも、報告値 16.4 km とも合います。",
+  "summary_en": "Himawari-9 and GOES-18 (18 and 76 degrees from the zenith) observed the eruption reported at 21:30 UTC on 14 July 2023, by day. A cloud deck of 17,000 km2 lies over the volcano at 13.4 km in the median; in the scan of 21:57 the coldest pixel over the vent falls from 217 K to 192.5 K and a cloud stands above the deck, which is followed alone. At the reference slot, 22:00 UTC (scan 22:05), it covers 413 km2 at 15.82 km in the median, 16.25 km at the 90th percentile and 16.33 km at the 99th (coldest pixel 192.3 K), 2.4 km above the deck; it grows to 790 km2 at 22:35 and stays at 15.3 to 15.5 km in the median until 23:15, while its centre drifts from 7 km to 48 km north-north-west of the vent. The NCEP/NCAR reanalysis of 00 UTC on 15 July has 192.3 K at 16.4 km and the median temperature of the cloud (199.5 K) at 15.4 km; 16.4 km was reported, and the tropopause is at 16.06 km in the reanalysis. No surface is cloud-free and the series is not lowered, but a shift of the images large enough to explain the height of the deck (1.2 to 1.8 km above that of its temperature, as for a deck that is not opaque) would leave the eruption cloud 1.5 km below the height of its temperature.",
+  "summary_ja": "ひまわり 9 号と GOES-18 (天頂角 18 度と 76 度) で、2023 年 7 月 14 日 21:30 UTC に日中の噴火が報告されたバガナを観測しました。火山の上には中央値 13.4 km、17,000 km2 の雲の層があり、21:57 の走査で火口上の最も冷たい画素が 217 K から 192.5 K に下がって、層の上に雲が現れます。この雲だけを追跡しました。基準時刻 22:00 UTC (走査 22:05) では 413 km2、中央値 15.82 km、90 パーセンタイル 16.25 km、99 パーセンタイル 16.33 km (最も冷たい画素 192.3 K) で、雲の層より 2.4 km 高く、22:35 には 790 km2 に広がり、23:15 まで中央値 15.3〜15.5 km を保ちながら中心が火口の北北西 7 km から 48 km へ移ります。7 月 15 日 00 UTC の NCEP/NCAR 再解析では 192.3 K が 16.4 km、雲の輝度温度の中央値 199.5 K が 15.4 km に当たり、報告値は 16.4 km、再解析の圏界面は 16.06 km です。雲のない地表がないため高度は補正していませんが、雲の層の高さ (不透明でない層らしく、その温度に対応する高度より 1.2〜1.8 km 高い) を画像のずれで説明しようとすると、噴煙はその温度に対応する高度より 1.5 km 低くなってしまいます。",
+  "caveats_en": [
+    "No cloud-free surface: the series is not lowered, and its level rests on the temperature of the opaque cloud.",
+    "GOES-18 sees Bougainville 76 degrees from the zenith."
+  ],
+  "caveats_ja": [
+    "雲のない地表がないため高度は補正しておらず、高度の基準は不透明な雲の温度で確かめています。",
+    "GOES-18 からブーゲンビル島は天頂角 76 度に見えます。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "In the visible bands the same cloud appears in the scan of 21:55, 10 km north-north-west of the vent with its shadow on the deck (180 km2 at 16.7 km in the median), and stands at 15.5 to 16.0 km from 22:15 to 22:45. The visible medians are 0.0 to 1.0 km higher than the infrared ones (0.3 km in the median of the seven slots); neither series is tied to the ground.",
+  "vis_ja": "可視バンドでも 21:55 の走査で、火口の北北西 10 km に雲の層へ影を落とす同じ雲が見え (180 km2、中央値 16.7 km)、22:15〜22:45 には 15.5〜16.0 km にあります。可視の中央値は赤外より 0.0〜1.0 km 高く (7 観測枠の中央値で 0.3 km)、どちらの系列も地表には合わせていません。"
+}

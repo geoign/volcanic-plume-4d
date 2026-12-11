@@ -1,0 +1,33 @@
+{
+  "id": "ruang_20240429",
+  "event_date": "2024-04-29",
+  "onset_utc": null,
+  "onset_en": "climax in the satellite scan of 18:54 UTC, by night",
+  "onset_ja": "18:54 UTC の走査で最盛期 (夜間)",
+  "reported_km": "19",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "No surface is cloud-free on this night, so each slot is tied to the thunderstorm anvils and the level is not fixed to better than 1 km; the reference slot is set by hand.",
+  "rank_reason_ja": "この夜は雲のない地表がなく、各観測枠をかなとこ雲に合わせたため、高度は 1 km より良くは決まりません。基準時刻は手で選んでいます。",
+  "summary_en": "Himawari-9 and GK-2A observed the eruption of 29 to 30 April 2024 by night, with thunderstorm anvils over the box all night and a deck of 212 to 223 K over the volcano before the eruption. The coldest pixel over the vent falls to 192 K in the scan of 18:34 and to 177 K in that of 18:54, 11 K colder than the coldest level of the reanalysis (188.6 K at 16.7 km): an overshooting top. An umbrella then spreads above the anvils, from 3,500 km2 at 19:04 to 26,300 km2 at 21:04, 180 km across, and its centre drifts west, 106 km from the vent at 22:14; the cloud above 16.5 km is followed to 22:10. At the reference slot, set by hand to 20:00 UTC (scan 20:04), it covers 17,695 km2 at 19.18 km in the median, 20.89 km at the 90th percentile and 21.60 km at the 99th; its coldest tenth (192.9 K) stands at 17.76 km in the stereo, while the reanalysis meets that temperature at 16.21 km. 19 km was reported; the tropopause is at 17.10 km in the reanalysis.",
+  "summary_ja": "ひまわり 9 号と GK-2A で、2024 年 4 月 29〜30 日の夜間のルアンの噴火を観測しました。一晩中かなとこ雲が解析範囲を覆い、噴火前の火山の上には 212〜223 K の雲の層があります。火口上の最も冷たい画素は 18:34 の走査で 192 K、18:54 で 177 K まで下がり、再解析の最も冷たい層 (16.7 km の 188.6 K) より 11 K 冷たいオーバーシュートした頂部です。その後、傘型噴煙がかなとこ雲の上に広がり、19:04 の 3,500 km2 から 21:04 の 26,300 km2 (差し渡し 180 km) となって中心は西へ流れ、22:14 には火口から 106 km 離れます。16.5 km より上の雲を 22:10 まで追跡し、手で選んだ基準時刻 20:00 UTC (走査 20:04) では 17,695 km2、中央値 19.18 km、90 パーセンタイル 20.89 km、99 パーセンタイル 21.60 km、最も冷たい 1 割 (192.9 K) はステレオで 17.76 km、再解析でその温度に対応する高度は 16.21 km です。報告値は 19 km、再解析の圏界面は 17.10 km です。",
+  "caveats_en": [
+    "No cloud-free surface in the box on that night: each slot is tied to the anvils around, and the level is known to about 1 km.",
+    "The registration of the pair is its typical shift, because the day gave no measurement.",
+    "The median temperature of the umbrella (196 to 198 K) is warmer than the coldest parts of the anvils around it (189 to 195 K)."
+  ],
+  "caveats_ja": [
+    "この夜は解析範囲に雲のない地表がなく、各観測枠を周囲のかなとこ雲に合わせています。高度は約 1 km の精度です。",
+    "この日は位置合わせを測れなかったため、この衛星の組の典型的なずれを使っています。",
+    "傘型噴煙の輝度温度の中央値 (196〜198 K) は、周囲のかなとこ雲の最も冷たい部分 (189〜195 K) より暖かくなっています。"
+  ],
+  "check_en": [
+    "The reference slot (20:00 UTC) is set by hand: check that the outline there is on the umbrella and not on the anvils around it."
+  ],
+  "check_ja": [
+    "基準時刻 (20:00 UTC) は手で選んでいます。そこでの輪郭が周囲のかなとこ雲ではなく傘型噴煙に乗っているか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

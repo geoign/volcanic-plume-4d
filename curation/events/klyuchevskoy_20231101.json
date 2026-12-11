@@ -1,0 +1,39 @@
+{
+  "id": "klyuchevskoy_20231101",
+  "event_date": "2023-11-01",
+  "onset_utc": null,
+  "onset_en": "climax of the paroxysm that began on 29 October; a plume leaves the vent from 22:10 UTC on 31 October",
+  "onset_ja": "10 月 29 日に始まった激しい噴火の最盛期 (噴煙が火口を離れるのは 10 月 31 日 22:10 UTC から)",
+  "reported_km": "14",
+  "reported_en": "reported on 31 October",
+  "reported_ja": "10 月 31 日の報告値",
+  "rank": "C",
+  "rank_reason_en": "The reference slot is set by hand 201 km from the vent, the stereo (8.4 to 10.5 km) stays far below the reported 14 km, and the temperature cannot decide between the two heights.",
+  "rank_reason_ja": "基準時刻は火口から 201 km 離れた位置で手で選んでおり、ステレオ高度 (8.4〜10.5 km) は報告値 14 km を大きく下回り、温度からはどちらの高度かを決められないためです。",
+  "summary_en": "Himawari-9 with GK-2A, during the climax of the paroxysm that began on 29 October; 14 slots lack GK-2A data, among them all from 00:00 to 01:50 UTC on 1 November. From 22:10 UTC on 31 October a plume colder than 235 K leaves the vent to the east-south-east; it covers 5,400 km2 at 23:50 and 12,000 to 14,000 km2 from 02:50 to 04:40, with its centre 200 to 250 km from the vent. Slot by slot it stands at 7.5 to 10.5 km in the median and 8.4 to 13.6 km at the 90th percentile; steps of 1 to 2 km between neighbouring slots are the registration of this pair, not the cloud. In the six slots from 02:30 to 03:30, where cloud-free land and the sea near the coast agree within 0.25 km, the plume is at 7.5 to 8.5 km in the median, 8.4 to 9.7 km at the 90th percentile and 9.4 to 11.2 km at the 99th; the reference slot (02:50 UTC, set by hand) gives 8.4 km in the median, 9.0 km at the 90th percentile and 10.5 km at the 99th over 12,800 km2, with a median temperature of 222 K. The temperature does not decide between these heights and the reported 14 km: in the reanalysis of 00 UTC the tropopause is at 10.1 km (214.5 K) and the air stays at 218.5 to 222.3 K from 11.5 to 16 km, so the coldest pixel (215.9 K) is met at 9.7 and 10.6 km and the median of 222 K at 8.5 and 15.5 km. The stereo heights are those of the lower branch, with a top at the tropopause.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組で、10 月 29 日に始まった激しい噴火の最盛期にあたり、GK-2A のデータは 11 月 1 日 00:00〜01:50 UTC のすべてを含む 14 観測枠で欠けています。10 月 31 日 22:10 UTC から 235 K より冷たい噴煙が火口を離れて東南東へ流れ、23:50 に 5,400 km2、02:50〜04:40 に 12,000〜14,000 km2 を覆い、その中心は火口から 200〜250 km にあります。観測枠ごとの高度は中央値 7.5〜10.5 km、90 パーセンタイル 8.4〜13.6 km で、隣の枠との 1〜2 km の段差はこの組の位置合わせによるもので、雲の変化ではありません。雲のない陸地と海岸近くの海面が 0.25 km 以内でそろう 02:30〜03:30 の 6 枠では中央値 7.5〜8.5 km、90 パーセンタイル 8.4〜9.7 km、99 パーセンタイル 9.4〜11.2 km で、手で選んだ基準時刻 (02:50 UTC) では 12,800 km2 の雲が中央値 8.4 km、90 パーセンタイル 9.0 km、99 パーセンタイル 10.5 km (輝度温度の中央値 222 K) にあります。00 UTC の再解析では圏界面が 10.1 km (214.5 K) にあり、11.5〜16 km は 218.5〜222.3 K なので、最も冷たい画素 (215.9 K) は 9.7 km と 10.6 km に、中央値の 222 K は 8.5 km と 15.5 km にあたり、温度からはこれらの高度と報告値 14 km のどちらとも決まりません。ステレオ高度は下側の解にあたり、上端は圏界面にあります。",
+  "caveats_en": [
+    "Steps of 1 to 2 km between neighbouring slots come from the registration of this pair, not from the cloud.",
+    "The temperature of the cloud is met twice, below and above the tropopause, so it cannot test the stereo heights.",
+    "No GK-2A data from 00:00 to 01:50 UTC on 1 November."
+  ],
+  "caveats_ja": [
+    "隣り合う観測枠の間の 1〜2 km の段差は、雲ではなくこの組の位置合わせによるものです。",
+    "雲の温度は圏界面の下と上の 2 か所の高度にあたるため、温度でステレオ高度を確かめられません。",
+    "11 月 1 日 00:00〜01:50 UTC は GK-2A のデータがありません。"
+  ],
+  "check_en": [
+    "The reference slot (02:50 UTC) is set by hand: is the outline there on the eruption cloud?",
+    "At the reference slot the followed cloud is centred 201 km from the vent: is it still the eruption cloud?",
+    "The centre of the followed cloud moves 69 km from 09:10 to 09:20 UTC: has another cloud joined, or has the outline jumped?",
+    "Does the plume stand at the lower branch of the stereo (top near the tropopause) or near the reported 14 km, which the temperature allows as well?"
+  ],
+  "check_ja": [
+    "基準時刻 (02:50 UTC) は手で選んでいます。その時刻の輪郭が噴煙をとらえているかを確かめてください。",
+    "基準時刻の追跡した雲の中心は火口から 201 km 離れています。まだ噴煙なのかを確かめてください。",
+    "追跡した雲の中心が 09:10〜09:20 UTC に 69 km 動きます。別の雲が加わったのか、輪郭が跳んだのかを確かめてください。",
+    "噴煙がステレオの示す下側の高度 (上端が圏界面付近) にあるのか、温度からもありうる報告値 14 km 付近にあるのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

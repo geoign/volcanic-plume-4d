@@ -1,0 +1,27 @@
+{
+  "id": "hunga_20211219",
+  "event_date": "2021-12-19",
+  "onset_utc": "2021-12-19T20:35",
+  "onset_en": "eruption from about 20:35 UTC on 19 December, by day",
+  "onset_ja": "12 月 19 日 20:35 UTC ごろに噴火開始 (日中)",
+  "reported_km": "12.2-18",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The umbrella is followed from the vent, each slot is lowered by land, coast and sea that agree within 0.4 km, and the heights lie within the reported 12.2-18 km.",
+  "rank_reason_ja": "傘型噴煙を火口から追跡でき、各観測枠を 0.4 km 以内で一致する陸地・海岸・海の値で補正しています。高度は報告値 12.2〜18 km の範囲に入ります。",
+  "summary_en": "Himawari-8 and GOES-17 (49 and 55 degrees from the zenith, the pair of the product of 15 January 2022) observed this eruption, which began at about 20:35 UTC on 19 December 2021, by day. The cloud is first seen in the scan of 20:47, 90 km2 over the vent at 16.9 km in the median, and spreads to the north-north-west as an umbrella: 2,700 km2 at 21:07 (16.9 km in the median, 18.4 km at the 90th percentile), 13,600 km2 at 22:07 and 26,200 km2 at 23:37. Cloud-free land on the islands of Tonga, the sea near the coast and the open sea stand at +0.8 to +1.5 km, agree within 0.4 km in each slot and move together, a shift of the two images by which each slot is lowered. At the reference slot, 22:40 UTC (scan 22:47), the umbrella covers 19,156 km2 at 15.92 km in the median, 16.93 km at the 90th percentile and 17.25 km at the 99th (as solved, the median would be 16.7 km); 12.2 to 18 km were reported, and the tropopause is at 16.85 km in the reanalysis. From 23:47 its outline joins a cloud deck at 11 to 12 km west of the vent and the track ends at 23:30, although in the maps the umbrella stays above that deck until about 02:00 UTC on 20 December.",
+  "summary_ja": "ひまわり 8 号と GOES-17 (天頂角 49 度と 55 度、2022 年 1 月 15 日のプロダクトと同じ組) で、2021 年 12 月 19 日 20:35 UTC ごろに日中に始まったフンガ・トンガ=フンガ・ハアパイの噴火を観測しました。雲は 20:47 の走査で火口上に 90 km2、中央値 16.9 km で現れ、傘型噴煙として北北西へ広がります (21:07 に 2,700 km2、中央値 16.9 km、90 パーセンタイル 18.4 km、22:07 に 13,600 km2、23:37 に 26,200 km2)。トンガの島々の雲のない陸地、海岸近くの海、外洋はどれも +0.8〜+1.5 km にあり、各観測枠で 0.4 km 以内で一致してそろって動くため、これを 2 つの画像のずれとして各観測枠を下げています。基準時刻 22:40 UTC (走査 22:47) の傘型噴煙は 19,156 km2 で、中央値 15.92 km、90 パーセンタイル 16.93 km、99 パーセンタイル 17.25 km (補正前の中央値は 16.7 km) です。報告値は 12.2〜18 km、再解析の圏界面は 16.85 km です。23:47 からは輪郭が火口の西の 11〜12 km の雲の層とつながるため追跡は 23:30 で終えていますが、地図では傘型噴煙は 20 日 02:00 UTC ごろまでこの層の上に見えます。",
+  "caveats_en": [
+    "The track ends at 23:30 UTC, when the outline joins a lower cloud deck; the umbrella after that is not measured.",
+    "This series is lowered slot by slot by the surface (+0.78 km at the reference slot); the product of 15 January 2022 is not, and its heights may stand 0.6 to 1.1 km high for this reason."
+  ],
+  "caveats_ja": [
+    "輪郭が低い雲の層とつながるため追跡は 23:30 UTC で終えており、その後の傘型噴煙は測っていません。",
+    "この系列は観測枠ごとに地表の値で下げています (基準時刻で +0.78 km)。2022 年 1 月 15 日のプロダクトは下げておらず、そのため高度が 0.6〜1.1 km 高めの可能性があります。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

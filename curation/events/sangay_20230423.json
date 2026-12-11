@@ -1,0 +1,31 @@
+{
+  "id": "sangay_20230423",
+  "event_date": "2023-04-23",
+  "onset_utc": null,
+  "onset_en": "time of the emission not known; one advisory with an observation at 18:30 UTC",
+  "onset_ja": "噴出の時刻は不明 (航空路火山灰情報は 18:30 UTC の観測の 1 件)",
+  "reported_km": "13.1",
+  "reported_en": "one volcanic ash advisory (FL430, observation at 18:30 UTC)",
+  "reported_ja": "航空路火山灰情報 1 件 (FL430、18:30 UTC の観測)",
+  "rank": "X",
+  "rank_reason_en": "Not the eruption cloud: thunderstorm anvils cover the region, and nothing over the vent can be told from them at the time of the advisory.",
+  "rank_reason_ja": "追跡したのは噴煙ではなく、地域を覆うかなとこ雲です。航空路火山灰情報の時刻にも、火口上の雲をかなとこ雲と見分けられません。",
+  "summary_en": "GOES-16 with GOES-18 (14:00 to 20:00 UTC); the time of the emission is not known, and one advisory has an observation at 18:30 UTC. The followed cloud is not the eruption cloud: thunderstorm anvils cover the region all afternoon, the tracker follows 240,000 to 370,000 km2 at 13.4 to 13.9 km in the median, and the ring from 60 to 120 km around the vent stands at 13.6 to 14.1 km in every slot. Over the vent the median is 12.6 to 14.9 km; from 15:34 to 16:44 it is 0.6 to 0.8 km above the ring, with pixels of 196 to 201 K, a cell like others in the ring (189 to 197 K there). 13.1 km was reported, a height inside the anvils, and nothing over the vent can be told from them at the time of the advisory. The outline in the maps (reference slot 14:30, centred 217 km from the vent) is the anvil field.",
+  "summary_ja": "GOES-16 と GOES-18 で 14:00〜20:00 UTC を解析しました。サンガイの噴出の時刻はわからず、航空路火山灰情報は 18:30 UTC の観測の 1 件だけです。追跡した雲は噴煙ではなく、午後のあいだ地域を覆うかなとこ雲 (240,000〜370,000 km2、中央値 13.4〜13.9 km) で、火口から 60〜120 km の環もどの観測枠でも 13.6〜14.1 km です。火口上の中央値は 12.6〜14.9 km で、15:34〜16:44 には環より 0.6〜0.8 km 高く 196〜201 K の画素がありますが、環の中のほかのセル (189〜197 K) と変わりません。報告値 13.1 km はかなとこ雲の中の高さで、情報の時刻に火口上の雲をかなとこ雲と見分けることはできません。地図の輪郭 (基準時刻 14:30、中心は火口から 217 km) はかなとこ雲の広がりです。",
+  "caveats_en": [
+    "The outline and heights in the maps belong to thunderstorm anvils, not to the eruption cloud."
+  ],
+  "caveats_ja": [
+    "地図の輪郭と高さはかなとこ雲のもので、噴煙のものではありません。"
+  ],
+  "check_en": [
+    "Decide whether the eruption cloud can be told apart from the anvils in any slot, and where it is.",
+    "The followed cloud is centred 217 km from the vent at the reference slot and its centre moves 42 km from 17:30 to 17:40: confirm that the outline holds anvils only."
+  ],
+  "check_ja": [
+    "どこかの観測枠で噴煙をかなとこ雲と見分けられるか、見分けられるならどこにあるかを判断してください。",
+    "基準時刻の追跡した雲は中心が火口から 217 km にあり、17:30〜17:40 に中心が 42 km 動きます。輪郭がかなとこ雲だけであることを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

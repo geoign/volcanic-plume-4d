@@ -1,0 +1,25 @@
+{
+  "id": "etna_20220221",
+  "event_date": "2022-02-21",
+  "onset_utc": "2022-02-21T11:11",
+  "onset_en": "lava fountain from 11:11 UTC, by day",
+  "onset_ja": "11:11 UTC からの溶岩噴泉 (日中)",
+  "reported_km": "9.1-11.8",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The eruption cloud is followed from near the vent, the two Meteosats agree to 0.13 column, cloud-free land stands at -0.2 to +0.5 km, and the heights lie within the reported 9.1-11.8 km.",
+  "rank_reason_ja": "噴煙を火口近くから追跡でき、2 機の画像は 0.13 列以内で一致し、雲のない陸地は -0.2〜+0.5 km です。高度は報告値 9.1〜11.8 km の範囲に入ります。",
+  "summary_en": "Meteosat-11 and Meteosat-8 (46 and 52 degrees from the zenith) observed the lava fountain of 21 February 2022. The cloud colder than 235 K is followed from the cycle of 12:00 UTC, 13 km south of the vent, to 15:00, when it is 116 km away, drifting south at about 12 m/s. At the reference slot, 12:30 UTC (scan 12:40), it covers 727 km2 at 9.51 km in the median, 9.74 km at the 90th percentile and 9.95 km at the 99th, and the median stays at 9.2 to 10.1 km to the end; 9.1 to 11.8 km were reported. Its coldest tenth stands 0.5 to 0.8 km below the height of its temperature in the Trapani sounding of 12:00 UTC, and 1.7 km below at the reference slot (219.3 K, 10.7 km in the sounding). The tropopause is at 10.99 km in the reanalysis and 12.26 km in the Trapani sounding.",
+  "summary_ja": "Meteosat-11 と Meteosat-8 (天頂角 46 度と 52 度) で、2022 年 2 月 21 日のエトナの溶岩噴泉を観測しました。輝度温度 235 K より冷たい雲を、12:00 UTC の観測枠 (火口の南 13 km) から 15:00 まで追跡しました (15:00 には火口から 116 km 離れ、約 12 m/s で南へ流れています)。基準時刻 12:30 UTC (走査 12:40) の追跡した雲は 727 km2 で、中央値 9.51 km、90 パーセンタイル 9.74 km、99 パーセンタイル 9.95 km です。中央値は最後まで 9.2〜10.1 km にあり、報告値 9.1〜11.8 km の範囲に入ります。最も冷たい 1 割は、トラパニの 12:00 UTC のラジオゾンデでその温度に対応する高度より 0.5〜0.8 km 低く、基準時刻では 1.7 km 低くなります (219.3 K、ゾンデでは 10.7 km)。圏界面は再解析で 10.99 km、トラパニのゾンデで 12.26 km です。",
+  "caveats_en": [
+    "At the reference slot the coldest tenth stands 1.7 km below the height of its temperature, against 0.5 to 0.8 km in the other slots."
+  ],
+  "caveats_ja": [
+    "基準時刻では最も冷たい 1 割がその温度に対応する高度より 1.7 km 低く、ほかの観測枠 (0.5〜0.8 km) より差が大きくなっています。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

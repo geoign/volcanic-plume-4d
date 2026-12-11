@@ -1,0 +1,31 @@
+{
+  "id": "anakkrakatau_20260904",
+  "event_date": "2026-09-04",
+  "onset_utc": "2026-09-04T16:07",
+  "onset_en": "onset at 16:07 UTC, by night",
+  "onset_ja": "16:07 UTC の噴火開始 (夜間)",
+  "reported_km": "15.2-20",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "Registration measured on the coast, cloud-free land checks the level, the cloud is followed from the vent, and the stereo picks the lower of the two radiosonde heights of its temperature.",
+  "rank_reason_ja": "海岸線で位置合わせを測り、雲のない陸地で高度を確かめ、噴煙を火口から追跡しました。ステレオは温度に対応する 2 つの高度のうち低い方を支持します。",
+  "summary_en": "Himawari-9 with Meteosat-9, which sees the volcano at 68 degrees from the zenith, by night. On the coastline the Meteosat image sits 0.03 column from the Himawari image, and cloud-free land solves at +0.5 km in the median (+0.4 to +0.8 km slot by slot); the series is not lowered. Over the vent the coldest pixel falls from 289 K to 259 K in the scan of 16:23 UTC and to 214 K at 16:35; the tracker has the cold cloud from 16:50, the reference slot, with 531 km2 at 12.68 km in the median, 13.12 km at the 90th percentile and 13.25 km at the 99th (coldest pixel 207.0 K). The cloud is fed for ten hours and leaves to the west (2,200 km2 at 17:30 and 4,900 km2 at 19:00, at 11.0 to 13.7 km in the median and 12.8 to 15.5 km at the 90th percentile), and after a weaker period a second phase from 00:20 to 02:30 on 5 September has 13.3 to 14.2 km in the median and 14.5 to 16.0 km at the 90th percentile. The Jakarta radiosondes put the cold point at 16.6 and 17.3 km and meet 203 to 207 K at 14.4 to 15.0 km below it and at 18.5 to 20.1 km above it; the stereo decides for the lower branch. 15.2 to 20 km were reported.",
+  "summary_ja": "ひまわり 9 号と、天頂角 68 度で火山を見る Meteosat-9 の組による夜間の解析です。海岸線で測ると Meteosat の画像はひまわりの画像から 0.03 列しかずれておらず、雲のない陸地は中央値 +0.5 km (観測枠ごとに +0.4〜+0.8 km) に解けるので、解析結果は下げていません。火口上の最も冷たい画素は 16:23 UTC の走査で 289 K から 259 K、16:35 に 214 K へ下がり、冷たい雲を捉えた 16:50 の基準時刻には 531 km2 で中央値 12.68 km、90 パーセンタイル 13.12 km、99 パーセンタイル 13.25 km です (最も冷たい画素 207.0 K)。雲は 10 時間にわたって供給されながら西へ流れ (17:30 に 2,200 km2、19:00 に 4,900 km2、中央値 11.0〜13.7 km、90 パーセンタイル 12.8〜15.5 km)、弱まった時間のあとの 9 月 5 日 00:20〜02:30 の第 2 の段階では中央値 13.3〜14.2 km、90 パーセンタイル 14.5〜16.0 km でした。ジャカルタのラジオゾンデでは気温が最も低い高さ (コールドポイント) が 16.6 km と 17.3 km にあり、203〜207 K はその下の 14.4〜15.0 km と上の 18.5〜20.1 km にあたりますが、ステレオは下の方を支持します。報告値は 15.2〜20 km です。",
+  "caveats_en": [
+    "Cloud-free land solves at +0.5 km in the median, and the series is not lowered by it.",
+    "Reports of up to 20 km are not seen in the followed cloud."
+  ],
+  "caveats_ja": [
+    "雲のない陸地は中央値 +0.5 km に解けますが、解析結果はその分を下げていません。",
+    "最大 20 km の報告値の高さは、追跡した雲には見られません。"
+  ],
+  "check_en": [
+    "The project report mentions a veil all but transparent at 10 um over Anak Krakatau in 2026: does it lie above the followed cloud, and does it account for the higher reports?"
+  ],
+  "check_ja": [
+    "報告書は 2026 年のアナク・クラカタウの上に 10 µm でほとんど透明なベールがあったと述べています。それが追跡した雲の上にあり、高い報告値の元になっているかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

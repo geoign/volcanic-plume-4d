@@ -1,0 +1,189 @@
+[
+  {
+    "id": "hunga_20220115",
+    "kind": "product",
+    "title": "Hunga Tonga-Hunga Ha'apai 15 January 2022",
+    "date": "2022-01-15",
+    "vent": [
+      184.618,
+      -20.536
+    ],
+    "sources": "Himawari-8 (JMA) and GOES-17 (NOAA)",
+    "platform": "H08",
+    "partner": "G17",
+    "bands": "B13 B14 B11",
+    "products": [
+      "outputs/hunga_plume_v2.nc",
+      "outputs/hunga_plume_v2_west.nc"
+    ],
+    "takeover": [
+      null,
+      "2022-01-15T18:00"
+    ],
+    "step": 2,
+    "floor": 20.0,
+    "vmax": 58.0,
+    "reference": "2022-01-15T04:30",
+    "panel_slots": [
+      "2022-01-15T04:20",
+      "2022-01-15T04:30",
+      "2022-01-15T05:00",
+      "2022-01-15T06:00",
+      "2022-01-15T08:00",
+      "2022-01-15T12:00",
+      "2022-01-15T18:00",
+      "2022-01-16T03:00"
+    ],
+    "copies": [
+      [
+        "outputs/hunga_plume_v2.nc",
+        "netcdf"
+      ],
+      [
+        "outputs/hunga_plume_v2_west.nc",
+        "netcdf"
+      ],
+      [
+        "outputs/hunga_plume_v2_vis.nc",
+        "netcdf"
+      ],
+      [
+        "outputs/hunga_plume_v2.csv",
+        "table"
+      ],
+      [
+        "outputs/hunga_plume_v2_west.csv",
+        "table"
+      ],
+      [
+        "outputs/hunga_plume_v2_vis.csv",
+        "table"
+      ],
+      [
+        "outputs/early_phase.csv",
+        "table"
+      ],
+      [
+        "outputs/hunga_plume_v2_vs_calipso.csv",
+        "table"
+      ],
+      [
+        "outputs/hunga_plume_v2_vs_carr.csv",
+        "table"
+      ],
+      [
+        "outputs/hunga_plume_v2.mp4",
+        "video"
+      ],
+      [
+        "outputs/hunga_plume_v2_west.mp4",
+        "video"
+      ],
+      [
+        "outputs/hunga_plume_v2_viewer.html",
+        "viewer"
+      ],
+      [
+        "outputs/hunga_plume_v2_vis_viewer.html",
+        "viewer"
+      ],
+      [
+        "outputs/hunga_plume_v2_summary.png",
+        "figure"
+      ],
+      [
+        "outputs/hunga_plume_v2_maps_climax.png",
+        "figure"
+      ],
+      [
+        "outputs/hunga_plume_v2_maps_spread.png",
+        "figure"
+      ],
+      [
+        "outputs/hunga_plume_v2_west_maps.png",
+        "figure"
+      ],
+      [
+        "outputs/hunga_plume_v2_vis_view3d.png",
+        "figure"
+      ],
+      [
+        "outputs/hunga_plume_v2_vs_calipso.png",
+        "figure"
+      ],
+      [
+        "outputs/hunga_plume_v2_vs_carr.png",
+        "figure"
+      ]
+    ],
+    "cog_dirs": [
+      "outputs/gis"
+    ]
+  },
+  {
+    "id": "hunga_20220113",
+    "kind": "series",
+    "folder": "outputs/precursor_20220113",
+    "title": "Hunga Tonga-Hunga Ha'apai 13-14 January 2022",
+    "date": "2022-01-13",
+    "vent": [
+      184.618,
+      -20.536
+    ],
+    "sources": "Himawari-8 (JMA) and GOES-17 (NOAA)",
+    "platform": "H08",
+    "partner": "G17",
+    "bands": "B13 B14 B11",
+    "floor": 9.0,
+    "reference": "2022-01-13T17:20",
+    "figures": [
+      "look.png"
+    ],
+    "cold_mask": {
+      "bt_below_K": 215.0,
+      "within_km": 450.0
+    },
+    "ceiling": null
+  },
+  {
+    "id": "sinabung_20180219",
+    "kind": "series",
+    "folder": "outputs/sinabung_20180219",
+    "title": "Sinabung 19 February 2018",
+    "date": "2018-02-19",
+    "vent": [
+      98.392,
+      3.17
+    ],
+    "sources": "Himawari-8 (JMA) and Meteosat-8 (EUMETSAT)",
+    "platform": "H08",
+    "partner": "sev-iodc",
+    "bands": "B13 B15 B11",
+    "floor": 9.0,
+    "figures": [
+      "calipso_0700.png"
+    ],
+    "reference": "2018-02-19T03:30",
+    "ceiling": 26.0,
+    "track_options": "--start 0200 --floor 9 --cold 245"
+  },
+  {
+    "id": "etna_20210216",
+    "kind": "series",
+    "folder": "outputs/etna_20210216",
+    "title": "Etna 16 February 2021",
+    "date": "2021-02-16",
+    "vent": [
+      14.995,
+      37.751
+    ],
+    "sources": "Meteosat-11 and Meteosat-8 (EUMETSAT)",
+    "platform": "sev-0deg",
+    "partner": "sev-iodc",
+    "bands": "IR_108 IR_120 IR_087",
+    "floor": 5.0,
+    "track_options": "--floor 5 --cold 268 --vmax 14",
+    "reference": "2021-02-16T17:00",
+    "ceiling": 20.0
+  }
+]

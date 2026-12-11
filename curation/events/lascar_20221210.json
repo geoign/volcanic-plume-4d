@@ -1,0 +1,33 @@
+{
+  "id": "lascar_20221210",
+  "event_date": "2022-12-10",
+  "onset_utc": "2022-12-10T15:36",
+  "onset_en": "explosion at 15:36 UTC, by day",
+  "onset_ja": "15:36 UTC の爆発 (日中)",
+  "reported_km": "11.5-11.6",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The tracker follows thunderstorms (not the eruption cloud) and the infrared gives no height, but the visible bands measure the cloud in three scans, its top of 12.3 to 12.6 km in line with its temperature.",
+  "rank_reason_ja": "追跡したのは雷雲 (噴煙ではない) で赤外では高度が得られませんが、可視バンドで 3 走査分を測れ、雲頂 12.3〜12.6 km は温度に対応する高度と合います。",
+  "summary_en": "The pair is GOES-16 with GOES-17, which sees the volcano at 80 degrees from the zenith. The coldest pixel over the vent falls from 261 K to 223 K in the slot of 15:40 UTC, stays at 224 to 226 K until 16:10 and is back at 242 K at 16:20, but the cloud is a few pixels wide and no infrared height is obtained near the vent. Thunderstorms stand 40 to 90 km north-north-east of the volcano from before the explosion, and from 17:30 the tracker follows them (50,700 km2 at 19:30, coldest pixel 183 K), so the outline in the maps is not the eruption cloud. In the visible bands, with points above 14 km left out, the cloud covers 52 km2 at 12.0 km in the median and 12.4 km at the 90th percentile at 16:07, 165 km2 at 10.1 and 12.3 km at 16:17 and 27 km2 at 12.2 and 12.6 km at 16:27, 11 to 21 km south of the vent. This top of 12.3 to 12.6 km agrees with the temperature of the coldest infrared pixel, which the reanalysis of 18 UTC puts at 11.9 to 12.2 km; 11.5 to 11.6 km were reported, and cloud-free land stands at +0.2 km.",
+  "summary_ja": "GOES-16 と GOES-17 の組で、GOES-17 は火山を天頂角 80 度から見ています。火口上の最も低い輝度温度は 15:40 UTC の観測枠で 261 K から 223 K に下がり、16:10 まで 224〜226 K、16:20 には 242 K に戻りますが、雲は数画素の幅しかなく、赤外では火口近くで高度が得られません。噴火の前から火山の北北東 40〜90 km に雷雲があり、17:30 からはそれを追跡しているので (19:30 に 50,700 km2、最も低い輝度温度 183 K)、地図の輪郭は噴煙ではありません。可視バンドで 14 km より高い点を除くと、火口の南 11〜21 km の雲は 16:07 に 52 km2、中央値 12.0 km、90 パーセンタイル 12.4 km、16:17 に 165 km2、10.1 km と 12.3 km、16:27 に 27 km2、12.2 km と 12.6 km です。この雲頂 12.3〜12.6 km は、18 UTC の再解析で 11.9〜12.2 km に当たる赤外の最も低い輝度温度と合います。報告値は 11.5〜11.6 km、雲のない陸地は +0.2 km です。",
+  "caveats_en": [
+    "The outline in the maps is thunderstorms, not the eruption cloud.",
+    "Only three visible scans give heights; with GOES-17 at 80 degrees the visible match is split, and points above 14 km are left out as false heights.",
+    "After 16:27 UTC the visible track passes to cumulus at 8 km."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は雷雲で、噴煙ではありません。",
+    "高度が得られたのは可視の 3 走査だけです。GOES-17 が天頂角 80 度のため可視の対応が割れ、14 km より高い点は誤った高度として除いています。",
+    "16:27 UTC の後、可視の追跡は 8 km の積雲に移ります。"
+  ],
+  "check_en": [
+    "The infrared track follows thunderstorms: confirm in the visible images that the cloud 11 to 21 km south of the vent from 16:07 to 16:27 UTC is the ash cloud."
+  ],
+  "check_ja": [
+    "赤外で追跡したのは雷雲です。16:07〜16:27 UTC に火口の南 11〜21 km にある雲が火山灰の雲か、可視画像で確かめてください。"
+  ],
+  "vis_en": "The desert is cloud-free (land at +0.1 to +0.2 km) and the ash shows dark against it from 15:47 UTC; with points above 14 km left out, the cloud covers 52 km2 at 12.0 km in the median and 12.4 km at the 90th percentile at 16:07, 165 km2 at 10.1 and 12.3 km at 16:17 and 27 km2 at 12.2 and 12.6 km at 16:27. The top of 12.3 to 12.6 km agrees with the temperature of the coldest infrared pixel (11.9 to 12.2 km).",
+  "vis_ja": "砂漠は雲がなく (陸地は +0.1〜+0.2 km)、火山灰は 15:47 UTC から暗く写ります。14 km より高い点を除くと、雲は 16:07 に 52 km2、中央値 12.0 km、90 パーセンタイル 12.4 km、16:17 に 165 km2、10.1 km と 12.3 km、16:27 に 27 km2、12.2 km と 12.6 km で、雲頂 12.3〜12.6 km は赤外の最も低い輝度温度に対応する高度 (11.9〜12.2 km) と合います。"
+}

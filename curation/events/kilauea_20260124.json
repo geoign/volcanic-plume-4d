@@ -1,0 +1,25 @@
+{
+  "id": "kilauea_20260124",
+  "event_date": "2026-01-24",
+  "onset_utc": "2026-01-24T21:10",
+  "onset_en": "lava fountain from 21:10 UTC, by day",
+  "onset_ja": "21:10 UTC からの溶岩噴泉 (日中)",
+  "reported_km": "9.8-11.6",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The cloud is followed downwind of the vent within the reported heights, cloud-free land stands at +0.2 km, the visible bands give the same cloud at the same level, and nothing is left to check.",
+  "rank_reason_ja": "火口の風下で雲を追跡でき、高度は報告値の範囲内です。雲のない陸地は +0.2 km で、可視バンドも同じ高さを示し、確認の必要な点はありません。",
+  "summary_en": "The pair is GOES-18 at 31 degrees from the zenith with Himawari-9 at 74 degrees. A cloud appears east of the vent at 22:20 UTC and is followed to 23:50, 20 to 46 km downwind: 190 to 970 km2 at 10.3 to 11.0 km in the median and 10.7 to 11.7 km at the 90th percentile in every slot. At 22:30, the reference slot, it is at 10.6 km in the median, 10.8 km at the 90th percentile and 10.9 km at the 99th, with a coldest pixel of 225.8 K. A second cloud from 01:00 to 04:20 stands at 9.2 to 10.8 km in the median. 9.8 to 11.6 km were reported; cloud-free land is at +0.2 km (twelve slots), the open sea at +1.0 km, and the tropopause at 17.33 km.",
+  "summary_ja": "GOES-18 (天頂角 31 度) とひまわり 9 号 (74 度) の組です。22:20 UTC に火口の東に雲が現れ、23:50 まで風下 20〜46 km で追跡でき、どの観測枠でも面積 190〜970 km2、中央値 10.3〜11.0 km、90 パーセンタイル 10.7〜11.7 km です。基準時刻 22:30 には中央値 10.6 km、90 パーセンタイル 10.8 km、99 パーセンタイル 10.9 km で、最も低い輝度温度は 225.8 K です。01:00〜04:20 の 2 つ目の雲は中央値 9.2〜10.8 km です。報告値は 9.8〜11.6 km、雲のない陸地は +0.2 km (12 枠)、外洋は +1.0 km、圏界面は 17.33 km です。",
+  "caveats_en": [
+    "The infrared series holds a smaller, colder part of the cloud that the visible bands follow."
+  ],
+  "caveats_ja": [
+    "赤外でとらえているのは、可視バンドで追跡した雲のうち小さく冷たい部分です。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "The visible bands follow a bright cloud that grows over the vent from 22:03 UTC and doubles from slot to slot; lowered by the land of each slot (+0.5 to +0.9 km), it covers 570 to 2,700 km2 at 10.1 to 10.3 km in the median and 10.7 to 11.1 km at the 90th percentile from 22:13 to 22:53, and 4,200 to 4,500 km2 at 9.1 to 9.5 km from 23:23 to 23:43. The infrared series has 10.6 km in the median and 10.8 km at the 90th percentile at 22:30.",
+  "vis_ja": "可視バンドでは 22:03 UTC から火口上に明るい雲が育ち、観測枠ごとに倍に広がります。観測枠ごとに陸地 (+0.5〜+0.9 km) で補正すると、22:13〜22:53 に面積 570〜2,700 km2、中央値 10.1〜10.3 km、90 パーセンタイル 10.7〜11.1 km、23:23〜23:43 に 4,200〜4,500 km2、9.1〜9.5 km で、赤外は 22:30 に中央値 10.6 km、90 パーセンタイル 10.8 km です。"
+}

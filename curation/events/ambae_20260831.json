@@ -1,0 +1,33 @@
+{
+  "id": "ambae_20260831",
+  "event_date": "2026-08-31",
+  "onset_utc": "2026-08-31T15:00",
+  "onset_en": "eruption from 15:00 UTC, by night",
+  "onset_ja": "15:00 UTC に噴火開始 (夜間)",
+  "reported_km": "12.5",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "A small cloud (105 to 140 km2) followed in three slots only, with the reference slot set by hand; its heights agree with its temperature and with the reported 12.5 km.",
+  "rank_reason_ja": "小さな雲 (105〜140 km2) を 3 観測枠だけ追跡し、基準時刻は手で選んでいます。高度は雲の温度とも報告値 12.5 km とも合います。",
+  "summary_en": "Himawari-9 and GOES-18 (36 and 64 degrees from the zenith) observed the eruption that began at 15:00 UTC on 31 August 2026, by night. Over the vent the coldest pixel falls from 275 K at 15:06 to 219.6 K at 15:26 and is back at 256 K at 16:06; no node of the cloud is accepted before 15:46, and from 15:46 to 16:06 (scan times) a small cloud of 140 to 105 km2 is followed 26 to 41 km east-south-east of the vent. Low cloud covers the open sea on this night, so each slot is lowered by the sea near the coast (+0.45 to +1.0 km) or, where that has too few nodes, by the open sea less 0.74 km. At the reference slot, set by hand to 15:40 UTC (scan 15:46), the cloud stands at 11.58 km in the median, 12.55 km at the 90th percentile and 12.86 km at the 99th (coldest pixel 223.9 K), and the median is 10.0 km at 16:06. In the Nadi radiosonde of 12:00 UTC the median temperature of the reference slot (229.1 K) is met at 11.5 km and its coldest pixel at 12.1 km; 12.5 km was reported, and the tropopause of that sounding is at 15.74 km.",
+  "summary_ja": "ひまわり 9 号と GOES-18 (天頂角 36 度と 64 度) で、2026 年 8 月 31 日 15:00 UTC に夜間に始まったアンバエの噴火を観測しました。火口上の最も冷たい画素は 15:06 の 275 K から 15:26 に 219.6 K まで下がり、16:06 には 256 K に戻ります。15:46 より前は雲の点が採用されず、15:46〜16:06 の走査で、火口の東南東 26〜41 km にある 140〜105 km2 の小さな雲を追跡しました。この夜は外洋を下層雲が覆っていたため、各観測枠を海岸近くの海 (+0.45〜+1.0 km) で、点が足りない枠は外洋の値から 0.74 km 引いた値で下げています。手で選んだ基準時刻 15:40 UTC (走査 15:46) の高度は中央値 11.58 km、90 パーセンタイル 12.55 km、99 パーセンタイル 12.86 km (最も冷たい画素 223.9 K) で、16:06 の中央値は 10.0 km です。ナンディの 12:00 UTC のラジオゾンデでは、基準時刻の輝度温度の中央値 (229.1 K) が 11.5 km、最も冷たい画素が 12.1 km に当たり、報告値は 12.5 km、このゾンデの圏界面は 15.74 km です。",
+  "caveats_en": [
+    "A small cloud, followed in three slots only.",
+    "The coldest moment over the vent (219.6 K at 15:26) comes before any node of the cloud is accepted.",
+    "Low cloud covers the open sea, so the level is tied to the sea near the coast."
+  ],
+  "caveats_ja": [
+    "小さな雲で、追跡できたのは 3 観測枠だけです。",
+    "火口上が最も冷たくなった 15:26 (219.6 K) には、まだ雲の点が採用されていません。",
+    "外洋を下層雲が覆っていたため、高度の基準は海岸近くの海に合わせています。"
+  ],
+  "check_en": [
+    "The reference slot (15:40 UTC) is set by hand: check that the outline there is on the eruption cloud."
+  ],
+  "check_ja": [
+    "基準時刻 (15:40 UTC) は手で選んでいます。そこでの輪郭が噴煙に乗っているか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

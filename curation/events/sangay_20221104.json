@@ -1,0 +1,33 @@
+{
+  "id": "sangay_20221104",
+  "event_date": "2022-11-04",
+  "onset_utc": "2022-11-04T11:30",
+  "onset_en": "onset at 11:30 UTC, half an hour after sunrise",
+  "onset_ja": "11:30 UTC に噴火開始 (日の出の 30 分後)",
+  "reported_km": "9.8-12.8",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "C",
+  "rank_reason_en": "The outline grows 22-fold and the reference slot is 75 km from the vent, and the infrared heights stand 1.9 km below the visible bands and the cloud temperature, for a reason not looked into.",
+  "rank_reason_ja": "輪郭が 22 倍に広がり基準時刻の雲は火口から 75 km 離れているうえ、赤外の高さは可視バンドや雲の温度より 1.9 km 低く、その理由は調べられていません。",
+  "summary_en": "GOES-16 with GOES-17; the onset was at 11:30 UTC, half an hour after sunrise. Until 12:00 GOES-17 scanned the full disk only every 15 minutes, so the series begins at 12:00, and the infrared pair has the cloud at 12:00 and again from 13:40, 75 km south-south-west of the vent. At the reference slot, 13:40, the followed cloud covers 2,288 km2 at 11.50 km in the median, 12.07 km at the 90th percentile and 12.55 km at the 99th (coldest pixel 215.8 K), and it drifts 170 km to the south-south-west by 17:30 at the same level. The surface check is the best of all trials (land -0.05 km, sea near the coast -0.01 km). Yet the visible bands have the cloud leaving the vent at 13.4 to 14.2 km in the median, and its coldest pixel at 13:40 is met at 13.0 km in the reanalysis, so the temperature sides with the visible bands and the infrared heights stand 1.9 km lower, for a reason not looked into. 9.8 to 12.8 km were reported, and the tropopause is at 16.43 km.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火は日の出の 30 分後、11:30 UTC に始まりました。GOES-17 は 12:00 まで 15 分ごとにしか全球を走査しなかったため系列は 12:00 から始まり、赤外の組は 12:00 と、13:40 以降の火口の南南西 75 km で雲をとらえています。基準時刻 13:40 の追跡した雲は 2,288 km2 で、中央値 11.50 km、90 パーセンタイル 12.07 km、99 パーセンタイル 12.55 km (最低輝度温度 215.8 K) で、17:30 までに同じ高さのまま南南西へ 170 km 流れます。地表による検証は全試行で最もよい (陸地 -0.05 km、海岸近くの海 -0.01 km) にもかかわらず、可視バンドでは火口を離れる雲が中央値 13.4〜14.2 km にあり、13:40 の最低輝度温度に対応する高度も再解析で 13.0 km なので、温度は可視バンドの結果を支持し、赤外の高さは 1.9 km 低くなっています (理由は調べられていません)。報告値は 9.8〜12.8 km、圏界面は 16.43 km です。",
+  "caveats_en": [
+    "The infrared heights stand 1.9 km below the visible heights, and the temperature of the cloud sides with the visible bands; the cause was not looked into.",
+    "Before 12:00 GOES-17 scanned only every 15 minutes, and the infrared pair does not hold the cloud between 12:00 and 13:40; the reference slot lies 75 km from the vent."
+  ],
+  "caveats_ja": [
+    "赤外の高さは可視の高さより 1.9 km 低く、雲の温度は可視バンドの結果を支持しています。原因は調べられていません。",
+    "12:00 より前の GOES-17 は 15 分ごとの走査で、赤外の組は 12:00〜13:40 に雲をとらえていません。基準時刻の雲は火口から 75 km 離れています。"
+  ],
+  "check_en": [
+    "The followed cloud grows 22-fold from 12:00 to 13:40: decide whether another cloud joined or the outline jumped, and whether the outline at 13:40, 75 km south-south-west of the vent, is the upper cloud that the visible bands follow from the vent.",
+    "Decide which level to quote: the infrared 11.50 km in the median at 13:40 or the visible 13.4 to 14.2 km, which the temperature supports."
+  ],
+  "check_ja": [
+    "追跡した雲は 12:00 から 13:40 に 22 倍に広がります。別の雲が加わったのか輪郭が跳んだのか、また 13:40 に火口の南南西 75 km にある輪郭が、可視バンドで火口から追った上層の雲と同じかを判断してください。",
+    "引用する高さを、13:40 の赤外の中央値 11.50 km と、温度が支持する可視の 13.4〜14.2 km のどちらにするかを判断してください。"
+  ],
+  "vis_en": "By day (12:05 to 13:35) the visible bands separate a lower cloud north-west of the vent (8.0 to 9.6 km in the median) from an upper cloud that leaves the vent to the south-south-west, growing from 170 km2 at 12:05 to 2,930 km2 at 13:35, at 13.4 to 14.2 km in the median from 12:25 on and 14.3 to 15.5 km at the 90th percentile. Its coldest pixel (206.8 K at 12:20, 210 K from 12:30 to 13:00, 215.8 K at 13:40) is met at 14.3, 13.8 and 13.0 km in the reanalysis, within 0.9 km of the visible medians.",
+  "vis_ja": "日中 (12:05〜13:35) の可視バンドでは、火口の北西の低い雲 (中央値 8.0〜9.6 km) と、火口から南南西へ離れて 12:05 の 170 km2 から 13:35 の 2,930 km2 へ広がる上層の雲を分けられ、上層の雲は 12:25 以降、中央値 13.4〜14.2 km、90 パーセンタイル 14.3〜15.5 km です。その最低輝度温度 (12:20 に 206.8 K、12:30〜13:00 に 210 K、13:40 に 215.8 K) に対応する高度は再解析で 14.3、13.8、13.0 km で、可視の中央値と 0.9 km 以内で合います。"
+}

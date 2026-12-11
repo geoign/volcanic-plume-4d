@@ -1,0 +1,31 @@
+{
+  "id": "lewotobilakilaki_20250320",
+  "event_date": "2025-03-20",
+  "onset_utc": "2025-03-20T14:56",
+  "onset_en": "onset at 14:56 UTC, by night",
+  "onset_ja": "14:56 UTC の噴火開始 (夜間)",
+  "reported_km": "9.6-16.1",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The umbrella is followed from the vent and its stereo agrees with its temperature, but each slot is tied to the anvils (height not fixed to 1 km) and the reference slot was set by hand.",
+  "rank_reason_ja": "傘型噴煙を火口から追跡でき、ステレオは温度と合いますが、各観測枠はかなとこ雲に合わせたもので確かさは 1 km より粗く、基準時刻も手で選んでいます。",
+  "summary_en": "Himawari-9 with GK-2A, by night. Ten minutes after the onset, in the scan of 15:06 UTC, the coldest pixel over the vent is 187.7 K, colder than the coldest level of the reanalysis (189.0 K at 16.7 km): the column has reached the cold point. From 15:16 an umbrella of 1,000 km2 spreads and drifts west-south-west at 11 m/s, covering 3,400 km2 at 15:56 and 4,400 km2 at 16:26 with a coldest pixel of 192 to 194 K. Land and sea warmer than 290 K solve at +4 to +8 km, a veil of cirrus rather than the surface, so each slot is tied to the thunderstorm anvils around, which raises the slots by 2.3 to 4.5 km. In the reference slot, set by hand at 15:50 UTC, the umbrella stands at 15.79 km in the median, 16.59 km at the 90th percentile and 16.90 km at the 99th, and its coldest tenth (193.1 K) stands at 16.06 km in the stereo and 16.16 km in the reanalysis; 9.6 to 16.1 km were reported, and the tropopause was at 16.86 km. From the scan of 16:36 the followed cloud takes in other cold cloud to the west-south-west, and the track ends before it.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組による夜間の解析で、噴火の 10 分後 (15:06 UTC の走査) には火口上の最も冷たい画素が 187.7 K と再解析の最も冷たい層 (16.7 km で 189.0 K) より冷たく、噴煙柱は気温が最も低い高さ (コールドポイント) に達していました。15:16 から 1,000 km2 の傘型噴煙が広がって西南西へ 11 m/s で流れ、15:56 に 3,400 km2、16:26 に 4,400 km2 を覆い、最も冷たい画素は 192〜194 K のままでした。290 K より暖かい陸地と海は +4〜+8 km に解け、地表ではなく巻雲のベールなので、各観測枠を周りのかなとこ雲に合わせ、観測枠は 2.3〜4.5 km 上がりました。手で選んだ基準時刻 15:50 UTC では中央値 15.79 km、90 パーセンタイル 16.59 km、99 パーセンタイル 16.90 km で、最も冷たい 1 割 (193.1 K) はステレオで 16.06 km、再解析で 16.16 km です。報告値は 9.6〜16.1 km、圏界面は 16.86 km です。16:36 の走査から追跡した雲が西南西の別の冷たい雲を取り込むため、追跡はその前で終えています。",
+  "caveats_en": [
+    "Height not fixed to better than 1 km: by night no surface is usable, and each slot is tied to the thunderstorm anvils around.",
+    "The GK-2A image jumps in the slot of 15:20 UTC, and the slots up to 15:30 stand 1 km above the height of their temperature; they are not quoted."
+  ],
+  "caveats_ja": [
+    "高度の確かさは 1 km より粗いです。夜間は地表が使えず、各観測枠を周りのかなとこ雲に合わせています。",
+    "15:20 UTC の観測枠で GK-2A の画像が飛び、15:30 までの観測枠はその温度に対応する高度より 1 km 高いため、値として使いません。"
+  ],
+  "check_en": [
+    "The reference slot (15:50 UTC) was set by hand: is the outline there on the eruption cloud?"
+  ],
+  "check_ja": [
+    "基準時刻 (15:50 UTC) は手で選んでいます。その時刻の輪郭が噴煙をとらえているかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

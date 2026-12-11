@@ -1,0 +1,29 @@
+{
+  "id": "lewotobilakilaki_20241109a",
+  "event_date": "2024-11-09",
+  "onset_utc": "2024-11-09T00:50",
+  "onset_en": "explosion at 00:50 UTC, by day, into the cloud of the night before",
+  "onset_ja": "00:50 UTC の爆発 (昼間。前夜の噴煙の中へ上昇)",
+  "reported_km": "7.6-15.8",
+  "reported_en": "15.8 km from the Darwin VAAC, 7.6 km from the observatory on the ground",
+  "reported_ja": "ダーウィン VAAC の航空路火山灰情報で 15.8 km、地上の観測所で 7.6 km",
+  "rank": "B",
+  "rank_reason_en": "The new core is followed and agrees with its temperature from 01:30 UTC, but each slot is tied to the anvils and the level is not fixed to better than 1 km.",
+  "rank_reason_ja": "新しい噴煙の核を追跡でき、01:30 UTC 以降は温度とも合いますが、各観測枠はかなとこ雲に合わせたもので、高度の確かさは 1 km より粗いです。",
+  "summary_en": "Himawari-9 with GK-2A, by day. The column of 00:50 UTC rises into the umbrella of the explosion of the night before (a separate record), which covers 1,500 km2 west of the vent at 00:20. The new column is colder (199 K over the vent in the scan of 01:05), and only the cloud colder than 212 K is followed, from 01:00 to 04:00; it grows to 425 km2 at 02:10, 14 km west of the vent, and fades into the old umbrella by 04:00. Land and the sea near the coast move by up to 3 km of height from slot to slot, so each slot is tied to the anvils farther than 150 km from the vent; from 01:30 to 03:00 the coldest tenth then stands within 0.4 km of the height of its temperature, except at 02:30 (1.1 km below). In the reference slot (01:50 UTC) the core stands at 14.85 km in the median, 15.29 km at the 90th percentile and 15.42 km at the 99th, with its coldest tenth (204.7 K) at 15.07 km in the stereo and 14.68 km in the reanalysis. The Darwin VAAC gave 15.8 km, and the tropopause was at 16.41 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組による昼間の解析で、00:50 UTC の噴煙柱は、00:20 に火口の西で 1,500 km2 を覆っていた前夜の爆発 (別の記録) の傘型噴煙の中へ上がりました。新しい噴煙柱は前夜の雲より冷たく (01:05 の走査で火口上 199 K)、212 K より冷たい部分だけを 01:00〜04:00 に追跡しました。この部分は 02:10 に火口の西 14 km で 425 km2 まで広がり、04:00 までに古い傘型噴煙に溶け込みます。陸地と海岸近くの海は観測枠ごとに最大 3 km 上下するため各観測枠を火口から 150 km 以上離れたかなとこ雲に合わせ、01:30〜03:00 には最も冷たい 1 割がその温度に対応する高度と 0.4 km 以内で合います (02:30 だけ 1.1 km 低い)。基準時刻 01:50 UTC では中央値 14.85 km、90 パーセンタイル 15.29 km、99 パーセンタイル 15.42 km で、最も冷たい 1 割 (204.7 K) はステレオで 15.07 km、再解析で 14.68 km です。ダーウィン VAAC の航空路火山灰情報は 15.8 km、圏界面は 16.41 km でした。",
+  "caveats_en": [
+    "Height not fixed to better than 1 km: each slot is tied to the anvils, and ground and anvils differ by 3 km in the slots that have both.",
+    "In the first half hour (01:10 to 01:20 UTC) the core stands 1.1 to 1.6 km above the height of the temperature of its coldest pixels; the reference slot is later.",
+    "Only the new core colder than 212 K is followed; the older umbrella around it is left out."
+  ],
+  "caveats_ja": [
+    "高度の確かさは 1 km より粗いです。各観測枠をかなとこ雲に合わせており、両方がある観測枠では地表とかなとこ雲の値が 3 km 違います。",
+    "最初の 30 分 (01:10〜01:20 UTC) は核が最も冷たい画素の温度に対応する高度より 1.1〜1.6 km 高く、基準時刻はそれより後にしています。",
+    "追跡したのは 212 K より冷たい新しい核だけで、周りの古い傘型噴煙は含みません。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "In the 0.5 km visible bands the part of the cloud within 15 km west of the vent is at 13.5 km at 01:06 UTC and 13.6 to 14.3 km from 01:16 to 02:26, with single nodes up to 15.1 km. Its coldest pixel falls from 220 K at 00:56 to 200 K at 01:06 (15.4 km in the reanalysis, where the VAAC has the top) and stays at 204 to 206 K (14.5 to 14.7 km), against 14.5 km at the 90th percentile at 01:06 and 14.1 to 14.8 km afterwards in the visible stereo.",
+  "vis_ja": "0.5 km の可視バンドでは、火口の西 15 km 以内の部分が 01:06 UTC に 13.5 km、01:16〜02:26 に 13.6〜14.3 km にあり、単独の点は 15.1 km に達します。最も冷たい画素は 00:56 の 220 K から 01:06 に 200 K (再解析で 15.4 km、VAAC が頂部とした高さ) へ下がって 204〜206 K (14.5〜14.7 km) にとどまり、可視ステレオでは 01:06 に 90 パーセンタイル 14.5 km、その後 14.1〜14.8 km です。"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "klyuchevskoy_20250802",
+  "event_date": "2025-08-02",
+  "onset_utc": "2025-08-02T04:23",
+  "onset_en": "onset at 04:23 UTC",
+  "onset_ja": "04:23 UTC の噴火開始",
+  "reported_km": "11.5-12.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: no cold cloud leaves the vent (the cold cloud near it comes from the north-west and passes 30 km north), and the split-window difference shows no ash in the box.",
+  "rank_reason_ja": "追跡できた雲はありません。火口を離れる冷たい雲がなく (近くの冷たい雲は北西から来て 30 km 北を通過)、スプリットウィンドウ差にも領域内で火山灰が見えません。",
+  "summary_en": "Himawari-9 with GK-2A, at 66 and 70 degrees from the zenith; the eruption began at 04:23 UTC. Within 25 km of the vent the coldest pixel is 237 to 240 K from 04:00, before the onset, 234.6 K at 04:40 and 235 to 247 K until 05:30, and 250 K and warmer from 05:40; cloud of 227 to 233 K lies 60 to 120 km around all morning. The cloud colder than 230 K near the vent, 5 to 30 km2, comes from the north-west and passes 30 km north of the vent from 04:30 to 05:10; it does not leave the vent. The split-window difference is nowhere in the box below -0.5 K from 04:20 to 09:00. 11.5 to 12.2 km were reported.",
+  "summary_ja": "ひまわり 9 号と GK-2A (天頂角 66 度と 70 度) の組で、噴火は 04:23 UTC に始まりました。火口から 25 km 以内の最も冷たい画素は、噴火前の 04:00 から 237〜240 K、04:40 に 234.6 K、05:30 まで 235〜247 K で、05:40 からは 250 K 以上です。周りの 60〜120 km には午前中ずっと 227〜233 K の雲があります。火口近くの 230 K より冷たい雲 (5〜30 km2) は北西から来て 04:30〜05:10 に火口の北 30 km を通り過ぎ、火口からは出ていません。04:20〜09:00 にはスプリットウィンドウ差が領域のどこでも -0.5 K を下回りません。報告値は 11.5〜12.2 km です。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡できた雲がありません。これらの観測枠に、火口を離れる噴煙でステレオで測れたはずのものがないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

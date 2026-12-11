@@ -1,0 +1,29 @@
+{
+  "id": "ruang_20240417",
+  "event_date": "2024-04-17",
+  "onset_utc": "2024-04-17T12:15",
+  "onset_en": "climax from about 12:15 UTC, by night",
+  "onset_ja": "12:15 UTC ごろから最盛期 (夜間)",
+  "reported_km": "19-25",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "With no cloud-free surface at night, each slot is tied to the thunderstorm anvils around, so the level of the eruption cloud is not fixed to better than 1 km.",
+  "rank_reason_ja": "夜間で雲のない地表がなく、各観測枠を周囲のかなとこ雲に合わせたため、噴煙の高度は 1 km より良くは決まりません。",
+  "summary_en": "Himawari-9 and GK-2A observed the climax of the eruption from about 12:15 UTC on 17 April 2024, by night. The cloud appears over the vent in the scan of 12:14 and spreads as an umbrella: 2,900 km2 at 12:34, 11,500 km2 at 13:04 and 24,500 km2 at 14:14, 180 km across, with its centre 33 km west of the vent. It stands at 20.0 to 20.1 km in the median at 12:34 and 12:44 (22.2 to 22.4 km at the 90th percentile, 22.6 to 23.4 km at the 99th), at 18.6 to 18.7 km at 12:54 and 13:04 and at 17.8 to 18.4 km from 13:14 to 14:04. At the reference slot, 14:10 UTC (scan 14:14), it covers 24,514 km2 at 17.72 km in the median, 19.08 km at the 90th percentile and 19.50 km at the 99th; its coldest tenth (189.1 K) stands at 18.39 km, and the height of that temperature is 18.22 km. 19 to 25 km were reported; the tropopause is at 17.54 km in the reanalysis.",
+  "summary_ja": "ひまわり 9 号と GK-2A で、2024 年 4 月 17 日 12:15 UTC ごろからのルアンの噴火の最盛期を夜間に観測しました。雲は 12:14 の走査で火口上に現れ、傘型噴煙として 12:34 に 2,900 km2、13:04 に 11,500 km2、14:14 に 24,500 km2 (差し渡し 180 km、中心は火口の西 33 km) に広がります。高度の中央値は 12:34 と 12:44 に 20.0〜20.1 km (90 パーセンタイル 22.2〜22.4 km、99 パーセンタイル 22.6〜23.4 km)、12:54 と 13:04 に 18.6〜18.7 km、13:14〜14:04 に 17.8〜18.4 km です。基準時刻 14:10 UTC (走査 14:14) では 24,514 km2、中央値 17.72 km、90 パーセンタイル 19.08 km、99 パーセンタイル 19.50 km で、最も冷たい 1 割 (189.1 K) は 18.39 km、その温度に対応する高度は 18.22 km です。報告値は 19〜25 km、再解析の圏界面は 17.54 km です。",
+  "caveats_en": [
+    "No cloud-free surface by night: each slot is tied to the thunderstorm anvils (200 to 216 K) at the height of their temperature, and such a tie comes out 0.5 to 0.8 km higher than a tie to the ground; the level is known to about 1 km.",
+    "The open sea warmer than 294 K holds low cloud by night and would put the cloud 3 km lower; it is not used.",
+    "The reference slot (14:10 UTC) comes about two hours after the climax; in the first slots of the umbrella (12:34 and 12:44 UTC) the median was 20.0 to 20.1 km."
+  ],
+  "caveats_ja": [
+    "夜間で雲のない地表がなく、各観測枠をかなとこ雲 (200〜216 K) の温度に対応する高度に合わせています。この合わせ方は地表に合わせる場合より 0.5〜0.8 km 高く出るため、高度は約 1 km の精度です。",
+    "294 K より暖かい外洋は夜間には下層雲を含み、それで合わせると雲は 3 km 低くなるため、使っていません。",
+    "基準時刻 (14:10 UTC) は最盛期の約 2 時間後です。傘型噴煙の最初の観測枠 (12:34 と 12:44 UTC) では中央値が 20.0〜20.1 km でした。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

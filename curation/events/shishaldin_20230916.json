@@ -1,0 +1,31 @@
+{
+  "id": "shishaldin_20230916",
+  "event_date": "2023-09-16",
+  "onset_utc": "2023-09-16T01:10",
+  "onset_en": "onset at 01:10 UTC, by day",
+  "onset_ja": "01:10 UTC の噴火開始 (昼間)",
+  "reported_km": "12.8",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The report traces the cloud from the vent at 01:50 to the reference slot; its level holds within 0.2 km over 220 km of drift and agrees with the reported 12.8 km and with its temperature.",
+  "rank_reason_ja": "01:50 に火口で立ち上がる雲を基準時刻まで追えています。高度は 220 km 流される間 0.2 km 以内で保たれ、報告値 12.8 km とも温度とも合います。",
+  "summary_en": "GOES-18 at 67 degrees from the zenith with Himawari-9 at 79 degrees; the eruption began at 01:10 UTC, by day. A cloud colder than what lies around it (214 to 215 K) rises at the vent from 01:50; at the reference slot (02:30 UTC) it covers 6,900 km2 at 12.0 km in the median, 13.0 km at the 90th percentile and 13.4 km at the 99th. It drifts 480 km to the east-south-east by 04:50 (about 40 m/s), grows to 15,400 km2 and keeps its level: 11.9 to 12.1 km in the median and 12.6 to 12.8 km at the 90th percentile in every slot from 03:00 to 04:30. 12.8 km was reported, and the temperature agrees: the reanalysis of 00 UTC has 220.4 K at 12.0 km and its coldest level, 214.3 K, at 13.8 km (tropopause 13.67 km), while the cloud is 220 to 227 K in the median and 214 to 215 K at its coldest. Few nodes are cloud-free (at 02:00, land at +0.9 km and the sea near the coast at +0.4 km, from 108 and 55 nodes), and the heights are not lowered. From 03:50 the nodes that pass as cloud-free stand 3.6 to 4.5 km above islands near 190 E at one height whatever the terrain: a layer of low cloud, not a shift of the images.",
+  "summary_ja": "GOES-18 (天頂角 67 度) とひまわり 9 号 (79 度) の組で、噴火は昼間の 01:10 UTC に始まりました。周りより冷たい雲 (214〜215 K) が 01:50 から火口で立ち上がり、基準時刻 (02:30 UTC) には 6,900 km2 を覆って、中央値 12.0 km、90 パーセンタイル 13.0 km、99 パーセンタイル 13.4 km にあります。雲は 04:50 までに東南東へ 480 km 流れ (秒速約 40 m)、15,400 km2 に広がっても高度を保ち、03:00〜04:30 のどの観測枠でも中央値 11.9〜12.1 km、90 パーセンタイル 12.6〜12.8 km です。高度は報告値 12.8 km とも温度とも合います (00 UTC の再解析では 220.4 K が 12.0 km、最も低い 214.3 K が 13.8 km、圏界面は 13.67 km で、雲の輝度温度は中央値で 220〜227 K、最も冷たい部分で 214〜215 K)。雲のない点は少なく (02:00 に陸地 +0.9 km、海岸近くの海面 +0.4 km、それぞれ 108 点と 55 点)、高度は下げていません。03:50 以降に雲のない点として通るものは、190 E 付近の島々の上で地形によらず 3.6〜4.5 km にあり、画像のずれではなく低い雲の層です。",
+  "caveats_en": [
+    "The heights are not tied to a cloud-free surface (few cloud-free nodes); the level is tested by the temperature of the cloud and by the report."
+  ],
+  "caveats_ja": [
+    "雲のない点が少ないため、高度は地表で結び付けていません。高度は雲の温度と報告値で確かめています。"
+  ],
+  "check_en": [
+    "At the reference slot the followed cloud is centred 137 km from the vent: is it still the eruption cloud?",
+    "The centre of the followed cloud moves 42 km from 01:40 to 01:50 UTC and 35 km from 03:50 to 04:00 UTC: has another cloud joined, or has the outline jumped?"
+  ],
+  "check_ja": [
+    "基準時刻の追跡した雲の中心は火口から 137 km 離れています。まだ噴煙なのかを確かめてください。",
+    "追跡した雲の中心が 01:40〜01:50 UTC に 42 km、03:50〜04:00 UTC に 35 km 動きます。別の雲が加わったのか、輪郭が跳んだのかを確かめてください。"
+  ],
+  "vis_en": "The 0.5 km visible bands gave no result for 01:10 to 03:30 UTC: only a third of the nodes was accepted and their heights spread over the whole sweep, because two views this oblique do not match at that resolution.",
+  "vis_ja": "0.5 km の可視バンドでは 01:10〜03:30 UTC に結果が得られませんでした。採用された点は 3 分の 1 で、その高度は探索範囲全体に散らばっており、これほど斜めの 2 方向の画像はこの解像度では照合できません。"
+}

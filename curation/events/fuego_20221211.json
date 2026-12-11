@@ -1,0 +1,31 @@
+{
+  "id": "fuego_20221211",
+  "event_date": "2022-12-11",
+  "onset_utc": "2022-12-11T01:50",
+  "onset_en": "onset at 01:50 UTC, by night",
+  "onset_ja": "01:50 UTC に噴火開始 (夜間)",
+  "reported_km": "5.5-10.7",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "A strip a few points wide, never opaque, is followed with a warmer limit (270 K) at a reference slot set by hand; the report says these heights carry more doubt than those of larger clouds.",
+  "rank_reason_ja": "雲は一度も不透明にならず、幅が数点の帯を 270 K の高めのしきい値で追跡し、基準時刻は手で選びました。報告書はこの高度を大きな雲より不確かとしています。",
+  "summary_en": "The pair is GOES-16 with GOES-17. The cloud over the vent is small and never opaque: its coldest pixel falls from 275 K at 01:20 UTC to 250 K at 06:10 and returns to 272 K by 13:00, and with the default threshold of 245 K no cloud is found. With 270 K the tracker follows a strip of 270 km2 at most that leaves the vent to the east-north-east from 04:30 to 11:40. From 05:40 to 07:00 the strip stands at 8.1 to 9.0 km in the median and 9.0 to 9.6 km at the 90th percentile; at 06:00, the reference slot (set by hand), it covers 150 km2 at 8.6 km in the median and 9.2 km at the 90th percentile. From 07:20 it is at 6.2 to 6.6 km, and from 09:00 at 5.7 to 5.9 km. 5.5 to 10.7 km were reported; cloud-free land stands at +0.04 km over the 76 slots, and the tropopause is at 16.62 km.",
+  "summary_ja": "GOES-16 と GOES-17 の組です。火口上の雲は小さく一度も不透明にならず、最も低い輝度温度は 01:20 UTC の 275 K から 06:10 に 250 K まで下がって 13:00 までに 272 K に戻り、既定のしきい値 245 K では雲が見つかりません。しきい値を 270 K にすると、04:30〜11:40 に火口から東北東へ延びる最大 270 km2 の帯を追跡できます。05:40〜07:00 の帯は中央値 8.1〜9.0 km、90 パーセンタイル 9.0〜9.6 km で、手で選んだ基準時刻 06:00 には面積 150 km2、中央値 8.6 km、90 パーセンタイル 9.2 km です。07:20 以降は 6.2〜6.6 km、09:00 以降は 5.7〜5.9 km です。報告値は 5.5〜10.7 km、雲のない陸地は 76 枠で +0.04 km、圏界面は 16.62 km です。",
+  "caveats_en": [
+    "A strip a few points wide is at the limit of the infrared match; these heights carry more doubt than those of larger clouds.",
+    "The cloud is never colder than about 250 K and is followed with a limit of 270 K instead of the default 245 K."
+  ],
+  "caveats_ja": [
+    "幅が数点しかない帯は赤外の対応づけの限界にあり、大きな雲の高度より不確かです。",
+    "雲は 250 K ほどより冷たくならず、既定の 245 K ではなく 270 K のしきい値で追跡しています。"
+  ],
+  "check_en": [
+    "The reference slot (06:00 UTC) was set by hand: confirm that the outline there is on the strip that leaves the vent."
+  ],
+  "check_ja": [
+    "基準時刻 (06:00 UTC) は手で選んだものです。その輪郭が火口から延びる帯をとらえているか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

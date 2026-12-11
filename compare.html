@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Compare eruptions | VolcanicPlume4D</title>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <p id="beta-note"></p>
+  <h1 data-i18n="cmp_title"></h1>
+  <p class="lead" data-i18n="cmp_lead"></p>
+  <div class="panel">
+    <div class="adder">
+      <label for="pick" data-i18n="cmp_add"></label>
+      <select id="pick"></select>
+      <span id="pick-note" class="muted small"></span>
+    </div>
+    <div id="chips" class="chips"></div>
+    <div class="adder" id="options" hidden>
+      <span data-i18n="cmp_align"></span>
+      <span class="seg" id="align" role="group"></span>
+      <span data-i18n="cmp_measure"></span>
+      <span class="seg" id="measure" role="group"></span>
+    </div>
+  </div>
+  <div id="out"><p class="muted" data-i18n="loading"></p></div>
+  <noscript><p>This site needs JavaScript to show its data. / このサイトの表示には JavaScript が必要です。</p></noscript>
+</main>
+<footer id="site-footer"></footer>
+<script type="module" src="assets/js/compare.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "id": "krakatau_20181222",
+  "event_date": "2018-12-22",
+  "onset_utc": "2018-12-22T13:55",
+  "onset_en": "flank collapse at about 13:55 UTC, by night",
+  "onset_ja": "13:55 UTC ごろの山体崩壊 (夜間)",
+  "reported_km": "16-18",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The eruption cloud is followed from the vent; the Meteosat navigation, checked at clear coasts of the same images, bounds the error to 0.7 km, and the heights agree with the reported 16 to 18 km.",
+  "rank_reason_ja": "噴煙を火口から追跡できました。Meteosat の位置は同じ画像の晴れた海岸で確かめて誤差 0.7 km 以内で、高度は報告値 16〜18 km と合います。",
+  "summary_en": "Himawari-8 with Meteosat-8, which sees the volcano at 72 degrees from the zenith. The first cloud appears in the 14:00 UTC slot; at 14:20, the reference slot, it covers 969 km2 at 15.81 km in the median, 16.67 km at the 90th percentile and 17.40 km at the 99th, with a coldest pixel of 202.0 K. It detaches and drifts 130 km to the west-south-west within 90 minutes while it thins. A second, sustained phase starts at about 17:00: the cloud grows from 1,900 to 8,000 km2 by 19:00 at 13.2 to 15.1 km in the median and 15.3 to 16.0 km at the 90th percentile, and at 19:10 it merges with a larger cloud and the track ends. The plume over the vent is sustained to the end of the series at 08:00 on 23 December: from 18:00 the nodes within 25 km of the vent stand at 14.2 km in the median of 55 slots and 15.4 km at the 90th percentile, with coldest pixels of 190 to 200 K. 16 to 18 km were reported, and the tropopause was at 16.92 km in the reanalysis.",
+  "summary_ja": "ひまわり 8 号と、天頂角 72 度で火山を見る Meteosat-8 の組です。最初の雲は 14:00 UTC の観測枠に現れ、基準時刻 14:20 には 969 km2 を覆って中央値 15.81 km、90 パーセンタイル 16.67 km、99 パーセンタイル 17.40 km でした (最も冷たい画素 202.0 K)。この雲は火口を離れ、薄くなりながら 90 分で西南西へ 130 km 流れました。17:00 ごろから長く続く第 2 の段階が始まり、雲は 19:00 までに 1,900 km2 から 8,000 km2 へ広がって中央値 13.2〜15.1 km、90 パーセンタイル 15.3〜16.0 km を保ち、19:10 に大きな雲と合わさって追跡を終えました。噴煙は 12 月 23 日 08:00 の解析の終わりまで火口上に立ち続け、18:00 以降、火口から 25 km 以内の点は 55 観測枠の中央値で 14.2 km、90 パーセンタイル 15.4 km、最も冷たい画素は 190〜200 K です。報告値は 16〜18 km、再解析の圏界面は 16.92 km です。",
+  "caveats_en": [
+    "The registration could not be measured at the volcano; at clear coasts of the same images the Meteosat image sits within 0.3 column of its navigation, so the heights are between right and 0.7 km too high.",
+    "The series has no cloud-free land to check the level after the solve."
+  ],
+  "caveats_ja": [
+    "火山の近くでは位置合わせを測れませんでした。同じ画像の晴れた海岸では Meteosat の画像は航法の位置から 0.3 列以内にあり、高度は正しい値から 0.7 km 高い値までの間にあります。",
+    "解析結果の高度を確かめる雲のない陸地がありません。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

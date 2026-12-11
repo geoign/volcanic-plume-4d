@@ -1,0 +1,31 @@
+{
+  "id": "ambae_20260825",
+  "event_date": "2026-08-25",
+  "onset_utc": "2026-08-25T09:40",
+  "onset_en": "eruption from 09:40 UTC, by night",
+  "onset_ja": "09:40 UTC に噴火開始 (夜間)",
+  "reported_km": "12.8-16.5",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "C",
+  "rank_reason_en": "The lowered heights are within 0.7 km of the cloud's temperature, but the followed cloud grows four-fold from 10:00 to 10:10 UTC and the report does not say whether another cloud joined.",
+  "rank_reason_ja": "補正後の高度は雲の温度と 0.7 km 以内で合いますが、10:00〜10:10 UTC に追跡した雲が 4 倍に広がり、別の雲が加わったかを報告書は述べていません。",
+  "summary_en": "Himawari-9 and GOES-18 (36 and 64 degrees from the zenith) observed the eruption that began at 09:40 UTC on 25 August 2026, by night. The cloud is followed from the scan of 09:56 to that of 13:36: it covers 110 km2 at 10:06, 830 km2 at 10:36 and 1,930 km2 at 11:56 and drifts east at about 9 m/s, and at 13:26 the last 105 km2 are 117 km east of the vent. The sea stands at +0.9 to +1.1 km in every slot, and each slot is lowered by it. At the reference slot, 10:50 UTC (scan 10:56), the cloud covers 1,106 km2 at 12.22 km in the median, 13.49 km at the 90th percentile and 14.22 km at the 99th (coldest pixel 204.6 K), and its coldest tenth stands at 13.50 km; in the radiosonde of Nadi the lowered heights are 0.6 to 0.7 km below the height of the cloud's temperature. The median falls from 12.8 km (10:26 and 10:36) to 10.2 km at 13:06 while the median temperature of the cloud rises from 217 K to 239 K; 12.8 to 16.5 km were reported, and the tropopause of the Nadi sounding (1,057 km away) is at 16.55 km.",
+  "summary_ja": "ひまわり 9 号と GOES-18 (天頂角 36 度と 64 度) で、2026 年 8 月 25 日 09:40 UTC に夜間に始まったアンバエの噴火を観測しました。雲は 09:56 から 13:36 の走査まで追跡でき、10:06 に 110 km2、10:36 に 830 km2、11:56 に 1,930 km2 と広がりながら約 9 m/s で東へ流れ、13:26 には最後の 105 km2 が火口の東 117 km にあります。海はどの観測枠でも +0.9〜+1.1 km に解かれ、各観測枠をその値で下げています。基準時刻 10:50 UTC (走査 10:56) の追跡した雲は 1,106 km2 で、中央値 12.22 km、90 パーセンタイル 13.49 km、99 パーセンタイル 14.22 km (最も冷たい画素 204.6 K)、最も冷たい 1 割は 13.50 km で、ナンディのラジオゾンデでは補正後の高度が雲の温度に対応する高度より 0.6〜0.7 km 低くなります。中央値は 12.8 km (10:26 と 10:36) から 13:06 の 10.2 km まで下がり、その間に雲の輝度温度の中央値は 217 K から 239 K に上がります。報告値は 12.8〜16.5 km で、1,057 km 離れたナンディのゾンデでは圏界面は 16.55 km です。",
+  "caveats_en": [
+    "No cloud-free land: each slot is lowered by the sea (+0.9 to +1.1 km).",
+    "The Nadi radiosonde used for the temperature and the tropopause is 1,057 km from the volcano."
+  ],
+  "caveats_ja": [
+    "雲のない陸地がなく、各観測枠を海の値 (+0.9〜+1.1 km) で下げています。",
+    "温度と圏界面に使ったナンディのラジオゾンデは、火山から 1,057 km 離れています。"
+  ],
+  "check_en": [
+    "The followed cloud grows four-fold from 10:00 to 10:10 UTC: check whether another cloud has joined or the outline has jumped."
+  ],
+  "check_ja": [
+    "追跡した雲が 10:00 から 10:10 UTC に 4 倍に広がります。別の雲が加わったのか、輪郭が飛んだのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

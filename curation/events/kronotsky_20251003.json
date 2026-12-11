@@ -1,0 +1,27 @@
+{
+  "id": "kronotsky_20251003",
+  "event_date": "2025-10-03",
+  "onset_utc": "2025-10-03T22:30",
+  "onset_en": "onset at 22:30 UTC, by day",
+  "onset_ja": "22:30 UTC の噴火開始 (昼間)",
+  "reported_km": "9.2",
+  "reported_en": "KVERT",
+  "reported_ja": "KVERT (カムチャツカ火山噴火対応チーム)",
+  "rank": "B",
+  "rank_reason_en": "The cloud is followed and tied slot by slot, but its coldest tenth stands 2 km and more below the lowest height of its temperature: the stereo heights are lower limits, fixed to no better than 2 km.",
+  "rank_reason_ja": "雲を追跡し観測枠ごとに高度を結び付けましたが、最も冷たい 1 割はその温度にあたる最も低い高度より 2 km 以上低く、ステレオ高度は下限で、2 km より良い精度では決まりません。",
+  "summary_en": "Himawari-9 with GK-2A, at 65 and 69 degrees from the zenith; the eruption began at 22:30 UTC, by day. From 22:40 a cloud grows on the southern flank, 15 to 40 km from the summit, and spreads to 4,600 km2 by 01:20; the split-window difference shows no ash. Land within 2 K of the warmest of each slot stands at the same height at every terrain height, so it measures a shift of the two images, but the shift steps within the series (+1.0 to +1.5 km until 23:30, +2.7 km at 23:40, +4.0 km at 00:20 and +1.4 km at 01:30); each slot is lowered by its land and coast, and the followed cloud then rises evenly. At the reference slot (00:20 UTC) the followed cloud stands at 4.7 km in the median, 5.4 km at the 90th percentile and 6.1 km at the 99th, its coldest tenth (230 K) at 3.9 km, and the cloud as a whole at 3.9 to 4.4 km from 23:20 to 01:20. The Kljuchi sounding of 00:00 UTC has 230 K no lower than 6.5 km, and a cloud that is not opaque would be colder still at its top, so the stereo heights are lower limits and the height is not fixed to better than 2 km. KVERT reported 9.2 km; the reanalysis puts the tropopause at 8.40 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A (天頂角 65 度と 69 度) の組で、昼間の 22:30 UTC に噴火が始まると、22:40 から山頂から 15〜40 km 離れた南斜面の上で雲が育ち、01:20 までに 4,600 km2 に広がります (スプリットウィンドウ差には火山灰が見えません)。各観測枠で最も暖かい値から 2 K 以内の陸地は地形の高さによらず同じ高度にあって 2 つの画像のずれを示しますが、そのずれは途中で段階的に変わります (23:30 まで +1.0〜+1.5 km、23:40 に +2.7 km、00:20 に +4.0 km、01:30 に +1.4 km)。各枠をその陸地と海岸の値で下げると、追跡した雲はなめらかに上昇します。基準時刻 (00:20 UTC) の追跡した雲は中央値 4.7 km、90 パーセンタイル 5.4 km、99 パーセンタイル 6.1 km で、最も冷たい 1 割 (230 K) は 3.9 km、23:20〜01:20 の雲全体は 3.9〜4.4 km にあります。00:00 UTC のクリュチの観測では 230 K は 6.5 km より下にはなく、不透明でない雲なら上端はさらに冷たいはずなので、ステレオ高度は下限で、高度は 2 km より良い精度では決まりません。報告値は KVERT の 9.2 km で、再解析による圏界面は 8.40 km です。",
+  "caveats_en": [
+    "The stereo heights are lower limits; the height is not fixed to better than 2 km.",
+    "The shift between the two images steps within the series (+1.0 to +4.0 km of height); each slot is lowered by its own land and coast."
+  ],
+  "caveats_ja": [
+    "ステレオ高度は下限で、高度は 2 km より良い精度では決まりません。",
+    "2 つの画像のずれが途中で段階的に変わります (高度にして +1.0〜+4.0 km)。各観測枠をそれぞれの陸地と海岸の値で下げています。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

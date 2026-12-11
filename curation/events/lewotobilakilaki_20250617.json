@@ -1,0 +1,33 @@
+{
+  "id": "lewotobilakilaki_20250617",
+  "event_date": "2025-06-17",
+  "onset_utc": "2025-06-17T09:35",
+  "onset_en": "onset at 09:35 UTC, near sunset",
+  "onset_ja": "09:35 UTC の噴火開始 (日没前)",
+  "reported_km": "11.6-16.2",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "On a clear evening the registration was measured on the coast and every slot is lowered by cloud-free land; the cloud is followed from the vent and stands within the reported range.",
+  "rank_reason_ja": "晴れた夕方で、位置合わせを海岸線で測り、各観測枠を雲のない陸地で補正しました。噴煙を火口から追跡でき、高度は報告値の範囲に入ります。",
+  "summary_en": "Himawari-9 with GK-2A on a clear evening: within 120 km of the volcano land and sea are free of cloud, and the eruption cloud stands alone. On the coastline the GK-2A image sits 1.03 columns east of the Himawari image, and cloud-free land, which stands at +0.8 to +3.1 km from one slot to the next, gives each slot its offset. The cloud appears at the vent in the scan of 09:45 UTC (coldest pixel 204.0 K); in the reference slot (09:50 UTC, scan 09:55) it covers 455 km2 at 13.61 km in the median, 14.26 km at the 90th percentile and 14.41 km at the 99th (coldest pixel 202.4 K). At 10:05 it covers 810 km2 at 13.3, 14.5 and 14.7 km, with the coldest pixel of the event, 195.8 K, which the reanalysis puts at 16.1 km. It then spreads west at 8 m/s and sinks, to 12.0 km in the median at 11:05; from 11:35 it thins and its heights are not quoted. 11.6 to 16.2 km were reported, and the tropopause was at 16.72 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組による晴れた夕方の解析で、火山から 120 km 以内の陸と海に雲がなく、噴煙だけが立っていました。海岸線で測ると GK-2A の画像はひまわりの画像より 1.03 列東にあり、観測枠ごとに +0.8〜+3.1 km に解ける雲のない陸地の値で各観測枠を下げています。雲は 09:45 UTC の走査で火口上に現れ (最も冷たい画素 204.0 K)、基準時刻 (09:50 UTC、走査 09:55) には 455 km2 を覆って中央値 13.61 km、90 パーセンタイル 14.26 km、99 パーセンタイル 14.41 km です (最も冷たい画素 202.4 K)。10:05 には 810 km2 で 13.3、14.5、14.7 km となり、この噴火で最も冷たい画素 195.8 K (再解析で 16.1 km) が現れました。その後、西へ 8 m/s で広がりながら下がり (11:05 に中央値 12.0 km)、11:35 からは薄くなるため高度を値として使いません。報告値は 11.6〜16.2 km、圏界面は 16.72 km です。",
+  "caveats_en": [
+    "As solved, the median jumps between 14.1 and 15.8 km from 09:55 to 10:45 UTC; lowered slot by slot by the land, it falls evenly from 13.6 to 12.7 km.",
+    "The coldest pixel (195.8 K at 10:05 UTC) is met at 16.1 km in the reanalysis, above the 99th percentile of the stereo at that time (14.7 km).",
+    "From 11:35 UTC the cloud thins and its heights are not quoted."
+  ],
+  "caveats_ja": [
+    "補正前の中央値は 09:55〜10:45 UTC に 14.1〜15.8 km の間で跳びますが、陸地の値で観測枠ごとに下げると 13.6 km から 12.7 km へなめらかに下がります。",
+    "最も冷たい画素 (10:05 UTC の 195.8 K) は再解析で 16.1 km にあたり、その時刻のステレオの 99 パーセンタイル (14.7 km) より高い位置です。",
+    "11:35 UTC から雲が薄くなるため、その後の高度は値として使いません。"
+  ],
+  "check_en": [
+    "Is the coldest pixel of 10:05 UTC (195.8 K) a narrow top above the umbrella that this pair cannot match?"
+  ],
+  "check_ja": [
+    "10:05 UTC の最も冷たい画素 (195.8 K) が、この組では対応のとれない傘型噴煙の上の細い頂部かどうかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,29 @@
+{
+ "id": "etna_20210216",
+ "event_date": "2021-02-16",
+ "onset_utc": null,
+ "onset_en": "paroxysm at dusk; the cloud first shows in the scan of 16:40 UTC",
+ "onset_ja": "夕方の噴火 (パロキシズム)。雲は 16:40 UTC の走査で初めて見えます",
+ "reported_km": "10-11",
+ "reported_en": "tephra columns reported for the paroxysms of February to April 2021 (Marchese et al. 2021)",
+ "reported_ja": "2021 年 2〜4 月の一連の噴火について報告された噴煙柱の高度 (Marchese et al. 2021)",
+ "rank": "B",
+ "rank_reason_en": "The cloud is followed and the ground check holds (land at -0.1 km), but the cloud is a strip four to five Meteosat pixels wide and solves about 1 km below the height of its temperature.",
+ "rank_reason_ja": "雲は追跡でき、地表による検証も合っています (陸地 -0.1 km)。ただし雲は Meteosat の 4〜5 画素の幅の帯で、その温度に対応する高度より約 1 km 低く解けています。",
+ "summary_en": "Meteosat-11 (0 degrees) with Meteosat-8 (41.5 E), 19 cycles from 15:30 to 20:00 UTC; the two full-disk scans run in step and pass the area 10 to 26 s apart. Cloud-free land solves at -0.1 km without any correction of the navigation. The cloud leaves the vent toward the south at 36 m/s, as the wind of the Trapani radiosonde has it, and is followed over eight cycles to 223 km from the vent. While it is opaque (scans of 16:55 to 17:25, coldest pixels 218 to 222 K) its 99th percentile is 9.0 to 9.8 km and its median 7.8 to 8.5 km; the radiosonde has those temperatures at 9.3 to 9.8 km, and the coldest tenth of the cloud stands at 8.2 to 8.8 km, about 1 km below. From 17:40 the cloud is thin and the heights rise to 10.3 to 11.2 km. Columns of 10 to 11 km were reported for the paroxysms of that spring.",
+ "summary_ja": "Meteosat-11 (経度 0 度) と Meteosat-8 (東経 41.5 度) の組で、15:30〜20:00 UTC の 19 回の走査を解きました。2 機の全球走査は同期していて、この範囲を 10〜26 秒差で通ります。画像の位置を直さなくても、雲のない陸地は -0.1 km に解けます。雲は火口から南へ 36 m/s で離れ (トラーパニのラジオゾンデの風と合います)、8 回の走査にわたって火口から 223 km まで追跡しました。雲が不透明な間 (16:55〜17:25 の走査、最低輝度温度 218〜222 K) の 99 パーセンタイルは 9.0〜9.8 km、中央値は 7.8〜8.5 km です。ラジオゾンデではこの温度が 9.3〜9.8 km にあたり、雲の最も冷たい 1 割は 8.2〜8.8 km で、それより約 1 km 低く出ています。17:40 からは雲が薄くなり、高度は 10.3〜11.2 km へ上がります。この春の一連の噴火では 10〜11 km の噴煙柱が報告されています。",
+ "caveats_en": [
+  "The cloud is a strip some 15 km wide, four to five Meteosat pixels: a cloud that narrow is matched together with its surroundings and solves up to 1 km too low.",
+  "From the scan of 17:40 UTC the cloud is thin (coldest pixel 227 K and warmer); the heights of 10.3 to 11.2 km are those of a semi-transparent cloud.",
+  "The first 20 to 30 minutes of an eruption are out of reach with a Meteosat partner (3 km pixels, a scan every 15 minutes)."
+ ],
+ "caveats_ja": [
+  "雲は幅 15 km ほどの帯で、Meteosat の 4〜5 画素しかありません。これほど細い雲は周りと一緒に対応が取られ、最大 1 km 低く解けます。",
+  "17:40 UTC の走査からは雲が薄く (最低輝度温度 227 K 以上)、10.3〜11.2 km という高度は半透明の雲のものです。",
+  "Meteosat を相手にした組 (3 km の画素、15 分ごとの走査) では、噴火の最初の 20〜30 分は測れません。"
+ ],
+ "check_en": [],
+ "check_ja": [],
+ "vis_en": null,
+ "vis_ja": null
+}

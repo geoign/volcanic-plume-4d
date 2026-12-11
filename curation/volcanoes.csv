@@ -1,0 +1,67 @@
+# Volcanoes of the database. key: the first word of an event id (several keys may name one volcano), or the GVP number for a
+# volcano that has no solved event. gvp_number: Volcanoes of the World (Global Volcanism Program). region: one of the keys of
+# REGIONS in tools/build_db.py.
+key,gvp_number,name_en,name_ja,region
+ambae,257030,Ambae,アンバエ,melanesia
+anakkrakatau,262000,Anak Krakatau,アナク・クラカタウ,indonesia
+krakatau,262000,Anak Krakatau,アナク・クラカタウ,indonesia
+bagana,255020,Bagana,バガナ,melanesia
+bezymianny,300250,Bezymianny,ベズィミアニ,kamchatka
+cotopaxi,352050,Cotopaxi,コトパクシ,south_america
+etna,211060,Etna,エトナ,europe_africa
+fuego,342090,Fuego,フエゴ,central_america
+fukutokuokanoba,284130,Fukutoku-Oka-no-Ba,福徳岡ノ場,japan
+hayligubbi,221091,Hayli Gubbi,ハイリ・グッビ,europe_africa
+hunga,243040,Hunga Tonga-Hunga Ha'apai,フンガ・トンガ=フンガ・ハアパイ,melanesia
+karymsky,300130,Karymsky,カリムスキー,kamchatka
+kilauea,332010,Kilauea,キラウエア,hawaii
+klyuchevskoy,300260,Klyuchevskoy,クリュチェフスコイ,kamchatka
+kronotsky,300200,Kronotsky,クロノツキー,kamchatka
+lascar,355100,Lascar,ラスカル,south_america
+lewotobi,264180,Lewotobi Laki-laki,レウォトビ・ラキラキ,indonesia
+lewotobilakilaki,264180,Lewotobi Laki-laki,レウォトビ・ラキラキ,indonesia
+marapi,261140,Marapi,マラピ,indonesia
+maunaloa,332020,Mauna Loa,マウナロア,hawaii
+merapi,263250,Merapi,ムラピ,indonesia
+nyiragongo,223030,Nyiragongo,ニーラゴンゴ,europe_africa
+popocatepetl,341090,Popocatepetl,ポポカテペトル,central_america
+ruang,267010,Ruang,ルアン,indonesia
+sabancaya,354006,Sabancaya,サバンカヤ,south_america
+sancristobal,344020,San Cristobal,サン・クリストバル,central_america
+sangay,352090,Sangay,サンガイ,south_america
+semeru,263300,Semeru,スメル,indonesia
+sheveluch,300270,Sheveluch,シベルチ,kamchatka
+shishaldin,311360,Shishaldin,シシャルディン,alaska
+sinabung,261080,Sinabung,シナブン,indonesia
+soufriere,360150,La Soufriere (St. Vincent),スフリエール (セントビンセント島),central_america
+stromboli,211040,Stromboli,ストロンボリ,europe_africa
+ubinas,354020,Ubinas,ウビナス,south_america
+ulawun,252120,Ulawun,ウラウン,melanesia
+352080,352080,Tungurahua,トゥングラワ,south_america
+341040,341040,Colima,コリマ,central_america
+264050,264050,Sangeang Api,サンゲアン・アピ,indonesia
+300120,300120,Zhupanovsky,ジュパノフスキー,kamchatka
+251020,251020,Manam,マナム,melanesia
+357120,357120,Villarrica,ビジャリカ,south_america
+345070,345070,Turrialba,トゥリアルバ,central_america
+353020,353020,Wolf,ウォルフ,south_america
+266030,266030,Soputan,ソプタン,indonesia
+282110,282110,Asosan,阿蘇山,japan
+290260,290260,Chirinkotan,チリンコタン,kamchatka
+311300,311300,Bogoslof,ボゴスロフ,alaska
+300010,300010,Kambalny,カンバルニー,kamchatka
+256010,256010,Tinakula,ティナクラ,melanesia
+264020,264020,Agung,アグン,indonesia
+273030,273030,Mayon,マヨン,philippines
+282090,282090,Kirishimayama,霧島山,japan
+282050,282050,Kuchinoerabujima,口永良部島,japan
+290250,290250,Raikoke,ライコケ,kamchatka
+243091,243091,Tofua Arc at 18.3°S,トフア弧 南緯 18.3 度の海底火山,melanesia
+273070,273070,Taal,タール,philippines
+311240,311240,Cleveland,クリーブランド,alaska
+383010,383010,La Palma,ラ・パルマ,europe_africa
+272020,272020,Kanlaon,カンラオン,philippines
+300190,300190,Krasheninnikov,クラシェニンニコフ,kamchatka
+268010,268010,Dukono,ドゥコノ,indonesia
+282080,282080,Aira (Sakurajima),姶良 (桜島),japan
+342030,342030,Santa Maria (Santiaguito),サンタ・マリア (サンティアギート),central_america

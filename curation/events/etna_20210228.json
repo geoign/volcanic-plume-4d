@@ -1,0 +1,27 @@
+{
+  "id": "etna_20210228",
+  "event_date": "2021-02-28",
+  "onset_utc": "2021-02-28T07:31",
+  "onset_en": "lava fountain from 07:31 UTC, by day",
+  "onset_ja": "07:31 UTC からの溶岩噴泉 (日中)",
+  "reported_km": "10.1-12.6",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The eruption cloud is followed from near the vent, the two Meteosats agree to 0.07 column, cloud-free land shows no shift of the images, and the heights lie within the reported 10.1-12.6 km.",
+  "rank_reason_ja": "噴煙を火口近くから追跡でき、2 機の画像は 0.07 列以内で一致し、雲のない陸地にも画像のずれはありません。高度は報告値 10.1〜12.6 km の範囲に入ります。",
+  "summary_en": "Meteosat-11 and Meteosat-8 (46 and 52 degrees from the zenith) observed the lava fountain of 28 February 2021. The cloud colder than 235 K is followed from the cycle of 08:30 UTC, 25 km east of the vent, to 10:00, when it is 140 km away, drifting east at about 20 m/s. At the reference slot, 08:30 UTC (scan 08:40), the followed cloud covers 571 km2 at 11.60 km in the median, 11.97 km at the 90th percentile and 12.40 km at the 99th, within the reported 10.1-12.6 km. The cloud stands above the tropopause (10.46 km in the reanalysis, 10.95 km in the Trapani sounding of 12:00 UTC). In that sounding the air stays at 218 to 220 K up to 12 km, so the temperature of the cloud (219.4 K in its coldest tenth) fits any height in that layer.",
+  "summary_ja": "Meteosat-11 と Meteosat-8 (天頂角 46 度と 52 度) で、2021 年 2 月 28 日のエトナの溶岩噴泉を観測しました。輝度温度 235 K より冷たい雲を、08:30 UTC の観測枠 (火口の東 25 km) から 10:00 まで追跡しました。10:00 には雲は火口から 140 km 離れ、約 20 m/s で東へ流れています。基準時刻 08:30 UTC (走査 08:40) の追跡した雲は 571 km2 で、中央値 11.60 km、90 パーセンタイル 11.97 km、99 パーセンタイル 12.40 km と、報告値 10.1〜12.6 km の範囲に入ります。雲は圏界面 (再解析で 10.46 km、トラパニの 12:00 UTC のラジオゾンデで 10.95 km) より上にあり、このゾンデでは 12 km まで気温が 218〜220 K のため、雲の温度 (最も冷たい 1 割で 219.4 K) はこの層のどの高度にも当てはまります。",
+  "caveats_en": [
+    "The temperature of the cloud does not fix its height: above the tropopause the air stays at 218 to 220 K up to 12 km.",
+    "Land warmer than 270 K stands at +1.1 to +1.4 km over the lowland (haze) and near 0 km above 2 km of terrain; no offset is applied."
+  ],
+  "caveats_ja": [
+    "圏界面より上では 12 km まで気温が 218〜220 K のため、雲の温度から高度は決まりません。",
+    "270 K より暖かい陸地は低地で +1.1〜+1.4 km (もや)、標高 2 km 以上で 0 km 前後です。高度の補正はしていません。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

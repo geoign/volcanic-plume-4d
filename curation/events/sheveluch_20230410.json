@@ -1,0 +1,35 @@
+{
+  "id": "sheveluch_20230410",
+  "event_date": "2023-04-10",
+  "onset_utc": "2023-04-10T13:10",
+  "onset_en": "paroxysm from 13:10 UTC, by night",
+  "onset_ja": "13:10 UTC からの激しい噴火 (夜間)",
+  "reported_km": "15-20",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "C",
+  "rank_reason_en": "The outline jumps by 41 to 76 km between slots (18:00-18:20 and 00:50-01:00 UTC), the night level is tied only through the sea, and the stereo stays well below the reported 15-20 km.",
+  "rank_reason_ja": "追跡した雲の輪郭が観測枠の間で 41〜76 km 跳び、夜間の高度は海面を通してしか結び付けられず、ステレオ高度は報告値 15〜20 km を大きく下回るためです。",
+  "summary_en": "Himawari-9 with GK-2A, both seeing Sheveluch at 67 to 71 degrees from the zenith. The paroxysm began at 13:10 UTC by night, and a cloud colder than 235 K is followed from 13:30 UTC on 10 April to 06:00 UTC on 11 April. At the reference slot (19:00 UTC) the followed cloud covers 511 km2 near the vent, at 10.22 km in the median, 11.60 km at the 90th percentile and 12.38 km at the 99th, with a coldest pixel of 220.0 K. Cloud-free land exists by day only (-0.3 km in the median from 00:50 to 05:00 UTC on 11 April); each night slot is lowered by its own warmest-sea value less 2.9 km, the difference between sea and land by day. 15-20 km were reported, well above the stereo heights; the reanalysis puts the tropopause at 7.80 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A の組で、どちらもシベルチを天頂から 67〜71 度の斜めの角度で見ています。激しい噴火は夜間の 13:10 UTC に始まり、235 K より冷たい雲を 4 月 10 日 13:30 UTC から 11 日 06:00 UTC まで追跡しました。基準時刻 (19:00 UTC) の追跡した雲は火口付近の 511 km2 を覆い、中央値 10.22 km、90 パーセンタイル 11.60 km、99 パーセンタイル 12.38 km で、最も冷たい画素は 220.0 K です。雲のない陸地は昼間にしかありません (11 日 00:50〜05:00 UTC の中央値で -0.3 km)。そこで夜間の各観測枠は、その枠で最も暖かい海面の高度から 2.9 km (昼間の海面と陸地の差) を引いた値だけ下げています。報告値は 15〜20 km でステレオ高度を大きく上回り、再解析による圏界面は 7.80 km です。",
+  "caveats_en": [
+    "The night heights are uncertain by about 1 km and may be too low by up to 2 km: the sea of the night reads 2 km higher than by day.",
+    "The series is tied to cloud-free land only by day (00:50 to 05:00 UTC on 11 April)."
+  ],
+  "caveats_ja": [
+    "夜間の高度には約 1 km の不確かさがあり、最大 2 km 低すぎる可能性があります。夜間の海面は昼間より 2 km 高く出ます。",
+    "雲のない陸地で高度を結び付けられるのは昼間 (11 日 00:50〜05:00 UTC) だけです。"
+  ],
+  "check_en": [
+    "The centre of the followed cloud moves 65 km from 18:00 to 18:10, 41 km from 18:10 to 18:20 and 76 km from 00:50 to 01:00 UTC: has another cloud joined, or has the outline jumped?",
+    "At the reference slot (19:00 UTC) the followed cloud lies 6 km from the vent: is it the cloud of the paroxysm or a later, lower emission?",
+    "Why do the stereo heights stay below the reported 15-20 km: is the night level too low, or does the outline hold only a lower part of the cloud?"
+  ],
+  "check_ja": [
+    "追跡した雲の中心が 18:00〜18:10 に 65 km、18:10〜18:20 に 41 km、00:50〜01:00 UTC に 76 km 動きます。別の雲が加わったのか、輪郭が跳んだのかを確かめてください。",
+    "基準時刻 (19:00 UTC) の追跡した雲は火口から 6 km の位置にあります。激しい噴火の噴煙なのか、後の低い噴出なのかを確かめてください。",
+    "ステレオ高度が報告値 15〜20 km を下回る理由を確かめてください。夜間の高度が低すぎるのか、輪郭が雲の低い部分しか含んでいないのかが問題です。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

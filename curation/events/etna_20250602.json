@@ -1,0 +1,29 @@
+{
+  "id": "etna_20250602",
+  "event_date": "2025-06-02",
+  "onset_utc": "2025-06-02T08:05",
+  "onset_en": "eruption reported from 08:05 UTC, by day",
+  "onset_ja": "08:05 UTC に噴火開始の報告 (日中)",
+  "reported_km": "6.4-11",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: the plume colder than 265 K covers 11 to 42 km2, one to three Meteosat pixels, and no node of it is accepted.",
+  "rank_reason_ja": "追跡できた雲がありません。265 K より冷たい部分は 11〜42 km2 (Meteosat の 1〜3 画素) しかなく、その中の点は 1 つも採用されませんでした。",
+  "summary_en": "Meteosat-10 and Meteosat-9 (46 and 54 degrees from the zenith) observed the eruption reported from 08:05 UTC on 2 June 2025. The pair is registered well: cloud-free land stands at +0.38 km and the sea near the coast at +0.11 km in the median of 23 slots. Over the vent the coldest pixel falls from 287 to 288 K to 244.3 K in the scan of 10:10, 19 km west of the vent, and is back at 270 K and warmer from 11:10. The part colder than 265 K is one to three Meteosat pixels from 09:40 to 10:40 and no node of it is accepted; the accepted nodes at its rim reach 10.7 km at the 90th percentile and 11.0 km at the highest at 10:10, and from 10:55 a lower part, 5.1 to 5.7 km high, drifts north-west. 6.4 to 11 km were reported, and the stereo puts the rim of the plume at the upper end of that range; the coldest pixel is met at 8.2 km in the Trapani sounding of 12:00 UTC, but a pixel that the plume does not fill reads too warm.",
+  "summary_ja": "Meteosat-10 と Meteosat-9 (天頂角 46 度と 54 度) で、2025 年 6 月 2 日 08:05 UTC から報告されたエトナの噴火を観測しました。2 機の位置合わせは良好で、23 観測枠の中央値で雲のない陸地は +0.38 km、海岸近くの海は +0.11 km です。火口上の最も冷たい画素は 287〜288 K から 10:10 の走査で 244.3 K (火口の西 19 km) まで下がり、11:10 からは 270 K 以上に戻ります。265 K より冷たい部分は 09:40〜10:40 に Meteosat の 1〜3 画素しかなく、その中の点は採用されませんでした。縁で採用された点は 10:10 に 90 パーセンタイル 10.7 km、最高 11.0 km で、報告値 6.4〜11 km の上端に当たります (10:55 からは高さ 5.1〜5.7 km の低い部分が北西へ流れます)。最も冷たい画素はトラパニの 12:00 UTC のラジオゾンデで 8.2 km に当たりますが、噴煙が満たさない画素は暖かく読まれます。",
+  "caveats_en": [
+    "The plume is too narrow for this pair; only nodes at its rim are accepted, and the plume itself is not measured."
+  ],
+  "caveats_ja": [
+    "噴煙はこの衛星の組には細すぎます。採用されたのは縁の点だけで、噴煙そのものは測れていません。"
+  ],
+  "check_en": [
+    "No cloud is followed: look at the scans of 09:40 to 10:40 UTC and decide whether an eruption cloud leaves the vent that the stereo could have measured."
+  ],
+  "check_ja": [
+    "追跡できた雲がありません。09:40〜10:40 UTC の走査を見て、ステレオで測れたはずの噴煙が火口から出ていないか判断してください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

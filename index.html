@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>VolcanicPlume4D: eruption cloud heights from geostationary stereo</title>
+<meta name="description" content="A database of eruption cloud heights measured with stereo pairs of geostationary weather satellites (beta).">
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="wrap">
+  <p id="beta-note"></p>
+  <h1 data-i18n="cat_title"></h1>
+  <p class="lead" data-i18n="cat_lead"></p>
+  <div class="tiles" id="tiles"></div>
+  <div id="map" role="region" aria-label="Map of the eruptions"></div>
+  <div class="map-legend" id="map-legend"></div>
+  <div class="filters" id="filters"></div>
+  <p class="count-line" id="count"></p>
+  <div id="list"><p class="muted" data-i18n="loading"></p></div>
+  <div id="compare-bar" class="compare-bar" hidden></div>
+  <noscript><p>This site needs JavaScript to show its data. / このサイトの表示には JavaScript が必要です。</p></noscript>
+</main>
+<footer id="site-footer"></footer>
+<script src="assets/vendor/leaflet/leaflet.js"></script>
+<script type="module" src="assets/js/catalogue.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "id": "ubinas_20230704",
+  "event_date": "2023-07-04",
+  "onset_utc": "2023-07-04T14:55",
+  "onset_en": "onset at 14:55 UTC, by day",
+  "onset_ja": "14:55 UTC に噴火開始 (日中)",
+  "reported_km": "11.2",
+  "reported_en": "reported height (from a camera)",
+  "reported_ja": "報告値 (カメラによる)",
+  "rank": "X",
+  "rank_reason_en": "No cold cloud rises over the vent: the coldest pixel within 25 km stays at 283 to 290 K, the emission is too thin for the 10 µm band, and the visible bands do not show it either.",
+  "rank_reason_ja": "火口上に冷たい雲が立ち上りません。25 km 以内の最も低い輝度温度は 283〜290 K のままで、噴出は 10 µm 帯には薄すぎ、可視バンドにも見えません。",
+  "summary_en": "The pair is GOES-16 with GOES-18 at 76 degrees from the zenith. No cloud is followed: the coldest pixel within 25 km of the vent is 283 to 290 K after the onset, as it was before, and the heights there stand at 4.2 to 4.9 km, the ground of the Altiplano. Cloud-free land is at +0.16 km over all 28 slots, so the pair is registered well. The emission, reported at 11.2 km from a camera, is too thin for the 10 µm band at 2 km, and the visible bands do not show it either.",
+  "summary_ja": "GOES-16 と GOES-18 (天頂角 76 度) の組です。雲は追跡できませんでした。火口から 25 km 以内の最も低い輝度温度は噴火の後も前と同じ 283〜290 K で、そこの高度はアルティプラノの地面の 4.2〜4.9 km です。雲のない陸地は 28 枠すべてで +0.16 km にあり、位置合わせは良好です。カメラから 11.2 km と報告された噴出は 2 km 分解能の 10 µm 帯には薄すぎ、可視バンドにも見えません。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: look at the slots after 14:55 UTC for an eruption cloud leaving the vent that the stereo could have measured."
+  ],
+  "check_ja": [
+    "追跡した雲がありません。14:55 UTC 以降の観測枠に、ステレオで測れたはずの火口から出る噴煙がないか確かめてください。"
+  ],
+  "vis_en": "No result in the visible bands: the ten slots from 14:56 to 16:26 UTC show the Altiplano without cloud, and no point above 7.5 km is connected to the vent. An ash column a few kilometres wide over grey desert has little contrast, and patches at 9 to 12 km east of the vent are false matches of the oblique GOES-18 image.",
+  "vis_ja": "可視バンドでも結果はありません。14:56〜16:26 UTC の 10 枠は雲のないアルティプラノを示し、火口とつながる 7.5 km より高い点はありません。灰色の砂漠の上の幅数 km の火山灰の柱はコントラストが弱く、火口の東の 9〜12 km の斑点は斜めから見る GOES-18 の画像による誤対応です。"
+}

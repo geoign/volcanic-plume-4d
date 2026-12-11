@@ -1,0 +1,33 @@
+{
+  "id": "popocatepetl_20200109",
+  "event_date": "2020-01-09",
+  "onset_utc": "2020-01-09T12:26",
+  "onset_en": "explosion at 12:26 UTC, by night",
+  "onset_ja": "12:26 UTC の爆発 (夜間)",
+  "reported_km": "8.2-11.3",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "A small cloud (65 to 170 km2) is followed with a warmer limit of 258 K at a reference slot set by hand; the heights fall within the reports, but no test against the temperature is given.",
+  "rank_reason_ja": "小さな雲 (65〜170 km2) を 258 K の高めのしきい値で追跡し、基準時刻は手で選びました。高度は報告値の範囲内ですが、温度による検証はありません。",
+  "summary_en": "The pair is GOES-16 with GOES-17. A small cloud leaves the vent to the east-north-east and, with a limit of 258 K, is followed from the scan of 12:43 UTC (65 km2, highest point 10.9 km) to that of 13:53, 20 km from the vent. At 12:53, the reference slot (set by hand), it covers 170 km2 at 10.2 km in the median, 10.6 km at the 90th percentile and 10.8 km at the 99th, with a coldest pixel of 240 K. At 13:03 and 13:13 it stands at 9.4 and 9.2 km in the median (10.0 and 9.6 km at the 90th percentile), and its highest points stay at 9.1 to 9.3 km until 13:53. 8.2 to 11.3 km were reported; cloud-free land stands at +0.05 km in the median of the series, and the tropopause is at 16.76 km.",
+  "summary_ja": "GOES-16 と GOES-17 の組です。小さな雲が火口から東北東へ流れ、しきい値 258 K で 12:43 UTC の走査 (65 km2、最も高い点 10.9 km) から、火口から 20 km 離れた 13:53 の走査まで追跡しました。手で選んだ基準時刻 12:53 には面積 170 km2、中央値 10.2 km、90 パーセンタイル 10.6 km、99 パーセンタイル 10.8 km、最も低い輝度温度 240 K です。13:03 と 13:13 の中央値は 9.4 km と 9.2 km (90 パーセンタイル 10.0 km と 9.6 km) で、最も高い点は 13:53 まで 9.1〜9.3 km です。報告値は 8.2〜11.3 km、雲のない陸地は系列の中央値で +0.05 km、圏界面は 16.76 km です。",
+  "caveats_en": [
+    "A small cloud followed with a warmer limit (258 K) than the default.",
+    "The reference slot was set by hand.",
+    "The heights are not compared with the temperature of the cloud."
+  ],
+  "caveats_ja": [
+    "小さな雲を、既定より高い 258 K のしきい値で追跡しています。",
+    "基準時刻は手で選びました。",
+    "高度を雲の温度と比べていません。"
+  ],
+  "check_en": [
+    "The reference slot (12:50 UTC, scan 12:53) was set by hand: confirm that the outline there is on the eruption cloud."
+  ],
+  "check_ja": [
+    "基準時刻 (12:50 UTC、走査 12:53) は手で選んだものです。その輪郭が噴煙をとらえているか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "sabancaya_20250913",
+  "event_date": "2025-09-13",
+  "onset_utc": "2025-09-13T21:25",
+  "onset_en": "explosion at 21:25 UTC, late in the afternoon",
+  "onset_ja": "21:25 UTC の爆発 (日中、夕方)",
+  "reported_km": ">11",
+  "reported_en": "reported heights (more than 11 km)",
+  "reported_ja": "報告値 (11 km 超)",
+  "rank": "B",
+  "rank_reason_en": "The infrared pair does not resolve the column and its tracker follows another cloud (not the eruption cloud); only the visible bands measure the column, at 12.4 to 13.0 km in the median.",
+  "rank_reason_ja": "赤外では噴煙柱が解けず、追跡したのは別の雲 (噴煙ではない) です。噴煙柱を測れたのは可視バンドだけで、中央値 12.4〜13.0 km です。",
+  "summary_en": "The pair is GOES-19 with GOES-18 at 75 degrees from the zenith. Over the vent the coldest pixel is 219 K at 21:30 and 21:40 UTC, 227 K at 21:50 and 241 K at 22:00, against 253 to 259 K before and after; the column is a few pixels wide, and the infrared heights within 25 km of the vent stay at 8.0 to 9.4 km (90th percentile), the level of the cloud around. The tracker then follows a cloud north of the vent from 23:10 (10.5 km), so the outline in the maps is not the eruption cloud. In the visible bands the column and the cloud that leaves it stand at 12.4 to 13.0 km in the median, 13.1 to 13.6 km at the 90th percentile and 13.4 to 14.2 km at the 99th from 21:36 to 22:36, growing from 140 to 570 km2. The coldest pixel (219 K) is met at 12.6 km, the lower of the two heights because a column narrower than a pixel is warmer in the image than its top; more than 11 km were reported, and the tropopause is at 16.81 km.",
+  "summary_ja": "GOES-19 と GOES-18 (天頂角 75 度) の組です。火口上の最も低い輝度温度は 21:30 と 21:40 UTC に 219 K、21:50 に 227 K、22:00 に 241 K で、前後の 253〜259 K より冷たくなります。噴煙柱は数画素の幅しかなく、火口から 25 km 以内の赤外の高度は周りの雲と同じ 8.0〜9.4 km (90 パーセンタイル) のままです。追跡したのは 23:10 から火口の北にある別の雲 (10.5 km) で、地図の輪郭は噴煙ではありません。可視バンドでは 21:36〜22:36 に噴煙柱とそこから出る雲が中央値 12.4〜13.0 km、90 パーセンタイル 13.1〜13.6 km、99 パーセンタイル 13.4〜14.2 km で、面積は 140 km2 から 570 km2 に広がります。最も低い輝度温度 219 K に対応する高度は 12.6 km で、画素より細い噴煙柱は雲頂より暖かく写るため低い方の値になり、報告値は 11 km 超、圏界面は 16.81 km です。",
+  "caveats_en": [
+    "The outline in the maps is not the eruption cloud; the heights of the column come from the visible bands.",
+    "No land offset is applied in the visible bands (low sun; only the slot of 21:20 UTC has a land check, at +0.2 km).",
+    "The sun sets at about 22:45 UTC, and false heights appear at the rim of the visible match from 22:10."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は噴煙ではありません。噴煙柱の高度は可視バンドによるものです。",
+    "可視バンドでは陸地による補正をしていません (太陽が低く、陸地の検査値は 21:20 UTC の +0.2 km だけ)。",
+    "日没は 22:45 UTC ごろで、22:10 から可視の対応の縁に誤った高度が出ます。"
+  ],
+  "check_en": [
+    "The infrared track follows a cloud north of the vent: confirm in the visible images the column over the vent from 21:36 to 22:36 UTC."
+  ],
+  "check_ja": [
+    "赤外で追跡したのは火口の北の雲です。21:36〜22:36 UTC の火口上の噴煙柱を可視画像で確かめてください。"
+  ],
+  "vis_en": "From 21:36 to 22:36 UTC the column and the cloud that leaves it stand at 12.4 to 13.0 km in the median, 13.1 to 13.6 km at the 90th percentile and 13.4 to 14.2 km at the 99th, growing from 140 to 570 km2. No land offset is applied (only the slot of 21:20 has a land check, at +0.2 km).",
+  "vis_ja": "21:36〜22:36 UTC に噴煙柱とそこから出る雲は中央値 12.4〜13.0 km、90 パーセンタイル 13.1〜13.6 km、99 パーセンタイル 13.4〜14.2 km で、面積は 140 km2 から 570 km2 に広がります。陸地による補正はしていません (陸地の検査値は 21:20 の +0.2 km だけ)。"
+}

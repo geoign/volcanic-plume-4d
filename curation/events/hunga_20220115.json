@@ -1,0 +1,31 @@
+{
+ "id": "hunga_20220115",
+ "event_date": "2022-01-15",
+ "onset_utc": "2022-01-15T04:00",
+ "onset_en": "eruption from about 04:00 UTC, by day (the plume is 8 km high in the scan of 04:07)",
+ "onset_ja": "04:00 UTC ごろからの噴火 (昼間。04:07 の走査で噴煙は 8 km)",
+ "reported_km": "55-58",
+ "reported_en": "published stereo heights of the top (Carr et al. 2022; Proud et al. 2022)",
+ "reported_ja": "公表されているステレオ高度 (Carr et al. 2022、Proud et al. 2022)",
+ "rank": "A",
+ "rank_reason_en": "A finished product with temporal screens, checked against two independent stereo products and the CALIOP lidar: no offset against Carr et al. (2022) and +0.42 km against the NASA Langley product.",
+ "rank_reason_ja": "時間方向の検査を通した完成版のプロダクトで、独立な 2 つのステレオ解析と CALIOP ライダーで検証しています。Carr et al. (2022) との差はなく、NASA ラングレーのプロダクトとの差は +0.42 km です。",
+ "summary_en": "Himawari-8 with GOES-17, product version 2: the cloud-top height on a 2 km grid every 10 minutes from 15 January 03:00 to 23:50 UTC (125 slots), continued on a grid shifted west until 16 January 18:00, and on a 0.5 km grid in the visible band for the 15 daylight slots of the climax. The top of the plume was at 8 km at 04:07, 26 km at 04:17, 36 km at 04:27 and 57.6 +- 0.3 km at 04:37; the part above 50 km was a dome of 2,600 km2, and the top stayed above 47 km for about 40 minutes. The umbrella spread at 39 to 40 km in the median (04:37 to 04:47), and its main level sank to 35 km by 05:30, 30 km by 07:00 to 08:00, 26 km by 10:00 and 23 km by 14:00. The area above 20 km peaked at 290,000 km2 at 08:27. The cloud drifted west and was sheared into layers: the body at 20 to 28 km moved at 18 to 20 m/s, a thin layer at 30 to 31 km at about 30 m/s. On 16 January the part that the infrared stereo can still match shrank from 133,000 km2 (00:07) to 4,400 km2 (08:07); the last remnant, at 22 km, was matched at 12:07, 32 hours after the onset. The statistics of this page are those of the tracked cloud, the nodes above 20 km.",
+ "summary_ja": "ひまわり 8 号と GOES-17 によるプロダクト第 2 版です。雲頂高度を 2 km 格子で 10 分ごとに、1 月 15 日 03:00 から 23:50 UTC まで (125 観測枠) 求め、西へずらした格子で 16 日 18:00 まで続けました。最盛期の昼間の 15 枠は可視バンドの 0.5 km 格子でも解いています。噴煙の頂部は 04:07 に 8 km、04:17 に 26 km、04:27 に 36 km、04:37 に 57.6 ± 0.3 km でした。50 km を超えた部分は 2,600 km2 のドーム状で、頂部は約 40 分間 47 km より上にありました。傘型噴煙は中央値 39〜40 km (04:37〜04:47) で広がり、主な高さは 05:30 までに 35 km、07:00〜08:00 に 30 km、10:00 に 26 km、14:00 に 23 km へ下がりました。20 km より上の面積は 08:27 に 290,000 km2 で最大でした。雲は西へ流れながら層に分かれ、20〜28 km の本体は 18〜20 m/s、30〜31 km の薄い層は約 30 m/s で動きました。16 日には赤外ステレオで対応が取れる部分が 133,000 km2 (00:07) から 4,400 km2 (08:07) に縮み、最後の残り (22 km) は噴火開始の 32 時間後、12:07 に対応が取れました。このページの統計は追跡した雲、つまり 20 km より上の点のものです。",
+ "caveats_en": [
+  "From about 10:00 UTC on 15 January (main level below about 26 km) and on all of 16 January the cloud is thin: the infrared stereo returns a height between the volcanic layer and what lies below it. CALIOP puts the layers at 26 to 31 km where the product has 22 to 25 km. Those heights are lower limits, and the sinking after about 10:00 is at least partly a growing transparency.",
+  "A layer at 16 to 20 km covers much of the region before the eruption starts, so the tracked cloud is limited to nodes above 20 km.",
+  "The first 20 minutes, when the plume is a few pixels wide, are not matched in the infrared bands; their heights come from the visible band and from parallax read by hand.",
+  "Heights are above the WGS84 ellipsoid. Cloud-free sea of the underlying series stands at +1.1 km and its few land nodes at +0.6 km; the product is not lowered by that."
+ ],
+ "caveats_ja": [
+  "15 日 10:00 UTC ごろ以降 (主な高さがおよそ 26 km より下) と 16 日のすべてでは雲が薄く、赤外ステレオは火山性の層とその下にあるものの間の高度を返します。CALIOP が 26〜31 km に層を見ている場所で、このプロダクトは 22〜25 km です。これらの高度は下限で、10:00 ごろ以降の沈降の少なくとも一部は、雲が透けていったことによるものです。",
+  "噴火の前から 16〜20 km の層がこの地域の広い範囲を覆っているため、追跡する雲は 20 km より上の点に限っています。",
+  "噴煙の幅が数画素しかない最初の 20 分は、赤外バンドでは対応が取れません。この間の高度は可視バンドと、手で読んだ視差によるものです。",
+  "高度は WGS84 楕円体からの値です。元の系列では雲のない海が +1.1 km、わずかな陸地の点が +0.6 km に出ますが、プロダクトはその分を下げていません。"
+ ],
+ "check_en": [],
+ "check_ja": [],
+ "vis_en": "The 15 daylight slots of the climax (04:10 to 06:30 UTC) were also solved in the 0.64 um bands at 0.5 km: 58.0 km for the 99.9th percentile and 58.2 km for the highest node at 04:37. The file of that solution and its 3-D viewer are among the downloads.",
+ "vis_ja": "最盛期の昼間の 15 観測枠 (04:10〜06:30 UTC) は 0.64 µm のバンドでも 0.5 km 格子で解きました。04:37 の 99.9 パーセンタイルは 58.0 km、最も高い点は 58.2 km です。この解のファイルと 3D ビューアはダウンロードに含まれます。"
+}

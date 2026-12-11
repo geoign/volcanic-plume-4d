@@ -1,0 +1,39 @@
+{
+  "id": "nyiragongo_20210522",
+  "event_date": "2021-05-22",
+  "onset_utc": "2021-05-22T17:00",
+  "onset_en": "eruption from about 17:00 UTC, by night",
+  "onset_ja": "17:00 UTC ごろに噴火開始 (夜間)",
+  "reported_km": "9.1-13.7",
+  "reported_en": "Toulouse VAAC advisories",
+  "reported_ja": "トゥールーズ VAAC の航空路火山灰情報",
+  "rank": "C",
+  "rank_reason_en": "The report cannot tell whether the followed cold spot is the eruption column or a storm cell among the thunderstorms, and its level is tied to the anvils and not fixed to better than 1.5 km.",
+  "rank_reason_ja": "追跡した冷たい雲が噴煙柱か雷雨の対流セルかを報告書は判別できません。高度もかなとこ雲に合わせたもので、1.5 km より良くは決まりません。",
+  "summary_en": "Meteosat-8 and Meteosat-11 (15 and 34 degrees from the zenith) observed the eruption that began at about 17:00 UTC on 22 May 2021, by night. The box has no coast, so the pair is registered on the coast of Tanzania, 1,100 km to the east; thunderstorms of 194 to 213 K surround the volcano all night. In the scan of 17:21 a spot of 191 K stands 12 km south-south-west of the summit, above the fissures that opened toward Goma; followed with a limit of 210 K it covers 282 km2 at 17:30, 544 km2 at 17:45 and 381 km2 at 18:00, drifting south-west at about 15 m/s, and is gone into the cloud around at 18:30. Each slot is tied to the anvils around (raised by 2.0 to 2.5 km); at the reference slot, 17:45 UTC (scan 17:51), the cloud stands at 12.50 km in the median, 14.34 km at the 90th percentile and 15.53 km at the 99th, and its coldest tenth (198.5 K) at 13.81 km, 2.4 km below the height of its temperature. The Toulouse VAAC reported 9.1 to 13.7 km; the tropopause is at 16.94 km in the reanalysis. Whether the spot is the eruption column or a storm cell that grew at the same place and time cannot be told from the infrared alone.",
+  "summary_ja": "Meteosat-8 と Meteosat-11 (天頂角 15 度と 34 度) で、2021 年 5 月 22 日 17:00 UTC ごろに夜間に始まったニーラゴンゴの噴火を観測しました。解析範囲に海岸がないため、東へ 1,100 km のタンザニアの海岸で位置合わせをしており、火山の周りには一晩中 194〜213 K の雷雨があります。17:21 の走査で、山頂の南南西 12 km、ゴマ方向に開いた割れ目の上に 191 K の冷たい部分が現れ、210 K を基準に追跡すると 17:30 に 282 km2、17:45 に 544 km2、18:00 に 381 km2 となって約 15 m/s で南西へ流れ、18:30 には周りの雲に紛れます。各観測枠は周囲のかなとこ雲に合わせて 2.0〜2.5 km 上げており、基準時刻 17:45 UTC (走査 17:51) の高度は中央値 12.50 km、90 パーセンタイル 14.34 km、99 パーセンタイル 15.53 km、最も冷たい 1 割 (198.5 K) は 13.81 km で、その温度に対応する高度より 2.4 km 低くなります。トゥールーズ VAAC の報告値は 9.1〜13.7 km、再解析の圏界面は 16.94 km です。この冷たい部分が噴煙柱なのか、同じ場所・同じ時刻に発達した雷雨の対流セルなのかは、赤外だけでは判別できません。",
+  "caveats_en": [
+    "Whether the followed spot is the eruption column or a storm cell cannot be told from the infrared alone.",
+    "No cloud-free surface fixes the level by night; each slot is tied to the anvils, and the height is not fixed to better than 1.5 km.",
+    "Followed in three slots only (17:30 to 18:00 UTC).",
+    "A second cold cloud over Goma and Lake Kivu (19:00 to 21:00 UTC, 201 to 208 K, 12 to 14 km when tied) is not followed."
+  ],
+  "caveats_ja": [
+    "追跡した冷たい部分が噴煙柱か雷雨の対流セルかは、赤外だけでは判別できません。",
+    "夜間で高度の基準になる雲のない地表がなく、各観測枠をかなとこ雲に合わせています。高度は 1.5 km より良くは決まりません。",
+    "追跡できたのは 3 観測枠 (17:30〜18:00 UTC) だけです。",
+    "ゴマとキブ湖の上に 19:00〜21:00 UTC に発達した 2 つ目の冷たい雲 (201〜208 K、補正後 12〜14 km) は追跡していません。"
+  ],
+  "check_en": [
+    "Decide whether the cold spot of 17:21 to 18:00 UTC above the fissures toward Goma is the eruption column or a storm cell.",
+    "Even after the tie to the anvils, the coldest tenth stands 2.4 km below the height of its temperature: check whether the level is right.",
+    "Look at the second cold cloud over Goma and Lake Kivu from 19:00 UTC: is it an eruption cloud?"
+  ],
+  "check_ja": [
+    "17:21〜18:00 UTC にゴマ方向の割れ目の上にある冷たい部分が、噴煙柱か雷雨の対流セルかを判断してください。",
+    "かなとこ雲に合わせた後も、最も冷たい 1 割はその温度に対応する高度より 2.4 km 低くなります。高度の基準が正しいか確かめてください。",
+    "19:00 UTC からゴマとキブ湖の上に現れる 2 つ目の冷たい雲が噴煙かどうか見てください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

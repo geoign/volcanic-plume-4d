@@ -1,0 +1,27 @@
+{
+  "id": "etna_20210304",
+  "event_date": "2021-03-04",
+  "onset_utc": "2021-03-04T07:11",
+  "onset_en": "lava fountain from 07:11 UTC, by day",
+  "onset_ja": "07:11 UTC からの溶岩噴泉 (日中)",
+  "reported_km": "11-11.6",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The eruption cloud is followed from near the vent, the two Meteosats agree to 0.13 column, its coldest tenth stands inside the layer of its temperature, and the heights match the reported 11-11.6 km.",
+  "rank_reason_ja": "噴煙を火口近くから追跡でき、2 機の画像は 0.13 列以内で一致します。最も冷たい 1 割はその温度の層の中にあり、高度は報告値 11〜11.6 km と合います。",
+  "summary_en": "Meteosat-11 and Meteosat-8 (46 and 52 degrees from the zenith) observed the lava fountain of 4 March 2021. The cloud colder than 235 K is followed from the cycle of 08:45 UTC, 21 km east-north-east of the vent, to 12:00, when it is 142 km away, drifting at about 25 m/s. At the reference slot, 09:30 UTC (scan 09:40), it covers 739 km2 at 11.02 km in the median, 11.60 km at the 90th percentile and 11.73 km at the 99th; 11 to 11.6 km were reported. In the Trapani sounding of 12:00 UTC the air is 212 to 216 K from 10.4 to 12.5 km, and the coldest tenth of the cloud (212.7 K) stands at 11.22 km, inside that layer. The tropopause is at 10.82 km in the reanalysis (10.76 km in the Trapani sounding).",
+  "summary_ja": "Meteosat-11 と Meteosat-8 (天頂角 46 度と 52 度) で、2021 年 3 月 4 日のエトナの溶岩噴泉を観測しました。輝度温度 235 K より冷たい雲を、08:45 UTC の観測枠 (火口の東北東 21 km) から 12:00 まで追跡しました (12:00 には火口から 142 km 離れ、約 25 m/s で流れています)。基準時刻 09:30 UTC (走査 09:40) の追跡した雲は 739 km2 で、中央値 11.02 km、90 パーセンタイル 11.60 km、99 パーセンタイル 11.73 km で、報告値 11〜11.6 km と合います。トラパニの 12:00 UTC のラジオゾンデでは 10.4〜12.5 km の気温が 212〜216 K で、雲の最も冷たい 1 割 (212.7 K) は 11.22 km とこの層の中にあります。圏界面は再解析で 10.82 km (トラパニのゾンデで 10.76 km) です。",
+  "caveats_en": [
+    "The air is 212 to 216 K from 10.4 to 12.5 km, so the temperature tests the level only within that layer.",
+    "Land warmer than 270 K stands at +1.2 km below 500 m of terrain (haze) and at +0.1 to +0.2 km above 1 km; no offset is applied."
+  ],
+  "caveats_ja": [
+    "10.4〜12.5 km の気温が 212〜216 K のため、温度で確かめられるのはこの層の中にあることまでです。",
+    "270 K より暖かい陸地は標高 500 m 未満で +1.2 km (もや)、1 km 以上で +0.1〜+0.2 km です。高度の補正はしていません。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
+}

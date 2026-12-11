@@ -1,0 +1,33 @@
+{
+  "id": "fukutokuokanoba_20210813",
+  "event_date": "2021-08-12",
+  "onset_utc": "2021-08-12T21:20",
+  "onset_en": "eruption from about 21:20 UTC on 12 August (06:20 JST on 13 August), by day",
+  "onset_ja": "8 月 12 日 21:20 UTC (13 日 06:20 JST) ごろからの噴火 (昼間)",
+  "reported_km": "16-19",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The umbrella is followed from the vent over 114 slots and tied slot by slot; at the reference slot its coldest tenth stands at 13.70 km against 14.20 km for its temperature.",
+  "rank_reason_ja": "傘型噴煙を火口から 114 観測枠にわたって追跡し、枠ごとに高度を結び付けました。基準時刻の最も冷たい 1 割は 13.70 km で、その温度に対応する高度 14.20 km と近い値です。",
+  "summary_en": "Himawari-8 with GK-2A, at 28 and 32 degrees from the zenith, with the GK-2A images registered on the coasts; the eruption began at about 21:20 UTC on 12 August, by day (06:20 JST on 13 August). The coldest pixel over the vent falls from 290 K to 207 K in the slot of 21:10, and the cloud is followed from 21:20; the GK-2A scans of 21:00 to 21:40 drifted in pointing and are solved with the shift measured at the vent. At the reference slot (22:10 UTC) the cloud covers 2,100 km2 at 13.96 km in the median, 14.70 km at the 90th percentile and 15.61 km at the 99th; its coldest tenth (207.2 K), at 13.70 km in the stereo, has the temperature of 14.20 km in the Chichijima sounding of 00 UTC on 13 August, below the cold point (196 K at 16.5 km; the reanalysis tropopause is at 15.89 km). The umbrella spreads west-south-west (9,900 km2 126 km from the vent at 00:00, 44,000 km2 at 08:50, 350 km from the vent at 12:00), with its median between 11.6 and 14.8 km (12.9 to 14.8 km by night) and its 99th percentile between 13.1 and 16.7 km from 21:40. Its coldest tenth stands 0.8 km below the height of its temperature in the median of 114 slots, as a cloud tied to the ground does elsewhere, and the track ends at 17:00 on 13 August, when the cloud merges with a larger one north of it. 16 to 19 km were reported; the coldest pixels over the vent (194 K) are colder than the cold point, and the 90th percentile of 21:30 (17.6 km over 390 km2) is not quoted because the column is only a few pixels wide.",
+  "summary_ja": "ひまわり 8 号と GK-2A (天頂角 28 度と 32 度、GK-2A は海岸線で位置合わせ) の組で、噴火は 8 月 12 日 21:20 UTC (13 日 06:20 JST) ごろの昼間に始まりました。火口上の最も冷たい画素は 21:10 の観測枠で 290 K から 207 K に下がり、21:20 から雲を追跡しました (21:00〜21:40 の GK-2A の画像は撮像中に向きがずれたため、火口の位置で測ったずれで解いています)。基準時刻 (22:10 UTC) の雲は 2,100 km2 を覆って中央値 13.96 km、90 パーセンタイル 14.70 km、99 パーセンタイル 15.61 km にあり、最も冷たい 1 割 (207.2 K、ステレオで 13.70 km) の温度は 13 日 00 UTC の父島の観測で 14.20 km にあたります (気温が最も低いのは 16.5 km の 196 K、再解析の圏界面は 15.89 km)。傘型噴煙は西南西へ広がり (00:00 に火口から 126 km で 9,900 km2、08:50 に 44,000 km2、12:00 に火口から 350 km)、21:40 以降の中央値は 11.6〜14.8 km (夜間は 12.9〜14.8 km)、99 パーセンタイルは 13.1〜16.7 km です。最も冷たい 1 割は 114 観測枠の中央値でその温度に対応する高度より 0.8 km 低く、他の事例で地表に結び付けた雲と同じ程度で、追跡は北側のより大きな雲と合わさる 13 日 17:00 で終えています。報告値は 16〜19 km で、火口上の最も冷たい画素 (194 K) は大気で最も低い気温 (196 K) より冷たく、21:30 の 90 パーセンタイル (390 km2 で 17.6 km) は噴煙柱の幅が数画素しかないため引用していません。",
+  "caveats_en": [
+    "The top of the column is not resolved: the coldest pixels over the vent (194 K) are colder than the cold point, and the 90th percentile of 21:30 UTC (17.6 km over 390 km2) is not quoted because the column is a few pixels wide.",
+    "The GK-2A scans of 21:00 to 21:40 UTC drifted in pointing while they were taken; they are solved with the shift at the latitude of the vent.",
+    "In five night slots low cloud on the small coasts of the Iwo Jima group stood 2.0 to 3.6 km above the open sea; those slots are tied to the open sea."
+  ],
+  "caveats_ja": [
+    "噴煙柱の上端は分解できていません。火口上の最も冷たい画素 (194 K) は大気で最も低い気温より冷たく、21:30 UTC の 90 パーセンタイル (390 km2 で 17.6 km) は噴煙柱の幅が数画素しかないため引用していません。",
+    "21:00〜21:40 UTC の GK-2A の画像は撮像中に向きがずれました。火口の緯度で測ったずれを使って解いています。",
+    "夜間の 5 観測枠では、硫黄島周辺の小さな海岸に低い雲がかかり、外洋より 2.0〜3.6 km 高く出ました。これらの枠は外洋の値で結び付けています。"
+  ],
+  "check_en": [
+    "The followed cloud grows 3-fold from 21:20 to 21:30 UTC: is that the young column growing, or has another cloud joined or the outline jumped?"
+  ],
+  "check_ja": [
+    "追跡した雲が 21:20〜21:30 UTC に 3 倍に広がります。立ち上がったばかりの噴煙柱が育っただけなのか、別の雲が加わったのか、輪郭が跳んだのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "marapi_20231203_gk2a",
+  "event_date": "2023-12-03",
+  "onset_utc": "2023-12-03T07:54",
+  "onset_en": "eruption at 07:54 UTC, by day",
+  "onset_ja": "07:54 UTC の噴火 (昼間)",
+  "reported_km": "15",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "Only the visible-band column gave a result; it agrees with the temperature of the cloud, with the Meteosat-9 pair and with the report, but no cloud-free land tests the level.",
+  "rank_reason_ja": "結果は可視バンドの解析だけです。雲の温度、Meteosat-9 との組、報告値とは合いますが、雲のない陸地で高度を確かめられていません。",
+  "summary_en": "The same eruption as the record of Himawari-9 with Meteosat-9, solved here with the short-baseline pair of Himawari-9 and GK-2A (12.5 degrees apart) as a test of that pair; this record has no infrared series, and its heights come from the 0.5 km visible bands. The shift of GK-2A against Himawari-9 was measured on the coastline of the day (+1.30 columns from five tiles; three more tiles held cloud), and without it the cloud would stand 3.7 km higher. At 08:05 UTC a dark column of 11 km2 stands at 9.0 km in the median and 10.0 km at its top; at 08:15 the umbrella covers 320 km2 with its 90th percentile at 15.4 km and its 99th at 15.9 km, and at 08:25 it is at 13.9 km in the median and 14.3 km at the 90th percentile. It then drifts west-south-west (70 km from the vent at 09:15) and spreads to 1,300 km2, at 14.1 km in the median at 08:35, 13.1 km at 08:45 and 11.9 to 12.3 km afterwards. At 08:20 the coldest pixel (204.9 K) is met at 14.8 km, against 14.3 km at the 90th percentile and 14.9 km at the 99th in the visible stereo; the Meteosat-9 pair has 15.0 km at the 90th percentile, and 15 km were reported.",
+  "summary_ja": "ひまわり 9 号と Meteosat-9 の組で解いた噴火 (別の記録) と同じ噴火を、基線の短いひまわり 9 号と GK-2A の組 (12.5 度離れた 2 機) の試験として解いたものです。この記録には赤外の解析がなく、高度は 0.5 km の可視バンドから求めています。GK-2A のひまわり 9 号に対するずれは当日の海岸線で測り (5 タイルから +1.30 列、ほかの 3 タイルは雲を含む)、これを使わないと雲は 3.7 km 高くなります。08:05 UTC には 11 km2 の暗い噴煙柱が中央値 9.0 km、頂部 10.0 km に立ち、08:15 には傘型噴煙が 320 km2 を覆って 90 パーセンタイル 15.4 km、99 パーセンタイル 15.9 km、08:25 には中央値 13.9 km、90 パーセンタイル 14.3 km でした。その後、西南西へ流れて (09:15 に火口から 70 km) 1,300 km2 まで広がり、中央値は 08:35 に 14.1 km、08:45 に 13.1 km、その後は 11.9〜12.3 km です。08:20 には最も冷たい画素 (204.9 K) に対応する高度 14.8 km に対し、可視ステレオは 90 パーセンタイル 14.3 km、99 パーセンタイル 14.9 km で、Meteosat-9 との組は 90 パーセンタイル 15.0 km、報告値は 15 km です。",
+  "caveats_en": [
+    "No infrared series: the heights are from the visible bands only.",
+    "No cloud-free land could test the level: the dark land nodes over the lowland stand on cumulus.",
+    "The registration rests on five coastline tiles; three more, at +1.7 to +2.2 columns, were taken for cloud."
+  ],
+  "caveats_ja": [
+    "赤外の解析はなく、高度は可視バンドだけから求めています。",
+    "低地の暗い陸地の点は積雲の上にあり、雲のない陸地で高度を確かめられません。",
+    "位置合わせは海岸線の 5 タイルによるもので、+1.7〜+2.2 列を示したほかの 3 タイルは雲とみなしました。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "Visible bands, eight slots from 08:05 to 09:15 UTC: 9.0 to 14.1 km in the median and 9.8 to 15.4 km at the 90th percentile over 11 to 1,310 km2. The infrared solve with Meteosat-9 and this visible solve agree within about half a kilometre.",
+  "vis_ja": "可視バンドで 08:05〜09:15 UTC の 8 観測枠を追跡し、面積 11〜1,310 km2、中央値 9.0〜14.1 km、90 パーセンタイル 9.8〜15.4 km でした。Meteosat-9 との組の赤外の結果とは約 0.5 km 以内で合います。"
+}

@@ -1,0 +1,3 @@
+# Verdicts of the author after looking at an event. A row replaces the rank of the automatic record (A, B, C or X) and marks the
+# event as reviewed by a person. note_en / note_ja replace the reason shown with the rank (leave empty to keep it).
+id,rank,reviewed,note_en,note_ja

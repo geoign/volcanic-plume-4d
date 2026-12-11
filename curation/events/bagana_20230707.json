@@ -1,0 +1,35 @@
+{
+  "id": "bagana_20230707",
+  "event_date": "2023-07-07",
+  "onset_utc": null,
+  "onset_en": "onset time is an estimate; ash fell from about 09 to 10 UTC",
+  "onset_ja": "開始時刻は推定 (09〜10 UTC ごろに降灰)",
+  "reported_km": "16-18",
+  "reported_en": "sulphur dioxide retrievals of the next day (8 July)",
+  "reported_ja": "翌日 (7 月 8 日) の二酸化硫黄の衛星解析による報告値",
+  "rank": "B",
+  "rank_reason_en": "The followed cloud is thunderstorm anvils, but the cloud over the vent, compared with the anvils around it, reaches their level at 10:30 and overtops them by up to 1 km from 12:10.",
+  "rank_reason_ja": "追跡した雲はかなとこ雲ですが、火口上の雲を周囲と比べると、10:30 にかなとこ雲の高さに達し、12:10 から最大 1 km 上に出ています。",
+  "summary_en": "Himawari-9 and GOES-18 (GOES-18 at 76 degrees from the zenith) observed Bagana on 7 July 2023. Thunderstorm anvils at 15.5 to 16.5 km lie around Bougainville from the first slot and the tracker merges with them at once, so the outline in the maps (one slot, 09:30 UTC, centred 110 km from the vent) is not the eruption cloud. Over the vent the coldest brightness temperature falls from 226 K at 08:30 to 187 K at 10:30. The nodes within 25 km of the vent stand at 16.0 to 16.7 km from 10:30 to 12:00, the level of a ring 60 to 120 km around it (16.2 to 16.5 km), and at 16.6 to 17.5 km from 12:10 to 13:10, against 16.0 to 16.4 km in the ring; the coldest pixel over the vent, 179.3 K at 12:10, is 7 K colder than any in the ring. The cloud over the vent thus reaches the level of the anvils at 10:30 and overtops them by up to 1 km for an hour from 12:10, against 16 to 18 km reported from sulphur dioxide retrievals of the next day; the tropopause is at 16.20 km in the reanalysis.",
+  "summary_ja": "ひまわり 9 号と GOES-18 (GOES-18 は天頂角 76 度) で、2023 年 7 月 7 日のバガナを観測しました。最初の観測枠からブーゲンビル島の周りに 15.5〜16.5 km のかなとこ雲があり、追跡はすぐにそれと一体になるため、地図の輪郭 (09:30 UTC の 1 観測枠、中心は火口から 110 km) は噴煙ではありません。火口上の最も冷たい輝度温度は 08:30 の 226 K から 10:30 の 187 K まで下がります。火口から 25 km 以内の点は 10:30〜12:00 に 16.0〜16.7 km で、火口から 60〜120 km の環状の範囲 (16.2〜16.5 km) と同じ高さにあり、12:10〜13:10 には環の 16.0〜16.4 km に対して 16.6〜17.5 km です。12:10 の火口上の最も冷たい画素 179.3 K は、同じ観測枠の環のどの画素よりも 7 K 冷たくなっています。火口上の雲は 10:30 にかなとこ雲の高さに達し、12:10 から 1 時間、最大 1 km 上に出ており、翌日の二酸化硫黄の衛星解析では 16〜18 km と報告されています (再解析の圏界面は 16.20 km)。",
+  "caveats_en": [
+    "The outline in the maps follows thunderstorm anvils, not the eruption cloud.",
+    "No cloud-free surface ties the level; the difference between the vent and the ring around it does not depend on the registration.",
+    "The onset time is an estimate."
+  ],
+  "caveats_ja": [
+    "地図の輪郭はかなとこ雲を追っており、噴煙ではありません。",
+    "高度の基準になる雲のない地表がありません。ただし火口上と周囲の環状の範囲との高度差は、位置合わせによりません。",
+    "開始時刻は推定です。"
+  ],
+  "check_en": [
+    "The track follows thunderstorm anvils: can the eruption cloud be told apart from them in the maps, and where is it?",
+    "The followed cloud is centred 110 km from the vent and is followed in one slot only: confirm that it is not the eruption cloud."
+  ],
+  "check_ja": [
+    "追跡はかなとこ雲を追っています。地図の上で噴煙をかなとこ雲と見分けられるか、見分けられるならどこにあるかを見てください。",
+    "追跡した雲は中心が火口から 110 km にあり、1 観測枠しか追跡できていません。これが噴煙でないことを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

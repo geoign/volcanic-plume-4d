@@ -1,0 +1,31 @@
+{
+  "id": "sinabung_20210301",
+  "event_date": "2021-03-01",
+  "onset_utc": "2021-03-01T23:42",
+  "onset_en": "collapses of the lava dome from 23:42 UTC, by day",
+  "onset_ja": "23:42 UTC からの溶岩ドームの崩壊 (昼間)",
+  "reported_km": "12.2",
+  "reported_en": "advisories (4.3 km, then 7.6 km, then 12.2 km)",
+  "reported_ja": "航空路火山灰情報 (4.3 km、7.6 km、12.2 km と推移)",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: the cold cloud of 01:20 to 02:20 UTC covers two to three Meteosat-8 pixels and no node of it is accepted; only nodes at its rim are matched.",
+  "rank_reason_ja": "追跡した雲はありません。01:20〜02:20 UTC の冷たい雲は Meteosat-8 の 2〜3 画素しかなく点が採用されず、縁の点だけが対応しました。",
+  "summary_en": "Himawari-8 with Meteosat-8, at 49 and 65 degrees from the zenith; in the two scans after the onset nothing colder than 280 K is within 60 km of the vent. From 00:36 to 01:06 UTC a cloud of 60 to 180 km2 colder than 280 K stands at the vent; its nodes reach 4.8 km at 00:36 and 6.0 km at 01:06, where the temperature of its coldest pixel is met at 6.1 km in the reanalysis and the advisories had 4.3 km and then 7.6 km. At 01:23 a spot of 235.4 K lies 20 km west of the vent, at the time at which the advisory went to 12.2 km; it drifts to 54 km from the vent by 02:23 (241.4 K), and its part colder than 250 K, 45 to 75 km2, is two to three Meteosat-8 pixels with no accepted node. The nodes at its rim reach 8.3 km at 01:23 and 01:36 and 9.3 to 9.9 km from 01:53 to 02:36. The coldest pixel is met at 10.7 km in the reanalysis, and a pixel that the cloud does not fill reads too warm: the top stood at 10.7 km or above, and the stereo has it above 9.9 km.",
+  "summary_ja": "ひまわり 8 号と Meteosat-8 (天頂角 49 度と 65 度) の組で、噴火後の 2 回の走査では火口から 60 km 以内に 280 K より冷たい雲はありません。00:36〜01:06 UTC に 280 K より冷たい 60〜180 km2 の雲が火口に立ち、ステレオの点は 00:36 に 4.8 km、01:06 に 6.0 km に達しました。このとき最も冷たい画素の温度は再解析で 6.1 km にあたり、航空路火山灰情報は 4.3 km、次いで 7.6 km でした。01:23 には 235.4 K の冷たい部分が火口の西 20 km に現れ (航空路火山灰情報が 12.2 km に上がった時刻)、02:23 には火口から 54 km まで流れましたが (241.4 K)、250 K より冷たい部分は 45〜75 km2 と Meteosat-8 の 2〜3 画素しかなく、点は採用されていません。その縁の点は 01:23 と 01:36 に 8.3 km、01:53〜02:36 に 9.3〜9.9 km に達しました。最も冷たい画素は再解析で 10.7 km にあたり、雲が埋めきらない画素は温度が高めに出るので、頂部は 10.7 km 以上、ステレオでは 9.9 km より上にあったことになります。",
+  "caveats_en": [
+    "The only heights are those of the rim and of the temperature of the coldest pixel; both are lower limits for the top.",
+    "The two images move against each other within the series: the land stands 1.7 km lower in the slot of 00:20 UTC than in that of 00:00, and the rim heights are lowered by the land of each slot."
+  ],
+  "caveats_ja": [
+    "得られた高さは雲の縁の点と最も冷たい画素の温度によるものだけで、どちらも頂部の下限です。",
+    "解析の途中で 2 枚の画像が互いにずれ、00:20 UTC の観測枠の陸地は 00:00 より 1.7 km 低く出ます。縁の点の高度は観測枠ごとに陸地の値で下げています。"
+  ],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?"
+  ],
+  "check_ja": [
+    "追跡した雲がありません。これらの観測枠に、ステレオで測れたはずの火口から離れていく噴煙がないかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

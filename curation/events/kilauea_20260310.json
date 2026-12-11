@@ -1,0 +1,31 @@
+{
+  "id": "kilauea_20260310",
+  "event_date": "2026-03-10",
+  "onset_utc": "2026-03-10T19:17",
+  "onset_en": "lava fountain from 19:17 UTC, by day",
+  "onset_ja": "19:17 UTC からの溶岩噴泉 (日中)",
+  "reported_km": "7.6-9.8",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The infrared series follows only a small, colder part of the cloud (10 to 130 km2) with a warmer limit at a reference slot set by hand; the visible bands, which follow the whole cloud, are close to it.",
+  "rank_reason_ja": "赤外では雲の冷たい小部分 (10〜130 km2) だけを高めのしきい値で追跡し、基準時刻は手で選びました。雲全体を追う可視バンドの高度はこれに近い値です。",
+  "summary_en": "The pair is GOES-18 at 31 degrees from the zenith with Himawari-9 at 74 degrees. The coldest pixel over the vent falls from 281 K to 246 K in the slot of 20:40 UTC, is 239 to 247 K until 21:30 and is back at 268 K at 22:00. With a limit of 262 K a cloud of 10 to 130 km2 is followed 14 to 20 km south-east of the vent from 20:52 to 21:42; at 21:12, the reference slot (set by hand), it covers 130 km2 at 8.7 km in the median, 9.5 km at the 90th percentile and 9.8 km at the 99th (coldest pixel 244 K). Its highest points are at 9.4 to 9.8 km from 20:52 to 21:12 and at 8.6 to 8.8 km from 21:22 to 21:42. 7.6 to 9.8 km were reported; cloud-free land stands at -0.2 km in the median of 40 slots, and the tropopause is at 16.75 km.",
+  "summary_ja": "GOES-18 (天頂角 31 度) とひまわり 9 号 (74 度) の組です。火口上の最も低い輝度温度は 20:40 UTC の観測枠で 281 K から 246 K に下がり、21:30 まで 239〜247 K で、22:00 には 268 K に戻ります。しきい値 262 K で、火口の南東 14〜20 km にある 10〜130 km2 の雲を 20:52〜21:42 に追跡し、手で選んだ基準時刻 21:12 には面積 130 km2、中央値 8.7 km、90 パーセンタイル 9.5 km、99 パーセンタイル 9.8 km (最も低い輝度温度 244 K) です。最も高い点は 20:52〜21:12 に 9.4〜9.8 km、21:22〜21:42 に 8.6〜8.8 km です。報告値は 7.6〜9.8 km、雲のない陸地は 40 枠の中央値で -0.2 km、圏界面は 16.75 km です。",
+  "caveats_en": [
+    "The infrared series holds only a small, colder part of the cloud that the visible bands follow.",
+    "The reference slot was set by hand."
+  ],
+  "caveats_ja": [
+    "赤外でとらえているのは、可視バンドで追跡した雲のうち小さく冷たい部分だけです。",
+    "基準時刻は手で選びました。"
+  ],
+  "check_en": [
+    "The reference slot (21:10 UTC, scan 21:12) was set by hand: confirm that the outline there is on the cloud of the fountain."
+  ],
+  "check_ja": [
+    "基準時刻 (21:10 UTC、走査 21:12) は手で選んだものです。その輪郭が噴泉の雲をとらえているか確かめてください。"
+  ],
+  "vis_en": "The visible bands follow the whole cloud from the scan of 20:43 UTC (84 km2) as it drifts south-east, each slot lowered by its land (+0.4 to +1.0 km): 270 to 1,100 km2 at 8.2 to 8.5 km in the median and 8.8 to 9.4 km at the 90th percentile from 20:53 to 21:23, and 1,600 to 1,700 km2 at 7.8 to 8.9 km until 22:03, about 70 km from the vent. At 21:10 they give 8.2 and 9.2 km where the infrared series has 8.7 and 9.5 km; false heights at 14 to 16 km are left out.",
+  "vis_ja": "可視バンドは 20:43 UTC の走査 (84 km2) から南東へ流れる雲全体を追跡し、観測枠ごとに陸地 (+0.4〜+1.0 km) で補正すると、20:53〜21:23 に面積 270〜1,100 km2、中央値 8.2〜8.5 km、90 パーセンタイル 8.8〜9.4 km、22:03 まで火口から約 70 km で 1,600〜1,700 km2、7.8〜8.9 km です。21:10 の可視は 8.2 km と 9.2 km、赤外は 8.7 km と 9.5 km で、14〜16 km の誤った高度は除いています。"
+}

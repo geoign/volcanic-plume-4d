@@ -1,0 +1,31 @@
+{
+  "id": "maunaloa_20221128",
+  "event_date": "2022-11-28",
+  "onset_utc": "2022-11-28T09:30",
+  "onset_en": "onset at about 09:30 UTC, by night",
+  "onset_ja": "09:30 UTC ごろに噴火開始 (夜間)",
+  "reported_km": "9.1-13.7",
+  "reported_en": "reported heights",
+  "reported_ja": "報告値",
+  "rank": "C",
+  "rank_reason_en": "The followed cloud grows three-fold from 09:50 to 10:00 UTC, the reference slot, and the report does not say whether another cloud joined; the temperature agrees, but the registration was not measured.",
+  "rank_reason_ja": "基準時刻の直前 (09:50〜10:00 UTC) に追跡した雲が 3 倍になり、別の雲が加わったか報告書に記述がありません。温度とは合いますが、位置合わせは測れていません。",
+  "summary_en": "The pair is GOES-17 at 31 degrees from the zenith with Himawari-8 at 74 degrees. A cloud leaves the vent in the first slot after the onset and drifts to the east-north-east; at 10:00 UTC, the reference slot, it covers 720 km2 at 12.5 km in the median, 12.8 km at the 90th percentile and 12.9 km at the 99th, with a coldest pixel of 209 K. It grows to 2,800 km2 by 11:10, at 11.2 to 11.5 km in the median and 12.8 to 13.4 km at the 90th percentile, and is 136 km from the vent at 12:10, where it meets other cloud and the track ends. 9.1 to 13.7 km were reported. The registration of the pair was not measured and no land or coast is cloud-free, so the temperature is the check: against the reanalysis of 12 UTC the cloud at 10:00 (214.6 K in the median, 209.9 K in its coldest tenth) stands 0.2 km below the profile in the median and 0.7 km below it at the cold core. The tropopause is at 15.82 km.",
+  "summary_ja": "GOES-17 (天頂角 31 度) とひまわり 8 号 (74 度) の組です。噴火後の最初の観測枠で雲が火口を離れて東北東へ流れ、基準時刻 10:00 UTC には面積 720 km2、中央値 12.5 km、90 パーセンタイル 12.8 km、99 パーセンタイル 12.9 km、最も低い輝度温度 209 K です。11:10 までに 2,800 km2 に広がって中央値 11.2〜11.5 km、90 パーセンタイル 12.8〜13.4 km となり、12:10 に火口から 136 km で他の雲と出会って追跡が終わります。報告値は 9.1〜13.7 km です。この組の位置合わせは測れず、雲のない陸地や海岸もないため温度で確かめ、12 UTC の再解析と比べると 10:00 の雲 (中央値 214.6 K、最も冷たい 1 割 209.9 K) は中央値で 0.2 km、冷たい中心部で 0.7 km、その温度に対応する高度より低く出ます。圏界面は 15.82 km です。",
+  "caveats_en": [
+    "The registration of the pair was not measured, and the cloud-free sea around Hawaii is matched at 11 to 12 km on moisture patterns; the level is tested only by the temperature of the cloud.",
+    "The track ends at 12:10 UTC, where the cloud meets other cloud."
+  ],
+  "caveats_ja": [
+    "この組の位置合わせは測れていません。ハワイ周辺の雲のない海は水蒸気の模様で 11〜12 km に対応がとれるため、高度は雲の温度でしか確かめられません。",
+    "12:10 UTC に雲が他の雲と出会い、追跡が終わります。"
+  ],
+  "check_en": [
+    "The followed cloud grows three-fold from 09:50 to 10:00 UTC, the reference slot: decide whether this is the eruption cloud growing or whether another cloud has joined or the outline has jumped."
+  ],
+  "check_ja": [
+    "追跡した雲が 09:50 から基準時刻 10:00 UTC までに 3 倍になります。噴煙が広がっただけか、別の雲が加わったか輪郭が飛んだかを判断してください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

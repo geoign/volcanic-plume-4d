@@ -1,0 +1,27 @@
+{
+  "id": "sheveluch_20260720",
+  "event_date": "2026-07-20",
+  "onset_utc": "2026-07-20T09:20",
+  "onset_en": "onset at 09:20 UTC, in the evening",
+  "onset_ja": "09:20 UTC の噴火開始 (夕方)",
+  "reported_km": "12.2",
+  "reported_en": "Tokyo VAAC advisory",
+  "reported_ja": "東京 VAAC の航空路火山灰情報",
+  "rank": "X",
+  "rank_reason_en": "No cloud is followed: the column is a spot of at most 38 km2, gone by 10:00 UTC, whose few accepted nodes stand 5 km below the height of its temperature over cloudy land and sea.",
+  "rank_reason_ja": "追跡できた雲はありません。噴煙柱は最大 38 km2 の小さな雲で 10:00 UTC までに消え、採用された点はその温度に対応する高度より 5 km 低く出ています。",
+  "summary_en": "Himawari-9 with GK-2A, at 67 and 71 degrees from the zenith; the eruption began at 09:20 UTC, in the evening. The coldest pixel over the vent falls to 231 K in the slot of 09:20; the column then drifts east as a spot of 221 to 224 K, at most 38 km2 colder than 230 K, 26 to 47 km from the vent, and is gone by 10:00. Its accepted nodes stand at 6.0 to 6.5 km as solved, 5 km below the height of its temperature in the Kljuchi sounding of 12:00 UTC (11.2 km, under a tropopause at 11.9 km). Land and sea within 2 K of the warmest are cloudy (the open sea stands at +1.5 to +7 km), so the level cannot be tied to the surface. From 10:40 a cold cloud grows 30 to 45 km south of the volcano inside a deck of weather cloud and spreads over the vent from 11:00, but the split-window difference shows no ash near the vent then, and it is not followed. The Tokyo VAAC reported 12.2 km.",
+  "summary_ja": "ひまわり 9 号と GK-2A (天頂角 67 度と 71 度) の組で、噴火は夕方の 09:20 UTC に始まりました。火口上の最も冷たい画素は 09:20 の観測枠で 231 K まで下がり、その後の噴煙柱は 221〜224 K の小さな雲 (230 K より冷たい部分は最大 38 km2) として火口から 26〜47 km の範囲を東へ流れ、10:00 までに消えます。照合で採用された点は解いたままで 6.0〜6.5 km にあり、12:00 UTC のクリュチの観測でその温度に対応する高度 (11.2 km、圏界面 11.9 km の下) より 5 km 低く出ています。最も暖かい値から 2 K 以内の陸地と海面は雲に覆われていて (外洋が +1.5〜+7 km に出ます)、地表で高度を結び付けられません。10:40 からは火山の南 30〜45 km で気象雲の層の中に冷たい雲が育ち、11:00 から火口の上に広がりますが、そのときスプリットウィンドウ差には火口付近の火山灰が見えず、この雲は追跡していません。報告値は東京 VAAC の 12.2 km です。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "No cloud is followed: is there an eruption cloud leaving the vent in these slots that the stereo could have measured?",
+    "Is the cold cloud that grows south of the volcano from 10:40 UTC and spreads over the vent only weather cloud?"
+  ],
+  "check_ja": [
+    "追跡できた雲がありません。これらの観測枠に、火口を離れる噴煙でステレオで測れたはずのものがないかを確かめてください。",
+    "10:40 UTC から火山の南で育って火口の上に広がる冷たい雲が、気象雲だけなのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,139 @@
+# Eruptions of Volcanoes of the World (Global Volcanism Program, Smithsonian Institution; eruption table fetched from the GVP web service) whose activity reaches into the period of this database (from 2015-07-07).
+# listed: Volcanic Explosivity Index of 3 or more (these have a page); the other rows are eruptions of volcanoes with a solved event.
+# events...: explosive events of the project's survey inside the eruption and the class of their best pair of imagers (good, oblique, weak, limb: readable today; account; none). start_...: the pair on the first day of the eruption.
+eruption,listed,volcano_number,volcano,vei,start,end,ongoing,lat,lon,events,events_readable,events_account,events_none,best_class,best_pair,highest_reported_km,start_class,start_pair,start_best_of_all
+10626,yes,342030,Santa Maria,3,1922-06-22,2026-11-04,yes,14.7570,-91.5520,0,0,0,0,,,,account,,"GOES-13 + GOES-15 (good, 26 / 52, 1.00 km; account (NOAA CLASS))"
+16577,yes,268010,Dukono,3,1933-08-13,2026-11-04,yes,1.6992,127.8783,5,3,2,0,weak,GK-2A + Himawari-9,13.7,account,,"Himawari-8 + INSAT-3D (weak, 15 / 53, 0.92 km; account (ISRO MOSDAC); open (AWS))"
+13435,,211040,Stromboli,2,1934-02-02,2026-10-11,yes,38.7890,15.2130,3,3,0,0,good,Meteosat-11 + Meteosat-8,9.1,,,
+17088,yes,282080,Aira,3,1955-10-13,2016-08-22,,31.5772,130.6589,0,0,0,0,,,,account,,"Himawari-8 + INSAT-3D (weak, 38 / 64, 0.91 km; account (ISRO MOSDAC); open (AWS))"
+10119,yes,332010,Kilauea,3,1983-01-03,2018-09-05,,19.4210,-155.2870,1,0,1,0,,,9.1,account,,"GOES-15 + MTSAT-2 (good, 32 / 70, 0.85 km; account (NOAA CLASS); purchase (JMBSC))"
+19594,yes,300270,Sheveluch,4,1999-08-15,2026-11-11,yes,56.6530,161.3600,89,50,39,0,oblique,Himawari-9 + GK-2A,20,account,,"MTSAT-2 + COMS (weak, 66 / 71, 2.30 km; account (KMA); purchase (JMBSC))"
+15139,,255020,Bagana,2,2000-02-28,2026-10-29,yes,-6.1370,155.1960,2,2,0,0,oblique,Himawari-9 + GOES-18,18,,,
+19187,yes,300130,Karymsky,3,2001-11-15,2016-04-01,,54.0490,159.4430,0,0,0,0,,,,account,,"MTSAT-2 + COMS (weak, 63 / 68, 2.31 km; account (KMA); purchase (JMBSC))"
+10733,yes,342090,Fuego,3,2002-01-04,2026-11-04,yes,14.4748,-90.8806,44,11,33,0,good,GOES-16 + GOES-17,19,account,,"GOES-13 + GOES-15 (good, 25 / 53, 1.00 km; account (NOAA CLASS))"
+14107,,223030,Nyiragongo,2,2002-05-17,2026-09-30,yes,-1.5200,29.2500,1,1,0,0,weak,Meteosat-8 + Meteosat-11,13.7,,,
+10556,,341090,Popocatepetl,2,2005-01-09,2026-11-04,yes,19.0230,-98.6220,29,21,8,0,good,GOES-17 + GOES-16,12.8,,,
+22215,yes,352080,Tungurahua,3,2012-12-14,2016-03-16,,-1.4670,-78.4420,6,0,6,0,,,13.4,account,,"GOES-13 + GOES-15 (good, 4 / 64, 1.01 km; account (NOAA CLASS))"
+20759,yes,341040,Colima,3,2013-01-06,2017-03-07,,19.5140,-103.6200,3,0,3,0,,,10.7,account,,"GOES-13 + GOES-15 (good, 40 / 42, 0.98 km; account (NOAA CLASS))"
+20832,,354020,Ubinas,2,2013-09-01,2016-02-27,,-16.3450,-70.8972,0,0,0,0,,,,,,
+20841,yes,211060,Etna,3,2013-09-03,2022-06-17,,37.7480,14.9990,42,42,0,0,good,Meteosat-11 + Meteosat-8,13.4,weak,Meteosat-9 + Meteosat-10,"Meteosat-10 + Meteosat-7 (good, 46 / 62, 1.09 km; account (EUMETSAT))"
+20818,yes,261080,Sinabung,4,2013-09-15,2018-06-22,,3.1700,98.3920,2,2,0,0,good,Himawari-8 + Meteosat-8,17,account,,"Meteosat-7 + Himawari-8 (good, 47 / 49, 0.75 km; account (EUMETSAT); open (AWS))"
+22221,yes,263300,Semeru,4,2014-04-01,2017-01-09,,-8.1080,112.9220,0,0,0,0,,,,account,,"Himawari-8 + Meteosat-7 (good, 34 / 64, 0.94 km; account (EUMETSAT); open (AWS))"
+20911,yes,264050,Sangeang Api,3,2014-05-30,2015-11-05,,-8.2000,119.0700,0,0,0,0,,,,account,,"Himawari-8 + Meteosat-7 (oblique, 27 / 70, 1.01 km; account (EUMETSAT); open (AWS))"
+20908,yes,300120,Zhupanovsky,3,2014-06-06,2015-08-06,,53.5890,159.1500,1,0,1,0,,,10.4,account,,"MTSAT-2 + COMS (weak, 63 / 67, 2.31 km; account (KMA); purchase (JMBSC))"
+20956,yes,251020,Manam,4,2014-06-29,2017-09-02,,-4.0800,145.0370,3,0,3,0,,,20,account,,"Himawari-8 + Elektro-L N1 (oblique, 7 / 78, 0.95 km; closed; open (AWS))"
+20996,yes,357120,Villarrica,3,2014-12-02,2025-04-19,,-39.4200,-71.9300,0,0,0,0,,,,account,,"GOES-13 + GOES-15 (limb, 46 / 78, 0.98 km; account (NOAA CLASS))"
+20998,yes,345070,Turrialba,3,2015-03-08,2019-10-28,,10.0250,-83.7670,0,0,0,0,,,,account,,"GOES-13 + GOES-15 (good, 16 / 59, 1.01 km; account (NOAA CLASS))"
+21075,yes,353020,Wolf,4,2015-05-25,2015-07-16,,0.0200,-91.3500,0,0,0,0,,,,account,,"GOES-13 + GOES-15 (good, 19 / 50, 1.01 km; account (NOAA CLASS))"
+21088,,352050,Cotopaxi,2,2015-08-14,2016-01-24,,-0.6770,-78.4360,5,0,5,0,,,15.2,,,
+21095,yes,300260,Klyuchevskoy,3,2015-08-28,2018-07-14,,56.0560,160.6420,8,0,8,0,,,11.3,account,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))"
+22110,,355100,Lascar,2,2015-10-30,2017-04-02,,-23.3700,-67.7300,0,0,0,0,,,,,,
+22111,,261140,Marapi,1,2015-11-14,2015-11-14,,-0.3800,100.4740,0,0,0,0,,,,,,
+22514,yes,300120,Zhupanovsky,3,2015-11-28,2016-03-25,,53.5890,159.1500,3,0,3,0,,,10.4,account,,"Himawari-8 + COMS (weak, 64 / 67, 2.67 km; account (KMA); open (AWS))"
+22105,yes,266030,Soputan,3,2016-01-02,2016-02-07,,1.1120,124.7370,1,0,1,0,,,12.8,account,,"Himawari-8 + Meteosat-7 (oblique, 19 / 76, 1.07 km; account (EUMETSAT); open (AWS))"
+22237,,352090,Sangay,2,2016-03-17,2016-11-17,,-2.0050,-78.3410,0,0,0,0,,,,,,
+22130,,344020,San Cristobal,2,2016-04-22,2016-04-22,,12.7020,-87.0040,0,0,0,0,,,,,,
+22181,,354020,Ubinas,2,2016-09-13,2017-03-02,,-16.3450,-70.8972,0,0,0,0,,,,,,
+22178,,300130,Karymsky,2,2016-10-05,2016-10-08,,54.0490,159.4430,0,0,0,0,,,,,,
+22174,yes,282110,Asosan,3,2016-10-07,2016-11-12,,32.8849,131.0850,1,0,1,0,,,11.9,account,,"Himawari-8 + INSAT-3D (weak, 40 / 64, 0.91 km; account (ISRO MOSDAC); open (AWS))"
+22171,,252120,Ulawun,1,2016-10-11,2016-11-18,,-5.0500,151.3300,1,0,1,0,,,,,,
+22158,yes,354006,Sabancaya,3,2016-11-06,2025-04-06,,-15.7870,-71.8570,6,2,4,0,oblique,GOES-16 + GOES-17,10.5,account,,"GOES-13 + GOES-15 (oblique, 19 / 73, 0.99 km; account (NOAA CLASS))"
+22175,yes,290260,Chirinkotan,3,2016-11-29,2017-04-07,,48.9800,153.4800,0,0,0,0,,,,account,,"Himawari-8 + FY-2G (weak, 58 / 72, 1.53 km; account (CMA NSMC); open (AWS))"
+22496,yes,300250,Bezymianny,3,2016-12-05,2021-02-01,,55.9720,160.5950,6,0,6,0,,,15.2,account,,"Himawari-8 + COMS (weak, 66 / 70, 2.66 km; account (KMA); open (AWS))"
+22182,yes,311300,Bogoslof,3,2016-12-20,2017-08-30,,53.9300,-168.0300,66,0,66,0,,,13,account,,"GOES-15 + Himawari-8 (oblique, 69 / 77, 0.45 km; account (NOAA CLASS); open (AWS))"
+22188,,262000,Krakatau,1,2017-02-17,2017-02-19,,-6.1009,105.4233,0,0,0,0,,,,,,
+22269,,344020,San Cristobal,1,2017-02-18,2017-04-19,,12.7020,-87.0040,0,0,0,0,,,,,,
+22198,yes,300010,Kambalny,3,2017-03-24,2017-04-23,,51.3060,156.8750,0,0,0,0,,,,account,,"Himawari-8 + FY-2G (weak, 61 / 76, 1.53 km; account (CMA NSMC); open (AWS))"
+22226,,261140,Marapi,1,2017-06-04,2017-06-04,,-0.3800,100.4740,0,0,0,0,,,,,,
+22230,yes,300130,Karymsky,3,2017-06-04,2019-09-24,,54.0490,159.4430,1,0,1,0,,,10.1,account,,"Himawari-8 + COMS (weak, 64 / 68, 2.67 km; account (KMA); open (AWS))"
+22513,yes,263300,Semeru,4,2017-06-06,2018-10-31,,-8.1080,112.9220,0,0,0,0,,,,limb,Himawari-8 + Meteosat-8,"Himawari-8 + INSAT-3DR (weak, 34 / 46, 0.78 km; account (ISRO MOSDAC); open (AWS))"
+22225,,252120,Ulawun,1,2017-06-11,2017-11-03,,-5.0500,151.3300,1,0,1,0,,,,,,
+22231,,352090,Sangay,2,2017-07-20,2017-10-19,,-2.0050,-78.3410,0,0,0,0,,,,,,
+22252,yes,344020,San Cristobal,3,2017-08-18,2017-11-11,,12.7020,-87.0040,0,0,0,0,,,,account,,"GOES-13 + GOES-15 (good, 20 / 56, 1.00 km; account (NOAA CLASS))"
+22240,yes,257030,Ambae,3,2017-09-06,2018-10-30,,-15.3890,167.8350,6,0,6,0,,,17,account,,"Himawari-8 + GOES-15 (good, 36 / 66, 0.77 km; account (NOAA CLASS); open (AWS))"
+22239,yes,256010,Tinakula,3,2017-10-21,2017-10-26,,-10.3860,165.8040,1,0,1,0,,,16,account,,"Himawari-8 + GOES-15 (good, 32 / 68, 0.79 km; account (NOAA CLASS); open (AWS))"
+22241,yes,264020,Agung,3,2017-11-21,2019-06-13,,-8.3430,115.5080,3,0,3,0,,,9.1,account,,"Himawari-8 + INSAT-3DR (weak, 31 / 49, 0.80 km; account (ISRO MOSDAC); open (AWS))"
+22250,yes,273030,Mayon,3,2018-01-13,2019-07-31,,13.2570,123.6850,1,0,1,0,,,11,account,,"Himawari-8 + INSAT-3DR (weak, 25 / 58, 0.85 km; account (ISRO MOSDAC); open (AWS))"
+22259,,352090,Sangay,1,2018-02-25,2018-02-25,,-2.0050,-78.3410,0,0,0,0,,,,,,
+22257,yes,282090,Kirishimayama,3,2018-03-01,2018-06-22,,31.9340,130.8620,4,0,4,0,,,10.1,account,,"Himawari-8 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))"
+22266,,344020,San Cristobal,1,2018-04-22,2018-04-22,,12.7020,-87.0040,0,0,0,0,,,,,,
+22262,,261140,Marapi,2,2018-04-27,2018-05-02,,-0.3800,100.4740,0,0,0,0,,,,,,
+22264,yes,263250,Merapi,3,2018-05-11,2020-06-21,,-7.5400,110.4460,5,5,0,0,oblique,Himawari-8 + Meteosat-8,15,oblique,Himawari-8 + Meteosat-8,
+22283,,352090,Sangay,2,2018-06-08,2018-12-17,,-2.0050,-78.3410,0,0,0,0,,,,,,
+22285,,252120,Ulawun,1,2018-06-08,2018-06-08,,-5.0500,151.3300,1,0,1,0,,,,,,
+22578,yes,251020,Manam,4,2018-06-10,2026-11-15,yes,-4.0800,145.0370,13,0,13,0,,,16.7,account,,"Himawari-8 + Elektro-L N2 (oblique, 7 / 78, 0.95 km; closed; open (AWS))"
+22275,yes,262000,Krakatau,3,2018-06-18,2020-04-17,,-6.1009,105.4233,3,3,0,0,oblique,Himawari-8 + Meteosat-8,18,oblique,Himawari-8 + Meteosat-8,
+22286,,252120,Ulawun,2,2018-09-21,2018-10-12,,-5.0500,151.3300,1,0,1,0,,,,,,
+22293,yes,266030,Soputan,3,2018-10-02,2018-12-16,,1.1120,124.7370,2,0,2,0,,,9.3,account,,"Himawari-8 + INSAT-3DR (weak, 19 / 58, 0.86 km; account (ISRO MOSDAC); open (AWS))"
+22296,yes,282050,Kuchinoerabujima,3,2018-10-21,2019-02-03,,30.4430,130.2170,3,0,3,0,,,6.6,account,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))"
+22616,yes,263300,Semeru,4,2019-02-24,2026-11-11,yes,-8.1080,112.9220,7,7,0,0,oblique,Himawari-8 + Meteosat-9,17.9,limb,Himawari-8 + Meteosat-8,"Himawari-8 + INSAT-3DR (weak, 34 / 46, 0.78 km; account (ISRO MOSDAC); open (AWS))"
+22311,,344020,San Cristobal,1,2019-03-04,2019-03-04,,12.7020,-87.0040,0,0,0,0,,,,,,
+22312,,352090,Sangay,2,2019-03-26,2026-11-11,yes,-2.0050,-78.3410,30,30,0,0,good,GOES-16 + GOES-17,15.2,,,
+22310,,300260,Klyuchevskoy,2,2019-04-09,2021-03-20,,56.0560,160.6420,5,0,5,0,,,12.2,,,
+22316,yes,261080,Sinabung,4,2019-05-07,2019-06-09,,3.1700,98.3920,2,2,0,0,good,Himawari-8 + Meteosat-8,16.8,good,Himawari-8 + Meteosat-8,
+22321,yes,290250,Raikoke,3,2019-06-22,2019-07-01,,48.2920,153.2500,1,0,1,0,,,17,account,,"Himawari-8 + FY-4A (oblique, 57 / 72, 1.23 km; account (CMA NSMC); open (AWS))"
+22324,,354020,Ubinas,2,2019-06-24,2019-09-12,,-16.3450,-70.8972,2,2,0,0,oblique,GOES-16 + GOES-17,12.2,,,
+22319,yes,252120,Ulawun,4,2019-06-26,2019-10-05,,-5.0500,151.3300,3,3,0,0,limb,Himawari-8 + GOES-17,22,limb,Himawari-8 + GOES-17,"Himawari-8 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))"
+22330,yes,311360,Shishaldin,3,2019-07-23,2020-05-04,,54.7560,-163.9700,4,4,0,0,limb,GOES-17 + Himawari-8,8.2,limb,GOES-17 + Himawari-8,"GOES-17 + GOES-15 (weak, 67 / 70, 3.56 km; account (NOAA CLASS); open (AWS))"
+22460,yes,243091,Tofua Arc at 18.3°S,3,2019-08-06,2019-08-08,,-18.3250,-174.3650,0,0,0,0,,,,good,GOES-17 + Himawari-8,"GOES-17 + GK-2A (good, 47 / 67, 0.38 km; account (KMA); open (AWS))"
+22345,yes,282050,Kuchinoerabujima,3,2020-01-11,2020-05-13,,30.4430,130.2170,2,0,2,0,,,7.9,account,,"Himawari-8 + INSAT-3DR (good, 37 / 69, 0.88 km; account (ISRO MOSDAC); open (AWS))"
+22344,yes,273070,Taal,4,2020-01-12,2020-01-22,,14.0106,120.9975,1,0,1,0,,,17,account,,"Himawari-8 + INSAT-3DR (weak, 28 / 56, 0.83 km; account (ISRO MOSDAC); open (AWS))"
+22360,yes,300130,Karymsky,3,2020-04-01,2022-08-07,,54.0490,159.4430,5,0,5,0,,,12.2,account,,"Himawari-8 + GK-2A (good, 64 / 68, 1.54 km; account (KMA); open (AWS))"
+22361,yes,311240,Cleveland,3,2020-06-01,2020-06-01,,52.8250,-169.9440,0,0,0,0,,,,oblique,GOES-17 + Himawari-8,
+22365,yes,261080,Sinabung,3,2020-08-08,2021-09-23,,3.1700,98.3920,4,4,0,0,good,Himawari-8 + Meteosat-8,12.2,good,Himawari-8 + Meteosat-8,
+22380,,332010,Kilauea,0,2020-12-20,2021-05-23,,19.4210,-155.2870,1,1,0,0,oblique,GOES-17 + Himawari-8,9.1,,,
+22385,yes,360150,Soufriere St. Vincent,4,2020-12-27,2021-04-22,,13.3300,-61.1800,30,30,0,0,oblique,GOES-16 + Meteosat-11,25,oblique,GOES-16 + Meteosat-11,
+22394,,344020,San Cristobal,2,2020-12-27,2022-06-26,,12.7020,-87.0040,1,1,0,0,good,GOES-16 + GOES-17,12.2,,,
+22381,,263250,Merapi,1,2020-12-31,2026-11-11,yes,-7.5400,110.4460,2,2,0,0,oblique,Himawari-8 + Meteosat-8,12.2,,,
+22426,,262000,Krakatau,2,2021-05-25,2024-02-20,,-6.1009,105.4233,1,1,0,0,oblique,Himawari-8 + Meteosat-8,6.1,,,
+22414,,252120,Ulawun,2,2021-07-09,2021-11-29,,-5.0500,151.3300,1,1,0,0,limb,Himawari-8 + GOES-17,,,,
+22408,yes,284130,Fukutoku-Oka-no-Ba,4,2021-08-13,2021-09-12,,24.2850,141.4810,1,0,1,0,,,19,account,,"Himawari-8 + INSAT-3D (oblique, 28 / 71, 0.97 km; account (ISRO MOSDAC); open (AWS))"
+22417,yes,383010,La Palma,3,2021-09-19,2021-12-13,,28.5700,-17.8300,3,3,0,0,good,Meteosat-10 + GOES-16,8.5,good,Meteosat-10 + GOES-16,
+22416,,332010,Kilauea,0,2021-09-29,2023-09-16,,19.4210,-155.2870,0,0,0,0,,,,,,
+22420,,257030,Ambae,1,2021-12-05,2022-08-15,,-15.3890,167.8350,0,0,0,0,,,,,,
+22429,yes,243040,Hunga Tonga-Hunga Ha'apai,5,2021-12-20,2022-01-15,,-20.5532,-175.3841,3,3,0,0,good,GOES-17 + Himawari-8,58,good,GOES-17 + Himawari-8,"GOES-17 + GK-2A (good, 49 / 67, 0.38 km; account (KMA); open (AWS))"
+22586,yes,300250,Bezymianny,3,2022-03-15,2024-08-14,,55.9720,160.5950,6,3,3,0,good,Himawari-9 + GK-2A,15,account,,"Himawari-8 + GK-2A (good, 66 / 70, 1.53 km; account (KMA); open (AWS))"
+22453,,252120,Ulawun,2,2022-06-02,2022-06-02,,-5.0500,151.3300,1,1,0,0,limb,Himawari-8 + GOES-17,,,,
+22486,,352050,Cotopaxi,2,2022-10-21,2023-07-06,,-0.6770,-78.4360,7,7,0,0,good,GOES-16 + GOES-17,9.1,,,
+22490,,300260,Klyuchevskoy,1,2022-11-17,2022-11-25,,56.0560,160.6420,0,0,0,0,,,,,,
+22492,,332020,Mauna Loa,0,2022-11-27,2022-12-10,,19.4750,-155.6080,1,1,0,0,oblique,GOES-17 + Himawari-8,13.7,,,
+22494,,211060,Etna,2,2022-11-27,2026-01-12,,37.7480,14.9990,11,11,0,0,good,Meteosat-10 + Meteosat-9,12.2,,,
+22493,yes,355100,Lascar,3,2022-12-10,2023-02-03,,-23.3700,-67.7300,1,1,0,0,limb,GOES-16 + GOES-17,11.6,limb,GOES-16 + GOES-17,
+22502,,261140,Marapi,1,2023-01-07,2023-03-17,,-0.3800,100.4740,0,0,0,0,,,,,,
+22499,,257030,Ambae,2,2023-02-20,2023-05-28,,-15.3890,167.8350,0,0,0,0,,,,,,
+22508,,252120,Ulawun,1,2023-03-28,2023-03-28,,-5.0500,151.3300,1,1,0,0,weak,Himawari-9 + GK-2A,3.4,,,
+22538,yes,300260,Klyuchevskoy,3,2023-06-22,2023-12-31,,56.0560,160.6420,1,1,0,0,oblique,Himawari-9 + GK-2A,14,oblique,Himawari-9 + GK-2A,
+22542,yes,354020,Ubinas,3,2023-06-22,2023-12-15,,-16.3450,-70.8972,3,3,0,0,oblique,GOES-16 + GOES-18,11.7,oblique,GOES-16 + GOES-18,
+22540,,344020,San Cristobal,1,2023-07-05,2023-07-05,,12.7020,-87.0040,0,0,0,0,,,,,,
+22539,yes,311360,Shishaldin,3,2023-07-11,2023-11-03,,54.7560,-163.9700,13,13,0,0,limb,GOES-18 + Himawari-9,13.7,limb,GOES-18 + Himawari-9,"GOES-18 + Elektro-L N4 (weak, 67 / 68, 0.63 km; closed; open (AWS))"
+22535,yes,252120,Ulawun,3,2023-07-18,2023-12-31,,-5.0500,151.3300,6,6,0,0,weak,Himawari-9 + GK-2A,15,weak,Himawari-9 + GK-2A,"Himawari-9 + INSAT-3D (oblique, 14 / 78, 0.97 km; account (ISRO MOSDAC); open (AWS))"
+22550,,261140,Marapi,2,2023-12-03,2026-11-15,yes,-0.3800,100.4740,6,6,0,0,good,Himawari-9 + Meteosat-9,15,,,
+22549,,257030,Ambae,2,2023-12-11,2023-12-21,,-15.3890,167.8350,0,0,0,0,,,,,,
+22556,yes,264180,Lewotobi,4,2023-12-23,2025-10-18,,-8.5420,122.7750,23,23,0,0,weak,GK-2A + Himawari-9,19.6,weak,GK-2A + Himawari-9,"Himawari-9 + INSAT-3DR (weak, 23 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))"
+22562,yes,267010,Ruang,4,2024-04-16,2024-05-07,,2.3058,125.3671,2,2,0,0,weak,GK-2A + Himawari-9,19,weak,GK-2A + Himawari-9,"Himawari-9 + INSAT-3DR (weak, 18 / 59, 0.87 km; account (ISRO MOSDAC); open (AWS))"
+22572,,354020,Ubinas,2,2024-05-06,2024-06-11,,-16.3450,-70.8972,0,0,0,0,,,,,,
+22566,,332010,Kilauea,0,2024-06-03,2024-06-03,,19.4210,-155.2870,0,0,0,0,,,,,,
+22567,yes,272020,Kanlaon,3,2024-06-03,2024-06-03,,10.4096,123.1300,1,1,0,0,weak,GK-2A + Himawari-9,7.6,weak,GK-2A + Himawari-9,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))"
+22582,,344020,San Cristobal,1,2024-06-07,2024-06-07,,12.7020,-87.0040,0,0,0,0,,,,,,
+22581,yes,300130,Karymsky,3,2024-06-20,2024-11-12,,54.0490,159.4430,1,1,0,0,good,Himawari-9 + GK-2A,10.1,good,Himawari-9 + GK-2A,
+22580,,257030,Ambae,2,2024-06-29,2024-06-30,,-15.3890,167.8350,0,0,0,0,,,,,,
+22587,,332010,Kilauea,0,2024-09-15,2024-09-20,,19.4210,-155.2870,0,0,0,0,,,,,,
+22594,yes,272020,Kanlaon,3,2024-10-19,2026-10-18,yes,10.4096,123.1300,5,5,0,0,weak,GK-2A + Himawari-9,14,weak,GK-2A + Himawari-9,"Himawari-9 + INSAT-3DR (weak, 24 / 57, 0.85 km; account (ISRO MOSDAC); open (AWS))"
+22597,,332010,Kilauea,1,2024-12-23,2026-11-15,yes,19.4210,-155.2870,4,4,0,0,oblique,GOES-18 + Himawari-9,11.6,,,
+22605,yes,300250,Bezymianny,3,2024-12-24,2025-12-04,,55.9720,160.5950,3,3,0,0,good,Himawari-9 + GK-2A,11.4,good,Himawari-9 + GK-2A,
+22606,,252120,Ulawun,2,2025-03-27,2025-04-07,,-5.0500,151.3300,2,2,0,0,weak,Himawari-9 + GK-2A,,,,
+22610,yes,300260,Klyuchevskoy,3,2025-04-08,2025-08-16,,56.0560,160.6420,1,1,0,0,oblique,Himawari-9 + GK-2A,12.2,oblique,Himawari-9 + GK-2A,
+22609,,300130,Karymsky,2,2025-04-29,2025-08-27,,54.0490,159.4430,0,0,0,0,,,,,,
+22614,yes,282090,Kirishimayama,3,2025-06-22,2025-09-07,,31.9340,130.8620,3,3,0,0,weak,GK-2A + Himawari-9,7,weak,GK-2A + Himawari-9,"Himawari-9 + INSAT-3DR (oblique, 39 / 71, 0.89 km; account (ISRO MOSDAC); open (AWS))"
+22617,yes,300190,Krasheninnikov,3,2025-08-02,2026-10-28,yes,54.5960,160.2700,1,1,0,0,good,Himawari-9 + GK-2A,9.2,good,Himawari-9 + GK-2A,
+22625,yes,354006,Sabancaya,3,2025-09-13,2026-11-08,yes,-15.7870,-71.8570,1,1,0,0,oblique,GOES-19 + GOES-18,,oblique,GOES-19 + GOES-18,
+22631,yes,221091,Hayli Gubbi,4,2025-11-23,2025-11-23,,13.5111,40.7161,1,1,0,0,good,Meteosat-9 + Meteosat-10,15,good,Meteosat-9 + Meteosat-10,"Meteosat-9 + Meteosat-12 (good, 17 / 49, 0.72 km; account (EUMETSAT))"
+22632,,257030,Ambae,2,2025-11-24,2026-11-15,yes,-15.3890,167.8350,2,2,0,0,good,Himawari-9 + GOES-18,16.5,,,
+22654,,355100,Lascar,,2026-02-08,2026-02-08,,-23.3700,-67.7300,0,0,0,0,,,,,,
+22652,,264180,Lewotobi,,2026-03-03,2026-08-31,,-8.5420,122.7750,0,0,0,0,,,,,,
+22674,,300250,Bezymianny,,2026-05-13,2026-11-12,yes,55.9720,160.5950,1,1,0,0,good,Himawari-9 + GK-2A,10,,,
+22659,,211060,Etna,0,2026-06-14,2026-10-25,yes,37.7480,14.9990,0,0,0,0,,,,,,
+22667,,262000,Krakatau,,2026-06-26,2026-11-04,yes,-6.1009,105.4233,3,3,0,0,good,Himawari-9 + Meteosat-9,20,,,
+22661,,252120,Ulawun,,2026-07-23,2026-07-23,,-5.0500,151.3300,1,1,0,0,weak,Himawari-9 + GK-2A,3.7,,,
+22675,,300260,Klyuchevskoy,,2026-08-15,2026-08-30,,56.0560,160.6420,1,1,0,0,oblique,Himawari-9 + GK-2A,9.1,,,
+22664,,261080,Sinabung,,2026-08-31,2026-09-05,,3.1700,98.3920,1,1,0,0,good,Himawari-9 + Meteosat-9,6,,,

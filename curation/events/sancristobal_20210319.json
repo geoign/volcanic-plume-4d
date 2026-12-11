@@ -1,0 +1,25 @@
+{
+  "id": "sancristobal_20210319",
+  "event_date": "2021-03-19",
+  "onset_utc": "2021-03-19T23:10",
+  "onset_en": "eruption reported from satellite images, onset 23:10 UTC, by day; a later advisory calls the emission possible",
+  "onset_ja": "衛星画像から噴火と報告、23:10 UTC 開始 (日中)。後の航空路火山灰情報は噴出を「可能性あり」としています",
+  "reported_km": "12.2",
+  "reported_en": "Washington VAAC advisory of 23:55 UTC, from satellite images and a model",
+  "reported_ja": "ワシントン VAAC の航空路火山灰情報 (23:55 UTC、衛星画像とモデルによる)",
+  "rank": "X",
+  "rank_reason_en": "The followed cloud is most likely a thunderstorm (15.1 km, 193 K, 8,000 km2 within two hours) at the level of the anvils beside it; no eruption cloud can be told from these maps.",
+  "rank_reason_ja": "追跡した雲は横のかなとこ雲と同じ高さの雷雲とみられ (15.1 km、193 K、2 時間で 8,000 km2)、地図から噴煙は見分けられません。",
+  "summary_en": "The pair is GOES-16 with GOES-17. The Washington advisory of 23:55 UTC reported an eruption seen in satellite images and gave 12.2 km from the images and a model. The tracker follows the cloud that grows 40 km north of the vent from 23:40: 1,800 km2 at 15.1 km in the median at 23:50 and 8,000 km2 two hours later, with a coldest pixel of 193 K. Its top is at the level of the thunderstorm anvils north-west of it in the same maps, so it is most likely a thunderstorm, and the advisory of 05:00 UTC calls the emission possible. The outline in the maps is not the eruption cloud, and no eruption cloud can be told from these maps.",
+  "summary_ja": "GOES-16 と GOES-17 の組です。ワシントンの 23:55 UTC の航空路火山灰情報は、衛星画像で見えた噴火として、画像とモデルから 12.2 km としました。追跡したのは 23:40 から火口の北 40 km で育つ雲で、23:50 に面積 1,800 km2、中央値 15.1 km、2 時間後には 8,000 km2 となり、最も低い輝度温度は 193 K です。雲頂は同じ地図で北西にあるかなとこ雲と同じ高さで、雷雲とみられ、05:00 UTC の情報は噴出を「可能性あり」としています。地図の輪郭は噴煙ではなく、この地図から噴煙は見分けられません。",
+  "caveats_en": [],
+  "caveats_ja": [],
+  "check_en": [
+    "Look for an eruption cloud over the vent after 23:10 UTC that stands apart from the thunderstorms."
+  ],
+  "check_ja": [
+    "23:10 UTC 以降、雷雲と区別できる噴煙が火口上にないか確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

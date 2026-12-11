@@ -1,0 +1,33 @@
+{
+  "id": "sangay_20210418",
+  "event_date": "2021-04-18",
+  "onset_utc": "2021-04-18T16:10",
+  "onset_en": "onset at 16:10 UTC, by day",
+  "onset_ja": "16:10 UTC に噴火開始 (日中)",
+  "reported_km": "10.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "B",
+  "rank_reason_en": "The eruption cloud is only a few pixels wide: only its highest nodes (10.2 to 11.3 km) are measured, close to the reported 10.7 km, and it has no median.",
+  "rank_reason_ja": "噴煙は数画素の幅しかなく、測れたのは最も高い節点 (10.2〜11.3 km) だけです。報告値 10.7 km には近いものの、中央値はありません。",
+  "summary_en": "GOES-16 with GOES-17. The eruption began at 16:10 UTC by day; the coldest pixel within 60 km of the vent falls from 264 K at 15:50 to 246 K at 16:10 and stays at 246 to 250 K until 17:40, so the usual limit of 245 K follows no cloud. With a limit of 256 K a cloud of one to ten nodes (5 to 50 km2) leaves the vent to the west-south-west at 35 km an hour and is followed to 88 km from the vent at 18:40. It is too small for percentiles: its highest node is at 10.2 to 10.4 km at 16:10 and 16:20 and at 11.3 km at 16:30 and 16:40, and these 10.2 to 11.3 km stand for the event. Later its highest node is at 12.1 to 13.5 km (16:50 to 18:10) while its temperature stays at 250 to 255 K, which is the creep of a thinning cloud. 10.7 km was reported.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火は 16:10 UTC の日中に始まり、火口から 60 km 以内の最低輝度温度は 15:50 の 264 K から 16:10 に 246 K へ下がって 17:40 まで 246〜250 K のままなので、通常の 245 K の基準では雲を追跡できません。256 K の基準では、1〜10 節点 (5〜50 km2) の雲が時速 35 km で火口から西南西へ離れ、18:40 に火口から 88 km まで追跡できました。パーセンタイルを出すには小さすぎ、最も高い節点は 16:10 と 16:20 に 10.2〜10.4 km、16:30 と 16:40 に 11.3 km で、この 10.2〜11.3 km が今回の噴煙を代表します。その後 (16:50〜18:10) の 12.1〜13.5 km は、温度が 250〜255 K のままなので薄くなる雲での見かけの上昇です。報告値は 10.7 km です。",
+  "caveats_en": [
+    "Only the highest node of a cloud of one to ten nodes is measured; there is no median or percentile.",
+    "The highest nodes after 16:40 (12.1 to 13.5 km) are upward creep of a thinning cloud and are not quoted.",
+    "By their temperature (profile of 6 March 2021) the pixels of 246 to 250 K are at 8.6 to 9.2 km; a column narrower than a pixel reads warmer than its top."
+  ],
+  "caveats_ja": [
+    "測れたのは 1〜10 節点の雲の最も高い節点だけで、中央値やパーセンタイルはありません。",
+    "16:40 より後の最も高い節点 (12.1〜13.5 km) は、薄くなる雲での見かけの上昇なので引用しません。",
+    "246〜250 K の画素は、その温度に対応する高度 (2021 年 3 月 6 日のプロファイル) では 8.6〜9.2 km です。1 画素より細い噴煙柱は、雲頂より暖かく写ります。"
+  ],
+  "check_en": [
+    "The tracker reports no followed cloud with its usual limit: confirm that the cloud of one to ten nodes leaving the vent to the west-south-west is the eruption cloud and that its highest nodes lie on it."
+  ],
+  "check_ja": [
+    "通常の基準では追跡した雲がありません。西南西へ火口を離れる 1〜10 節点の雲が噴煙で、最も高い節点がその上にあるかを確かめてください。"
+  ],
+  "vis_en": "The visible bands gave no result: the cloud field around the volcano stands at 5.5 to 6.5 km, a patch of 20 to 60 km2 at 6.9 to 7.1 km lies 5 to 15 km north-west of the vent at 16:25 and 16:55, and nothing above it is matched.",
+  "vis_ja": "可視バンドでは結果が出ませんでした。火山の周りの雲は 5.5〜6.5 km で、16:25 と 16:55 に火口の北西 5〜15 km に 6.9〜7.1 km の 20〜60 km2 の雲がありますが、それより上は対応が取れていません。"
+}

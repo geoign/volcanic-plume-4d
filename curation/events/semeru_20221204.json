@@ -1,0 +1,31 @@
+{
+  "id": "semeru_20221204",
+  "event_date": "2022-12-03",
+  "onset_utc": "2022-12-03T19:46",
+  "onset_en": "eruption from 19:46 UTC, by night",
+  "onset_ja": "19:46 UTC からの噴火 (夜間)",
+  "reported_km": "15",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "No cold cloud rises over the vent after the onset: the cloud there warms to 248 K and warmer from 20:30 UTC, and the tracker follows convective cloud south-west of the volcano.",
+  "rank_reason_ja": "噴火開始後に火口上で冷たい雲が立ち上がりませんでした。火口上の雲は 20:30 UTC から 248 K 以上に暖まり、追跡したのは火山の南西の対流雲です。",
+  "summary_en": "Himawari-8 with Meteosat-9, which sees Java obliquely; the eruption began at 19:46 UTC on 3 December, by night. A cloud of 231 to 240 K lies over the vent from 19:10 to 20:10, so from before the onset, and it warms afterwards: from 20:30 the coldest pixel over the vent is 248 K or warmer, while thunderstorm tops of 192 to 202 K stand in the ring around it. From 22:00 the tracker follows convective cloud south-west of the volcano (10,000 to 30,000 km2, 13.7 km in the median); the outline in the maps is not the eruption cloud. The eruption cloud, reported at 15 km, is not found in this series.",
+  "summary_ja": "ひまわり 8 号と、ジャワ島を斜めから見る Meteosat-9 の組で、噴火は 12 月 3 日 19:46 UTC、夜間に始まりました。19:10〜20:10 には噴火前から火口上に 231〜240 K の雲があり、その後は暖まって、20:30 からは火口上の最も冷たい画素が 248 K 以上になりました。一方、周りの輪には 192〜202 K の雷雲の頂部が立っています。22:00 からは火山の南西の対流雲 (10,000〜30,000 km2、中央値 13.7 km) を追跡しており、地図の輪郭は噴煙ではありません。報告値 15 km の噴煙は、この解析の観測枠には見つかりませんでした。",
+  "caveats_en": [
+    "The outline in the maps follows convective cloud, not the eruption cloud."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は噴煙ではなく対流雲をたどっています。"
+  ],
+  "check_en": [
+    "The track follows thunderstorm cloud: can the eruption cloud be told apart in the maps, and where is it?",
+    "The centre of the followed cloud moves 99 km from 00:40 to 01:00 UTC: has another cloud joined, or has the outline jumped?"
+  ],
+  "check_ja": [
+    "追跡は雷雲をたどっています。地図の上で噴煙を見分けられるか、どこにあるかを確かめてください。",
+    "追跡した雲の中心が 00:40〜01:00 UTC に 99 km 動きます。別の雲が加わったのか、輪郭が飛んだのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sangay_20210507",
+  "event_date": "2021-05-07",
+  "onset_utc": "2021-05-07T15:00",
+  "onset_en": "onset reported at 15:00 UTC, by day",
+  "onset_ja": "報告された噴火開始は 15:00 UTC (日中)",
+  "reported_km": "10.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "Not the eruption cloud: the tracker follows convective cloud north-north-west of the vent, and the cold top that grows over the vent is a thunderstorm; no height of the emission is measured.",
+  "rank_reason_ja": "追跡したのは噴煙ではなく火口の北北西の対流雲で、火口上で発達する冷たい雲頂も雷雲です。噴出物の高さは測れていません。",
+  "summary_en": "GOES-16 with GOES-17; the onset was reported at 15:00 UTC, by day. The followed cloud is not the eruption cloud: the tracker follows a cloud 46 to 66 km north-north-west of the vent (1,200 to 4,200 km2 at 12.0 to 12.7 km in the median) that stands there from 14:30, half an hour before the onset, and cloud at 13 km covers the vent itself from the first slot. Over the vent the coldest pixel falls from 223 K at 14:30 to 212 K at 16:10, 204 K at 17:10 and 193 K at 17:30; the accepted nodes within 25 km stand at 13.0 to 13.3 km at the 90th percentile until 16:30 and at 16.3 to 17.4 km from 17:40 to 18:30, while the ring from 60 to 120 km stays at 12.7 to 13.9 km. A top at the temperature of the tropopause that grows for two hours is a thunderstorm over the volcano rather than the emission, for which 10.7 km was reported. The outline in the maps (reference slot 17:20: 12.56 km in the median, 14.53 km at the 90th percentile) is that convective cloud, not the eruption cloud.",
+  "summary_ja": "GOES-16 と GOES-17 で解析しました (報告されたサンガイの噴火開始は 15:00 UTC、日中)。追跡した雲は噴煙ではなく、火口の北北西 46〜66 km にある雲 (1,200〜4,200 km2、中央値 12.0〜12.7 km) で、噴火開始の 30 分前の 14:30 からそこにあり、火口の上も最初の観測枠から 13 km の雲に覆われています。火口上の最低輝度温度は 14:30 の 223 K から 16:10 に 212 K、17:10 に 204 K、17:30 に 193 K へ下がり、25 km 以内の採用された節点は 90 パーセンタイルで 16:30 まで 13.0〜13.3 km、17:40〜18:30 に 16.3〜17.4 km ですが、60〜120 km の環は 12.7〜13.9 km のままです。圏界面の温度に達して 2 時間発達する雲頂は火山上の雷雲で、報告値 10.7 km の噴出物ではありません。地図の輪郭 (基準時刻 17:20、中央値 12.56 km、90 パーセンタイル 14.53 km) はこの対流雲で、噴煙ではありません。",
+  "caveats_en": [
+    "The outline and heights in the maps belong to convective cloud and a thunderstorm, not to the eruption cloud."
+  ],
+  "caveats_ja": [
+    "地図の輪郭と高さは対流雲と雷雲のもので、噴煙のものではありません。"
+  ],
+  "check_en": [
+    "Decide whether the eruption cloud can be told apart from the convective cloud and the thunderstorm over the vent in any slot, and where it is."
+  ],
+  "check_ja": [
+    "どこかの観測枠で噴煙を対流雲や火口上の雷雲と見分けられるか、見分けられるならどこにあるかを判断してください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

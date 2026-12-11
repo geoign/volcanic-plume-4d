@@ -1,0 +1,25 @@
+{
+  "id": "popocatepetl_20190603",
+  "event_date": "2019-06-03",
+  "onset_utc": "2019-06-03T14:26",
+  "onset_en": "explosions at 14:26 and 14:47 UTC, by day",
+  "onset_ja": "14:26 UTC と 14:47 UTC の爆発 (日中)",
+  "reported_km": "9.8-11.3",
+  "reported_en": "volcanic ash advisories",
+  "reported_ja": "航空路火山灰情報",
+  "rank": "A",
+  "rank_reason_en": "The cloud is followed from the vent, each slot is tied to cloud-free land, and the temperature of the cloud confirms the heights; the visible bands agree with the top within 0.4 km.",
+  "rank_reason_ja": "火口から雲を追跡でき、観測枠ごとに雲のない陸地で補正しています。雲の温度が高度を裏づけ、可視バンドとも雲頂が 0.4 km 以内で一致します。",
+  "summary_en": "The pair is GOES-16 with GOES-17. The first cloud is in the scan of 14:53 UTC, 10 km west of the vent; at 15:03, the reference slot, it covers 410 km2 at 13.2 km in the median, 14.5 km at the 90th percentile and 14.8 km at the 99th, with a coldest pixel of 205.6 K. It stays at 13.4 to 13.6 km in the median until 15:33 while it grows to 1,100 km2, then spreads to the north-west, and the median falls to 11.7 km at 16:03 and 10.7 km at 18:23, 76 km from the vent. Cloud-free land solves 1.1 to 1.6 km above the terrain and each slot is lowered by its land value; the temperature confirms the lowered heights, since the reanalysis has the coldest pixel (205.6 K) at 14.8 km and the median temperature of the cloud (216 K) at 13.3 km. The advisories gave 11.3 km and 9.8 km and noted reports of higher ash: in its first half hour the cloud stands 2 to 3 km above the advisory, an hour later at its level. The tropopause is at 16.66 km.",
+  "summary_ja": "GOES-16 と GOES-17 の組です。最初の雲は 14:53 UTC の走査で火口の西 10 km に現れ、基準時刻 15:03 には面積 410 km2、中央値 13.2 km、90 パーセンタイル 14.5 km、99 パーセンタイル 14.8 km、最も低い輝度温度 205.6 K です。15:33 まで中央値 13.4〜13.6 km のまま 1,100 km2 に広がり、その後は北西へ広がって、中央値は 16:03 に 11.7 km、火口から 76 km 離れた 18:23 に 10.7 km まで下がります。雲のない陸地が地形より 1.1〜1.6 km 高く解かれるので観測枠ごとにその値だけ下げており、再解析では最も低い輝度温度 205.6 K が 14.8 km、雲の温度の中央値 216 K が 13.3 km に対応して、下げた高度を裏づけます。航空路火山灰情報は 11.3 km と 9.8 km で、より高い火山灰の報告にも触れています。雲は最初の 30 分は情報より 2〜3 km 高く、1 時間後には同じ高さで、圏界面は 16.66 km です。",
+  "caveats_en": [
+    "Cloud-free land solves 1.1 to 1.6 km above the terrain; each slot is lowered by its land value."
+  ],
+  "caveats_ja": [
+    "雲のない陸地が地形より 1.1〜1.6 km 高く解かれるため、観測枠ごとにその値だけ下げています。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": "The visible bands have the cloud one scan earlier, at 14:43 UTC, 17 minutes after the first explosion: 53 km2 at 14.4 km in the median, 7 km west-south-west of the vent. At 15:03 they give 14.3 km in the median and 14.9 km at the 90th percentile where the infrared series has 13.2 and 14.5 km, and the top of the two series agrees within 0.4 km.",
+  "vis_ja": "可視バンドでは 1 走査早い 14:43 UTC (最初の爆発の 17 分後) に、火口の西南西 7 km に 53 km2 の雲が中央値 14.4 km で見えます。15:03 には中央値 14.3 km、90 パーセンタイル 14.9 km で (赤外は 13.2 km と 14.5 km)、2 つの系列の雲頂は 0.4 km 以内で一致します。"
+}

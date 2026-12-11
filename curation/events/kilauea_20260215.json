@@ -1,0 +1,29 @@
+{
+  "id": "kilauea_20260215",
+  "event_date": "2026-02-15",
+  "onset_utc": "2026-02-15T23:50",
+  "onset_en": "lava fountain from 23:50 UTC, by day, under a cirrus deck",
+  "onset_ja": "23:50 UTC からの溶岩噴泉 (日中、巻雲の層の下)",
+  "reported_km": "10.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "X",
+  "rank_reason_en": "A cirrus deck covers the island before and during the fountain; the heights over the vent are those of the deck, and no cloud stands apart from it in the infrared or the visible bands.",
+  "rank_reason_ja": "噴泉の前から巻雲の層が島を覆い、火口上の高度は層の高度です。赤外でも可視でも、層から区別できる雲はありません。",
+  "summary_en": "The pair is GOES-18 at 31 degrees from the zenith with Himawari-9 at 74 degrees. A cirrus deck covers the island before and during the fountain: over the vent the coldest pixel is 230 to 233 K in the three scans before the onset and 219 to 234 K in the two hours after it, against 221 to 224 K in a ring 60 to 120 km away, and the heights over the vent (10.4 to 12.2 km in the median) are those of the deck. The tracker follows a part of the deck (800 km2 at 12.1 km in the median at 23:52 UTC) until it merges with the rest at 00:22, so the outline in the maps is not the eruption cloud. 10.7 km was reported, a height inside the deck, and no surface is cloud-free.",
+  "summary_ja": "GOES-18 (天頂角 31 度) とひまわり 9 号 (74 度) の組です。噴泉の前から巻雲の層が島を覆っています。火口上の最も低い輝度温度は噴火前の 3 走査で 230〜233 K、噴火後の 2 時間で 219〜234 K と、60〜120 km の環の 221〜224 K と変わらず、火口上の高度 (中央値 10.4〜12.2 km) も層の高度です。追跡したのは層の一部 (23:52 UTC に面積 800 km2、中央値 12.1 km) で、00:22 に残りの層とつながるまでの輪郭なので、地図の輪郭は噴煙ではありません。報告値 10.7 km は層の中の高度で、雲のない地表はありません。",
+  "caveats_en": [
+    "No surface is cloud-free, so the level of the series is not tied."
+  ],
+  "caveats_ja": [
+    "雲のない地表がなく、系列の高度は地表で補正できません。"
+  ],
+  "check_en": [
+    "Look for a cloud over the vent after 23:50 UTC that stands apart from the cirrus deck."
+  ],
+  "check_ja": [
+    "23:50 UTC 以降、巻雲の層と区別できる雲が火口上にないか確かめてください。"
+  ],
+  "vis_en": "No result in the visible bands either: in eleven scans from 00:03 to 01:43 UTC they match the deck over the whole window (10,600 to 15,400 km2 at 9.8 to 10.7 km in the median), and no cloud stands apart at the vent.",
+  "vis_ja": "可視バンドでも結果はありません。00:03〜01:43 UTC の 11 走査では観測範囲全体で層に対応がとれ (面積 10,600〜15,400 km2、中央値 9.8〜10.7 km)、火口に区別できる雲はありません。"
+}

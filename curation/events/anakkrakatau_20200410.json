@@ -1,0 +1,35 @@
+{
+  "id": "anakkrakatau_20200410",
+  "event_date": "2020-04-10",
+  "onset_utc": "2020-04-10T14:58",
+  "onset_en": "eruption from 14:58 UTC, by night",
+  "onset_ja": "14:58 UTC からの噴火 (夜間)",
+  "reported_km": "14.3",
+  "reported_en": "advisory height, called possible by the VAAC",
+  "reported_ja": "航空路火山灰情報 (VAAC が可能性として示した値)",
+  "rank": "C",
+  "rank_reason_en": "The followed cloud grows three-fold in one slot, the Meteosat image could not be registered, and the report describes only the early cloud over the vent, not the followed cold cloud.",
+  "rank_reason_ja": "追跡した雲が 1 観測枠で 3 倍に広がり、Meteosat の位置合わせもできず、報告書は追跡した冷たい雲を記述していません。",
+  "summary_en": "Himawari-8 with Meteosat-8, which sees the volcano at 72 degrees from the zenith, by night. The coasts were under cloud, the tiles of the coastline comparison disagree (+1.2 column with a scatter of 0.7; one column is 2.7 km of height), and the series is solved without a shift of the Meteosat image; no surface is cloud-free. From 15:10 to 15:40 UTC the cloud over the vent is 227 to 235 K at its coldest and stands at 9.0 to 10.2 km in the median (11.1 to 12.4 km at the 90th percentile), among thunderstorms of 209 to 213 K in the ring 60 to 120 km around. A colder cloud grows at the vent from 16:35 and is followed with a limit of 220 K from the slot of 16:30 to that of 19:10. In the reference slot (17:30 UTC) it covers 1,215 km2 at 14.71 km in the median, 15.06 km at the 90th percentile and 15.19 km at the 99th, with a coldest pixel of 202.1 K, 24 km north-west of the vent. 14.3 km was reported, and the tropopause was at 16.75 km in the reanalysis.",
+  "summary_ja": "ひまわり 8 号と、天頂角 72 度で火山を見る Meteosat-8 の組による夜間の解析です。夜も翌朝も海岸に雲がかかって海岸線の比較のタイルが一致せず (+1.2 列、散らばり 0.7 列、1 列が高度 2.7 km)、Meteosat の画像をずらさずに解いており、雲のない地表もありません。15:10〜15:40 UTC には火口上の雲の最も冷たい画素が 227〜235 K で、中央値 9.0〜10.2 km (90 パーセンタイル 11.1〜12.4 km) にあり、周り 60〜120 km の輪には 209〜213 K の雷雲がありました。16:35 から火口でより冷たい雲が成長し、220 K を境に 16:30 から 19:10 の観測枠まで追跡しました。基準時刻 17:30 UTC には火口の北西 24 km で 1,215 km2 を覆い、中央値 14.71 km、90 パーセンタイル 15.06 km、99 パーセンタイル 15.19 km です (最も冷たい画素 202.1 K)。報告値は 14.3 km (VAAC が可能性として示した値)、再解析の圏界面は 16.75 km です。",
+  "caveats_en": [
+    "The Meteosat image could not be registered (one column is 2.7 km of height) and no surface is cloud-free; the heights were tested only against the temperature of the cloud.",
+    "The followed cold cloud grows among thunderstorms of 209 to 213 K."
+  ],
+  "caveats_ja": [
+    "Meteosat の画像の位置合わせができず (1 列が高度 2.7 km)、雲のない地表もありません。高度は雲の温度とだけ比べて確かめています。",
+    "追跡した冷たい雲は 209〜213 K の雷雲の中で成長しています。"
+  ],
+  "check_en": [
+    "The followed cloud grows three-fold from 16:30 to 16:40 UTC: has another cloud joined, or has the outline jumped?",
+    "Is the cold cloud that grows at the vent from 16:35 UTC, well after the reported onset at 14:58, the eruption cloud and not a thunderstorm?",
+    "With the registration unmeasured, do the stereo heights agree with the height of the cloud's temperature in the slots around 17:30 UTC?"
+  ],
+  "check_ja": [
+    "追跡した雲が 16:30〜16:40 UTC に 3 倍に広がります。別の雲が加わったのか、輪郭が飛んだのかを確かめてください。",
+    "報告された噴火開始 (14:58 UTC) よりかなり後、16:35 から火口で成長する冷たい雲が、雷雲ではなく噴煙であるかを確かめてください。",
+    "位置合わせを測れていないため、17:30 UTC 前後の観測枠でステレオの高度が雲の温度に対応する高度と合うかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}

@@ -1,0 +1,33 @@
+{
+  "id": "shishaldin_20230925",
+  "event_date": "2023-09-25",
+  "onset_utc": "2023-09-25T13:42",
+  "onset_en": "onset at 13:42 UTC, by night",
+  "onset_ja": "13:42 UTC の噴火開始 (夜間)",
+  "reported_km": "13.7",
+  "reported_en": "reported height",
+  "reported_ja": "報告値",
+  "rank": "A",
+  "rank_reason_en": "The report follows the cloud from the vent at 13:50, ties each slot to the warmest sea, and finds the top of the first twenty minutes at 14.3 to 14.4 km, near the reported 13.7 km.",
+  "rank_reason_ja": "13:50 に火口で現れた雲を追い、観測枠ごとに最も暖かい海面で高度を結び付けています。最初の 20 分の上端 14.3〜14.4 km は報告値 13.7 km に近い値です。",
+  "summary_en": "GOES-18 at 67 degrees from the zenith with Himawari-9 at 79 degrees; the eruption began at 13:42 UTC, by night. The sea is cold and both views are oblique, so low cloud passes for sea at a fixed temperature limit; each slot is lowered instead by the nodes within 2 K of its warmest sea, which stand at +0.6 to +1.8 km (median +1.0 km) and step as the two images move against each other. The first cloud stands at 13.7 km in the median and 14.4 km at the 99th percentile at 13:50 (110 km2), and at 11.7 km and 14.4 km at 14:00 (300 km2), so the top of the first twenty minutes is at 14.3 to 14.4 km, a little above the reported 13.7 km. At the reference slot (14:30 UTC) the cloud covers 2,300 km2 at 9.2 km in the median, 11.0 km at the 90th percentile and 11.9 km at the 99th: the cloud that spreads from the column is lower. It drifts 200 km to the east by 16:30 and sinks to 7 km. The temperature cannot decide here: the reanalysis of 12 UTC is 226 to 227 K at every level from 8.9 to 13.6 km (tropopause 9.01 km), and the cloud is 227.5 K in the median.",
+  "summary_ja": "GOES-18 (天頂角 67 度) とひまわり 9 号 (79 度) の組で、噴火は夜間の 13:42 UTC に始まりました。海が冷たく 2 方向とも斜めのため、決まった温度の境では低い雲が海面として紛れ込みます。そこで各観測枠を、その枠で最も暖かい海面から 2 K 以内の点の高度で下げています (+0.6〜+1.8 km、中央値 +1.0 km で、2 つの画像のずれに合わせて段差があります)。最初の雲は 13:50 (110 km2) に中央値 13.7 km、99 パーセンタイル 14.4 km、14:00 (300 km2) に中央値 11.7 km、99 パーセンタイル 14.4 km で、最初の 20 分の上端は 14.3〜14.4 km と報告値 13.7 km をやや上回ります。基準時刻 (14:30 UTC) の雲は 2,300 km2 を覆って中央値 9.2 km、90 パーセンタイル 11.0 km、99 パーセンタイル 11.9 km で、噴煙柱から広がった雲はそれより低く、16:30 までに東へ 200 km 流れて 7 km まで下がります。12 UTC の再解析は 8.9〜13.6 km のどの高度でも 226〜227 K (圏界面 9.01 km) で、雲の中央値は 227.5 K なので、ここでは温度から高度を判断できません。",
+  "caveats_en": [
+    "The temperature cannot test the heights: the air is 226 to 227 K from 8.9 to 13.6 km.",
+    "The top (14.3 to 14.4 km) rests on the first twenty minutes, when the cloud covers 110 to 300 km2.",
+    "The two images move against each other from slot to slot; each slot is lowered by its own warmest sea."
+  ],
+  "caveats_ja": [
+    "8.9〜13.6 km の気温が 226〜227 K でほぼ一定のため、温度で高度を確かめられません。",
+    "上端 14.3〜14.4 km は、雲が 110〜300 km2 しかない最初の 20 分の値です。",
+    "2 つの画像は観測枠ごとに互いにずれます。各枠をその枠の最も暖かい海面の値で下げています。"
+  ],
+  "check_en": [
+    "The followed cloud grows 3-fold from 14:00 to 14:10 UTC: is that the umbrella spreading, or has another cloud joined or the outline jumped?"
+  ],
+  "check_ja": [
+    "追跡した雲が 14:00〜14:10 UTC に 3 倍に広がります。傘型噴煙が広がっただけなのか、別の雲が加わったのか、輪郭が跳んだのかを確かめてください。"
+  ],
+  "vis_en": null,
+  "vis_ja": null
+}
