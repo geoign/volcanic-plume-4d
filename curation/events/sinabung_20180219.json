@@ -1,31 +1,31 @@
 {
- "id": "sinabung_20180219",
- "event_date": "2018-02-19",
- "onset_utc": "2018-02-19T01:53",
- "onset_en": "onset at 01:53 UTC (08:53 local time), by day",
- "onset_ja": "01:53 UTC (現地時刻 08:53) に噴火開始 (昼間)",
- "reported_km": "15-17",
- "reported_en": "reported heights (Darwin VAAC)",
- "reported_ja": "報告値 (ダーウィン VAAC)",
- "rank": "A",
- "rank_reason_en": "Registered on the coastline and checked three ways: cloud-free land within 0.3 km of the terrain in the first hour, the opaque cloud 0.2 to 1.0 km above the height of its temperature, and the reported 15 to 17 km.",
- "rank_reason_ja": "海岸線で位置合わせをし、3 通りに確かめました。最初の 1 時間、雲のない陸地は地形から 0.3 km 以内で、不透明な雲はその温度に対応する高度より 0.2〜1.0 km 高く、報告値の 15〜17 km とも合います。",
- "summary_en": "Himawari-8 with Meteosat-8 (at 41.5 E), the first trial with a SEVIRI partner; of the 33 Himawari slots from 01:50 to 07:10 UTC, 22 have a Meteosat scan within five minutes and were solved. The Meteosat-8 image sat half a column east of Himawari-8 on the day, which left out is 1.2 km of height; with the registration on the coastline cloud-free land solves at -0.3 to +0.1 km until 03:00. The cloud is followed from the scan of 02:23, thirty minutes after the onset: its 99th percentile rises from 14.8 km to 15.9 km in the first hour while the cloud grows from 19 to 45 km across, then stays at 16.2 to 16.9 km until 05:05. At the slot of 03:30 the cloud covers 2,810 km2 at 13.4 km in the median, 15.6 km at the 90th percentile and 16.2 km at the 99th (coldest pixel 200 K). Its coldest tenth stands at 14.8 to 15.7 km between 02:50 and 03:30, where the Medan radiosonde has its temperature at 14.5 to 14.7 km. The centre moves 130 km to the north-north-west in five hours. 15 to 17 km were reported.",
- "summary_ja": "ひまわり 8 号と Meteosat-8 (東経 41.5 度) の組で、SEVIRI を相手にした最初の試行です。01:50〜07:10 UTC のひまわりの 33 観測枠のうち、5 分以内に Meteosat の走査がある 22 枠を解きました。この日の Meteosat-8 の画像はひまわり 8 号より半列ぶん東にずれていて、直さないと高度で 1.2 km の差になります。海岸線で位置合わせをすると、雲のない陸地は 03:00 まで -0.3〜+0.1 km に解けます。雲は噴火開始の 30 分後、02:23 の走査から追跡しました。99 パーセンタイルは、雲の幅が 19 km から 45 km に広がる最初の 1 時間に 14.8 km から 15.9 km へ上がり、その後 05:05 まで 16.2〜16.9 km です。03:30 の枠の雲は 2,810 km2 で、中央値 13.4 km、90 パーセンタイル 15.6 km、99 パーセンタイル 16.2 km (最低輝度温度 200 K) です。最も冷たい 1 割は 02:50〜03:30 に 14.8〜15.7 km で、メダンのラジオゾンデではその温度が 14.5〜14.7 km にあたります。雲の中心は 5 時間で北北西へ 130 km 動きました。報告値は 15〜17 km です。",
- "caveats_en": [
-  "From about 04:00 UTC the cloud thins (coldest pixel 206 to 222 K): the upper percentiles are heights of a semi-transparent cloud, a lower limit. At 07:11 the CALIOP lidar has the layer from 12.5 to 16 km where the stereo heights are 12.5 to 14.5 km, and dense cloud tops 1.5 km above the stereo.",
-  "The slot of 02:00 gives no height (the cloud is two to three Meteosat pixels wide), and the first two slots of the track are probably 0.3 to 1.2 km too low because the cloud is small.",
-  "From 03:50 to 06:30 nodes between 17.6 and 26 km appear over warm background near the vent; their heights are not stable and they are not counted as a result.",
-  "Only four Himawari slots in six have a Meteosat scan close enough in time."
- ],
- "caveats_ja": [
-  "04:00 UTC ごろから雲が薄くなります (最低輝度温度 206〜222 K)。上位のパーセンタイルは半透明の雲の高度で、下限です。07:11 の CALIOP ライダーでは層が 12.5〜16 km にあり、ステレオ高度は 12.5〜14.5 km です。濃い雲の上端はステレオより 1.5 km 高く出ています。",
-  "02:00 の枠では高度が得られません (雲の幅が Meteosat の 2〜3 画素)。追跡の最初の 2 枠も雲が小さいため、おそらく 0.3〜1.2 km 低く出ています。",
-  "03:50〜06:30 には、火口近くの暖かい背景の上に 17.6〜26 km の点が現れます。高度が安定しないので、結果には数えていません。",
-  "ひまわりの観測枠のうち、時刻の近い Meteosat の走査があるのは 6 枠に 4 枠だけです。"
- ],
- "check_en": [],
- "check_ja": [],
- "vis_en": null,
- "vis_ja": null
+  "id": "sinabung_20180219",
+  "event_date": "2018-02-19",
+  "onset_utc": "2018-02-19T01:53",
+  "onset_en": "onset at 01:53 UTC (08:53 local time), by day",
+  "onset_ja": "01:53 UTC (現地時刻 08:53) に噴火開始 (昼間)",
+  "reported_km": "15-17",
+  "reported_en": "reported heights (Darwin VAAC)",
+  "reported_ja": "報告値 (ダーウィン VAAC)",
+  "rank": "A",
+  "rank_reason_en": "Registered on the coastline and checked three ways: cloud-free land within 0.3 km of the terrain in the first hour, the opaque cloud 0.2 to 1.0 km above the height of its temperature, and the reported 15 to 17 km.",
+  "rank_reason_ja": "海岸線で位置合わせをし、3 通りに確かめました。最初の 1 時間、雲のない陸地は地形から 0.3 km 以内で、不透明な雲はその温度に対応する高度より 0.2〜1.0 km 高く、報告値の 15〜17 km とも合います。",
+  "summary_en": "Himawari-8 with Meteosat-8 (at 41.5 E), the first trial with a SEVIRI partner; of the 33 Himawari slots from 01:50 to 07:10 UTC, 22 have a Meteosat scan within five minutes and were solved. The Meteosat-8 image sat half a column east of Himawari-8 on the day, which left out is 1.2 km of height; with the registration on the coastline cloud-free land solves at -0.3 to +0.1 km until 03:00. The cloud is followed from the scan of 02:23, thirty minutes after the onset: its 99th percentile rises from 14.8 km to 15.9 km in the first hour while the cloud grows from 19 to 45 km across, then stays at 16.2 to 16.9 km until 05:05. At the slot of 03:30 the cloud covers 2,810 km2 at 13.4 km in the median, 15.6 km at the 90th percentile and 16.2 km at the 99th (coldest pixel 200 K). Its coldest tenth stands at 14.8 to 15.7 km between 02:50 and 03:30, where the Medan radiosonde has its temperature at 14.5 to 14.7 km. The centre moves 130 km to the north-north-west in five hours. 15 to 17 km were reported.",
+  "summary_ja": "ひまわり 8 号と Meteosat-8 (東経 41.5 度) の組で、SEVIRI を相手にした最初の試行です。01:50〜07:10 UTC のひまわりの 33 観測枠のうち、5 分以内に Meteosat の走査がある 22 枠を解きました。この日の Meteosat-8 の画像はひまわり 8 号より半列ぶん東にずれていて、直さないと高度で 1.2 km の差になります。海岸線で位置合わせをすると、雲のない陸地は 03:00 まで -0.3〜+0.1 km に解けます。雲は噴火開始の 30 分後、02:23 の走査から追跡しました。99 パーセンタイルは、雲の幅が 19 km から 45 km に広がる最初の 1 時間に 14.8 km から 15.9 km へ上がり、その後 05:05 まで 16.2〜16.9 km です。03:30 の枠の雲は 2,810 km2 で、中央値 13.4 km、90 パーセンタイル 15.6 km、99 パーセンタイル 16.2 km (最低輝度温度 200 K) です。最も冷たい 1 割は 02:50〜03:30 に 14.8〜15.7 km で、メダンのラジオゾンデではその温度が 14.5〜14.7 km にあたります。雲の中心は 5 時間で北北西へ 130 km 動きました。報告値は 15〜17 km です。",
+  "caveats_en": [
+    "From about 04:00 UTC the cloud thins (coldest pixel 206 to 222 K): the upper percentiles are heights of a semi-transparent cloud, a lower limit. At 07:11 the CALIOP lidar has the layer from 12.5 to 16 km where the stereo heights are 12.5 to 14.5 km, and dense cloud tops 1.5 km above the stereo.",
+    "The slot of 02:00 gives no height (the cloud is two to three Meteosat pixels wide), and the first two slots of the track are probably 0.3 to 1.2 km too low because the cloud is small.",
+    "From 03:50 to 06:30 nodes between 17.6 and 26 km appear over warm background near the vent; their heights are not stable and they are not counted as a result.",
+    "Only four Himawari slots in six have a Meteosat scan close enough in time."
+  ],
+  "caveats_ja": [
+    "04:00 UTC ごろから雲が薄くなります (最低輝度温度 206〜222 K)。上位のパーセンタイルは半透明の雲の高度で、下限です。07:11 の CALIOP ライダーでは層が 12.5〜16 km にあり、ステレオ高度は 12.5〜14.5 km です。濃い雲の上端はステレオより 1.5 km 高く出ています。",
+    "02:00 の枠では高度が得られません (雲の幅が Meteosat の 2〜3 画素)。追跡の最初の 2 枠も雲が小さいため、おそらく 0.3〜1.2 km 低く出ています。",
+    "03:50〜06:30 には、火口近くの暖かい背景の上に 17.6〜26 km の点が現れます。高度が安定しないので、結果には数えていません。",
+    "ひまわりの観測枠のうち、時刻の近い Meteosat の走査があるのは 6 枠に 4 枠だけです。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
 }

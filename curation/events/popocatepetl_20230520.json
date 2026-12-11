@@ -11,12 +11,12 @@
   "rank_reason_en": "A band of cirrus at 10 to 11 km lies by the vent from before the onset and the tracker follows it; the emission cannot be told from the cloud around in either the infrared or the visible bands.",
   "rank_reason_ja": "噴火前から火口の西と北に 10〜11 km の巻雲の帯があり、追跡したのはその一部です。噴煙は赤外でも可視でも周りの雲と区別できません。",
   "summary_en": "The pair is GOES-16 with GOES-18. A band of cloud at 10 to 11 km lies west and north of the vent from the first slot, half an hour before the onset, and the tracker follows a part of it (330 to 960 km2 at 10.5 to 11.0 km, 67 to 120 km from the vent, until 00:30 UTC) and later thunderstorms 200 km to the north-north-east: the outline in the maps is not the eruption cloud. Over the vent the cloud is colder before the onset (238 to 242 K at its coldest, 8.0 to 8.4 km in the median) than in the hour after it (246 to 256 K, 6.4 to 7.3 km). The emission, reported at 8.2 to 11.0 km, cannot be told from the cloud around. Heights of 5 to 11 km cover the whole box (thin cloud and moisture over warm ground), so the series has no cloud-free land.",
-  "summary_ja": "GOES-16 と GOES-18 の組です。噴火の 30 分前の最初の観測枠から火口の西と北に高度 10〜11 km の雲の帯があり、追跡したのはその一部 (00:30 UTC まで面積 330〜960 km2、10.5〜11.0 km、火口から 67〜120 km) と、その後の北北東 200 km の雷雲です。地図の輪郭は噴煙ではありません。火口上の雲は噴火前 (最も低い輝度温度 238〜242 K、中央値 8.0〜8.4 km) の方が噴火後の 1 時間 (246〜256 K、6.4〜7.3 km) より冷たく、8.2〜11.0 km と報告された噴煙は周りの雲と区別できません。箱全体が 5〜11 km の高度で埋まり (暖かい地面の上の薄い雲や水蒸気)、雲のない陸地がありません。",
+  "summary_ja": "GOES-16 と GOES-18 の組です。噴火の 30 分前の最初の観測枠から火口の西と北に高度 10〜11 km の雲の帯があり、追跡したのはその一部 (00:30 UTC まで面積 330〜960 km2、10.5〜11.0 km、火口から 67〜120 km) と、その後の北北東 200 km の雷雲です。地図の輪郭は噴煙ではありません。火口上の雲は噴火前 (最も低い輝度温度 238〜242 K、中央値 8.0〜8.4 km) の方が噴火後の 1 時間 (246〜256 K、6.4〜7.3 km) より冷たく、8.2〜11.0 km と報告された噴煙は周りの雲と区別できません。解析範囲全体が 5〜11 km の高度で埋まり (暖かい地面の上の薄い雲や水蒸気)、雲のない陸地がありません。",
   "caveats_en": [
-    "The series has no cloud-free land; the land check stands at +5.2 km."
+    "The series has no cloud-free land; what is taken for land solves at +5.2 km."
   ],
   "caveats_ja": [
-    "雲のない陸地がなく、陸地の検査値は +5.2 km です。"
+    "雲のない陸地がなく、陸地とみなした点は +5.2 km に解けます。"
   ],
   "check_en": [
     "Look for a column over the vent after 20:53 UTC that stands apart from the cirrus band and the cumulus around it."

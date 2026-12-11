@@ -27,5 +27,5 @@
     "15:20 の赤外の輪郭を可視の噴煙柱と比べ、赤外の中央値 10.73 km と、温度が支持する可視の 11.6〜12.0 km のどちらを引用するかを判断してください。"
   ],
   "vis_en": "The visible bands have the cloud at 10.5 km in the median over the vent at 14:45, at 11.6 to 12.0 km in the median and 12.4 to 12.7 km at the 90th percentile from 14:55 to 15:25 as it drifts south-west, and at 9.7 km in the median by 16:05; the temperature of the coldest pixel sides with these heights, and a shift of 0.3 to 0.5 km at most may be left in them.",
-  "vis_ja": "可視バンドでは、14:45 に火口上で中央値 10.5 km、南西へ流れる 14:55〜15:25 に中央値 11.6〜12.0 km、90 パーセンタイル 12.4〜12.7 km、16:05 までに中央値 9.7 km です。最低輝度温度はこの高さを支持し、残っている位置のずれは大きくても 0.3〜0.5 km です。"
+  "vis_ja": "可視バンドでは、14:45 に火口上で中央値 10.5 km、南西へ流れる 14:55〜15:25 に中央値 11.6〜12.0 km、90 パーセンタイル 12.4〜12.7 km、16:05 までに中央値 9.7 km です。最低輝度温度はこの高さを支持し、高さに残りうる位置のずれは大きくても 0.3〜0.5 km です。"
 }

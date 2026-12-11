@@ -8,8 +8,8 @@
   "reported_en": "volcanic ash advisory (FL400, from infrared temperatures and model winds)",
   "reported_ja": "航空路火山灰情報 (FL400、赤外の温度とモデルの風による)",
   "rank": "A",
-  "rank_reason_en": "The umbrella is followed from the vent; its coldest pixel is colder than the tropopause and its stereo top lies at that level, so stereo and temperature agree.",
-  "rank_reason_ja": "傘型噴煙を火口から追跡でき、最低輝度温度は圏界面より冷たく、ステレオの雲頂もその高さにあるので、ステレオと温度が合います。",
+  "rank_reason_en": "The umbrella is followed from the vent; its coldest pixel is colder than the tropopause, and its stereo top (16.6 km) lies 0.8 km below the tropopause of that night (17.4 km).",
+  "rank_reason_ja": "傘型噴煙を火口から追跡でき、最低輝度温度は圏界面より冷たく、ステレオの雲頂 (16.6 km) はこの夜の圏界面 (17.4 km) の 0.8 km 下にあります。",
   "summary_en": "GOES-16 with GOES-17. The eruption began at about 00:30 UTC by night, and an umbrella grows over the vent: 250 km2 at 11.9 km in the median at 00:55, 570 km2 at 13.3 km at 01:15 and 1,000 km2 at 15.0 km at 01:35. At the reference slot, 01:50, it covers 1,952 km2 at 15.98 km in the median, 16.55 km at the 90th percentile and 16.63 km at the 99th, with a coldest pixel of 191.7 K. That is colder than the tropopause in the reanalysis profile of 11 March 2021 (193.2 K at 16.6 km), so the top reaches the tropopause; the reanalysis tropopause over the vent at this slot is at 17.40 km. At 02:35 the cloud covers 5,300 km2 at 15.6 km in the median; from 02:50 its eastern rim creeps upward, and by 05:00 it has left the vent to the west at 11.2 to 11.5 km in the median. The advisories gave 12.2 km, from infrared temperatures and model winds.",
   "summary_ja": "GOES-16 と GOES-17 で解析しました。サンガイの噴火は 00:30 UTC ごろの夜間に始まり、火口の上に傘型噴煙が広がりました (00:55 に 250 km2 で中央値 11.9 km、01:15 に 570 km2 で 13.3 km、01:35 に 1,000 km2 で 15.0 km)。基準時刻 01:50 には 1,952 km2 で、中央値 15.98 km、90 パーセンタイル 16.55 km、99 パーセンタイル 16.63 km (最低輝度温度 191.7 K) です。この温度は 2021 年 3 月 11 日の再解析プロファイルの圏界面 (16.6 km で 193.2 K) より冷たく、雲頂は圏界面に達しています (この時刻の火口上の再解析の圏界面は 17.40 km)。02:35 には 5,300 km2 で中央値 15.6 km、02:50 からは東の縁で高さが見かけ上上がり、05:00 までに雲は中央値 11.2〜11.5 km で火口の西へ離れます。航空路火山灰情報は、赤外の温度とモデルの風から 12.2 km としていました。",
   "caveats_en": [

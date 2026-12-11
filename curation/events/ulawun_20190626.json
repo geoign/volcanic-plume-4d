@@ -8,8 +8,8 @@
   "reported_en": "reported heights (published work)",
   "reported_ja": "報告値 (文献)",
   "rank": "A",
-  "rank_reason_en": "The opaque umbrella of the main phase is matched well at the reference slot, where the oblique view fixes the height of a large cloud, and agrees with the 19-22 km of the literature.",
-  "rank_reason_ja": "主な噴火の不透明な傘型噴煙は基準時刻によく対応づけられ、斜めの視線で大きな雲の高度はよく決まります。文献の 19〜22 km とも合います。",
+  "rank_reason_en": "The opaque umbrella of the main phase is matched well at the reference slot, where the oblique view fixes the height of a large cloud, and agrees with the 19-22 km of the literature; the level is not tied to a cloud-free surface.",
+  "rank_reason_ja": "主な噴火の不透明な傘型噴煙は基準時刻ではよく対応がとれ、斜めの視線で大きな雲の高度はよく決まります。文献の 19〜22 km とも合います。高度の基準は雲のない地表では確かめていません。",
   "summary_en": "Himawari-8 and GOES-17 (GOES-17 at 80 degrees from the zenith, a test of a partner near the limb) observed the eruption of 26 June 2019. A first phase from 05:00 to 06:10 UTC stands at 13.7 to 14.6 km in the median (90th percentile 15.0 to 15.6 km). In the main phase, at the reference slot 07:10 UTC (scan 07:15), the cloud covers 10,187 km2 at 18.54 km in the median, 20.14 km at the 90th percentile and 22.34 km at the 99th, and its coldest tenth (195.5 K) stands at 19.43 km; 19 to 22 km were reported in the literature, and the tropopause is at 16.64 km in the reanalysis. One kilometre of height moves the cloud by 5.7 km in the GOES-17 image, so the height of a large cloud is well determined although the box holds few accepted nodes outside the eruption cloud. From 07:50 the heights of the thinning cloud creep upward (its western part climbs 11 km in 140 minutes), which is an error of the match and not a rise of the cloud.",
   "summary_ja": "ひまわり 8 号と GOES-17 (GOES-17 は天頂角 80 度で、縁に近い衛星との組の試験) で、2019 年 6 月 26 日のウラウンの噴火を観測しました。05:00〜06:10 UTC の最初の段階は中央値 13.7〜14.6 km (90 パーセンタイル 15.0〜15.6 km) です。続く主な噴火の基準時刻 07:10 UTC (走査 07:15) では、雲は 10,187 km2 で、中央値 18.54 km、90 パーセンタイル 20.14 km、99 パーセンタイル 22.34 km、最も冷たい 1 割 (195.5 K) は 19.43 km にあります。文献の報告値は 19〜22 km、再解析の圏界面は 16.64 km です。GOES-17 の画像では高度 1 km で雲が 5.7 km ずれるため、噴煙の外で採用される点が少なくても、大きな雲の高度はよく決まります。07:50 からは薄くなる雲の高度が上へずれていきますが (西側は 140 分で 11 km 上昇)、これは対応づけの誤りで、雲が昇ったのではありません。",
   "caveats_en": [
@@ -22,6 +22,6 @@
   ],
   "check_en": [],
   "check_ja": [],
-  "vis_en": "The 0.64 um images show the first column from 04:35 UTC and the umbrella until sunset at 07:25; the cloud had to be taken apart by hand from other cloud and false matches. The umbrella covers 10,000 to 11,000 km2 from 07:05 to 07:25 at 17.5 to 17.9 km in the median and 18.5 to 19.1 km at the 90th percentile, 0.6 to 0.7 km lower in the median and 1.0 to 2.4 km lower at the 90th percentile than the infrared series.",
-  "vis_ja": "0.64 μm の画像には 04:35 UTC からの最初の噴煙柱と、07:25 の日没までの傘型噴煙が写っており、雲はほかの雲や誤った対応から手で切り分けました。傘型噴煙は 07:05〜07:25 に 10,000〜11,000 km2 で、中央値 17.5〜17.9 km、90 パーセンタイル 18.5〜19.1 km と、赤外の系列より中央値で 0.6〜0.7 km、90 パーセンタイルで 1.0〜2.4 km 低くなります。"
+  "vis_en": "The 0.64 µm images show the first column from 04:35 UTC and the umbrella until 07:25, half an hour before sunset; the cloud had to be taken apart by hand from other cloud and false matches. The umbrella covers 10,000 to 11,000 km2 from 07:05 to 07:25 at 17.5 to 17.9 km in the median and 18.5 to 19.1 km at the 90th percentile, 0.6 to 0.7 km lower in the median and 1.0 to 2.4 km lower at the 90th percentile than the infrared series.",
+  "vis_ja": "0.64 μm の画像には 04:35 UTC からの最初の噴煙柱と、日没の 30 分前にあたる 07:25 までの傘型噴煙が写っており、雲はほかの雲や誤った対応から手で切り分けました。傘型噴煙は 07:05〜07:25 に 10,000〜11,000 km2 で、中央値 17.5〜17.9 km、90 パーセンタイル 18.5〜19.1 km と、赤外の系列より中央値で 0.6〜0.7 km、90 パーセンタイルで 1.0〜2.4 km 低くなります。"
 }

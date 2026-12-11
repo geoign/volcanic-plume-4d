@@ -34,7 +34,8 @@ addStrings({
   f_sats: { en: "Satellites", ja: "衛星" },
   f_bands: { en: "bands {b}", ja: "バンド {b}" },
   f_slots: { en: "Slots", ja: "観測枠" },
-  f_slots_v: { en: "{solved} solved ({a} to {b}); the cloud is followed in {followed}", ja: "{solved} 枠を解析 ({a} 〜 {b})。雲を追跡できたのは {followed} 枠" },
+  f_slots_v: { en: "{solved} shown here ({a} to {b}){total}; the cloud is followed in {followed}", ja: "{solved} 枠を掲載 ({a} 〜 {b}){total}。雲を追跡できたのは {followed} 枠" },
+  f_slots_total: { en: ", of {n} solved", ja: "、解析したのは {n} 枠" },
   f_ref: { en: "Reference slot", ja: "基準時刻" },
   f_ref_v: { en: "{t} (scan at the vent {s} UTC)", ja: "{t} (火口の走査は {s} UTC)" },
   f_tie: { en: "Height tied to", ja: "高度の基準" },
@@ -281,7 +282,8 @@ async function eventPage(d) {
   fact(t("f_vent"), fmt.lonlat(d.vent[0], d.vent[1]));
   if (L(d, "onset")) fact(t("f_onset"), L(d, "onset"));
   fact(t("f_sats"), `${d.pair.sources ? (LANG === "ja" ? d.pair.sources_ja : d.pair.sources) : d.pair.satellites.join(" + ")}${d.pair.bands ? " · " + t("f_bands", { b: d.pair.bands }) : ""}`);
-  if (d.slots?.solved) fact(t("f_slots"), t("f_slots_v", { solved: `${d.slots.solved}`, a: fmt.slot(d.slots.start), b: fmt.slot(d.slots.end), followed: `${d.slots.followed}` }));
+  if (d.slots?.solved) fact(t("f_slots"), t("f_slots_v", { solved: `${d.slots.solved}`, a: fmt.slot(d.slots.start), b: fmt.slot(d.slots.end), followed: `${d.slots.followed}`,
+    total: d.slots.total && d.slots.total > d.slots.solved ? t("f_slots_total", { n: `${d.slots.total}` }) : "" }));
   if (ref) fact(t("f_ref"), ref.scan ? t("f_ref_v", { t: fmt.slot(ref.slot), s: ref.scan.slice(0, 5) }) : fmt.slot(ref.slot));
   if (d.slots?.solved && !d.product) fact(t("f_tie"), t(`tie_${f.tie || "none"}`));
   if (d.reported) fact(t("f_reported"), `${fmt.range(d.reported)} km${L(d, "reported") ? " (" + L(d, "reported") + ")" : ""}`);

@@ -1,31 +1,31 @@
 {
- "id": "hunga_20220113",
- "event_date": "2022-01-13",
- "onset_utc": "2022-01-13T15:20",
- "onset_en": "published onset at 15:20 UTC on 13 January, by night",
- "onset_ja": "公表されている噴火開始は 1 月 13 日 15:20 UTC (夜間)",
- "reported_km": "14.7-20",
- "reported_en": "published heights (Gupta et al. 2022: 14.7 to 15.4 km mean infrared height, peak 18.0 km; advisories 15.2 to 16.8 km; GVP 20 km; OMPS-LP layer at 18 to 20 km)",
- "reported_ja": "公表値 (Gupta et al. 2022: 赤外の平均高度 14.7〜15.4 km、最大 18.0 km。航空路火山灰情報 15.2〜16.8 km、GVP 20 km、OMPS-LP の層 18〜20 km)",
- "rank": "B",
- "rank_reason_en": "A raw series without temporal screens and without tracking: the numbers are percentiles of all cloud colder than 215 K within 450 km of the vent, convective cloud included.",
- "rank_reason_ja": "時間方向の検査も追跡もしていない、解いたままの系列です。数値は火口から 450 km 以内の 215 K より冷たい雲すべてのパーセンタイルで、対流雲も含みます。",
- "summary_en": "Himawari-8 with GOES-17, 107 slots from 13 January 14:50 to 14 January 08:50 UTC, solved with the settings of the product of 15 January but without the temporal screens and without tracking. The eruption cloud of a slot is taken as the accepted nodes colder than 215 K within 450 km of the vent; about 7,000 km2 of convective cloud with tops at 13 to 15 km surround the vent before the eruption and stay in the statistics. The eruption shows in the slot of 15:20: the 99th percentile jumps from 15.5 to 17.1 km. From 16:10 to 21:00 the median of the cold cloud is 16.3 to 17.1 km and the 90th percentile 18 to 19 km; the 99th percentile is 19.9 to 21.0 km until 18:20. The cold area grows to 122,000 km2 at 23:00. The cloud splits by height: the part at 17 to 18 km moves west and reaches the edge of the grid (180 E) around 00:00 on 14 January, while cloud at 12 to 15 km spreads east and north-east. New pulses follow between 04:10 and 08:10 on 14 January. CALIOP crossed the cloud 23 hours after the onset: the stereo heights lie inside the lidar layer, 1.6 km below its top at 19.7 to 19.9 km.",
- "summary_ja": "ひまわり 8 号と GOES-17 で、1 月 13 日 14:50 から 14 日 08:50 UTC までの 107 観測枠を、15 日のプロダクトと同じ設定で解きました。ただし時間方向の検査と追跡はしていません。各枠の噴煙は、火口から 450 km 以内で 215 K より冷たい採用点としています。噴火の前から雲頂 13〜15 km の対流雲が約 7,000 km2 あり、統計にはこれも入っています。噴火は 15:20 の枠に現れ、99 パーセンタイルが 15.5 km から 17.1 km に上がります。16:10〜21:00 の冷たい雲は中央値 16.3〜17.1 km、90 パーセンタイル 18〜19 km で、99 パーセンタイルは 18:20 まで 19.9〜21.0 km です。冷たい雲の面積は 23:00 に 122,000 km2 まで広がります。雲は高さで分かれ、17〜18 km の部分は西へ動いて 14 日 00:00 ごろ格子の端 (東経 180 度) に達し、12〜15 km の雲は東と北東へ広がります。14 日 04:10〜08:10 には新しい噴出が続きます。噴火開始の 23 時間後に CALIOP がこの雲を横切り、ステレオ高度はライダーの見た層の中、層の上端 (19.7〜19.9 km) の 1.6 km 下にあります。",
- "caveats_en": [
-  "The outline in the maps is the cold mask (accepted nodes colder than 215 K within 450 km of the vent), not a cloud followed from the vent; convective cloud of the same temperature is counted with the eruption cloud.",
-  "A raw series holds isolated false matches at 40 to 60 km; the percentiles are quoted, never the maximum.",
-  "After about 00:00 UTC on 14 January the areas are cut by the western edge of the grid.",
-  "Heights of the thinning cloud are lower limits: in semi-transparent cloud the infrared stereo height lies 1 to 3 km below the lidar top."
- ],
- "caveats_ja": [
-  "地図の輪郭は冷たい雲のマスク (火口から 450 km 以内で 215 K より冷たい採用点) で、火口から追跡した雲ではありません。同じ温度の対流雲も噴煙と一緒に数えています。",
-  "解いたままの系列には 40〜60 km の孤立した誤対応があります。引用するのはパーセンタイルで、最大値ではありません。",
-  "14 日 00:00 UTC ごろ以降の面積は、格子の西の端で切れています。",
-  "薄くなっていく雲の高度は下限です。半透明の雲では、赤外ステレオの高度はライダーの見た上端より 1〜3 km 低くなります。"
- ],
- "check_en": [],
- "check_ja": [],
- "vis_en": null,
- "vis_ja": null
+  "id": "hunga_20220113",
+  "event_date": "2022-01-13",
+  "onset_utc": "2022-01-13T15:20",
+  "onset_en": "published onset at 15:20 UTC on 13 January, by night",
+  "onset_ja": "公表されている噴火開始は 1 月 13 日 15:20 UTC (夜間)",
+  "reported_km": "14.7-20",
+  "reported_en": "published heights (Gupta et al. 2022: 14.7 to 15.4 km mean infrared height, peak 18.0 km; advisories 15.2 to 16.8 km; GVP 20 km; OMPS-LP layer at 18 to 20 km)",
+  "reported_ja": "公表値 (Gupta et al. 2022: 赤外の平均高度 14.7〜15.4 km、最大 18.0 km。航空路火山灰情報 15.2〜16.8 km、GVP 20 km、OMPS-LP の層 18〜20 km)",
+  "rank": "B",
+  "rank_reason_en": "A raw series without temporal screens and without tracking: the numbers are percentiles of all cloud colder than 215 K within 450 km of the vent, convective cloud included.",
+  "rank_reason_ja": "時間方向の検査も追跡もしていない、解いたままの系列です。数値は火口から 450 km 以内の 215 K より冷たい雲すべてのパーセンタイルで、対流雲も含みます。",
+  "summary_en": "Himawari-8 with GOES-17, 107 slots from 13 January 14:50 to 14 January 08:50 UTC, solved with the settings of the product of 15 January but without the temporal screens and without tracking. The eruption cloud of a slot is taken as the accepted nodes colder than 215 K within 450 km of the vent; about 7,000 km2 of convective cloud with tops at 13 to 15 km surround the vent before the eruption and stay in the statistics. The eruption shows in the slot of 15:20: the 99th percentile jumps from 15.5 to 17.1 km. From 16:10 to 21:00 the median of the cold cloud is 16.3 to 17.1 km and the 90th percentile 18 to 19 km; the 99th percentile is 19.9 to 21.0 km until 18:20. The cold area grows to 122,000 km2 at 23:00. The cloud splits by height: the part at 17 to 18 km moves west and reaches the edge of the grid (180 E) around 00:00 on 14 January, while cloud at 12 to 15 km spreads east and north-east. New pulses follow between 04:10 and 08:10 on 14 January. CALIOP crossed the cloud 23 hours after the onset: the stereo heights lie inside the lidar layer, 1.6 km below its top at 19.7 to 19.9 km.",
+  "summary_ja": "ひまわり 8 号と GOES-17 で、1 月 13 日 14:50 から 14 日 08:50 UTC までの 107 観測枠を、15 日のプロダクトと同じ設定で解きました。ただし時間方向の検査と追跡はしていません。各枠の噴煙は、火口から 450 km 以内で 215 K より冷たい採用点としています。噴火の前から雲頂 13〜15 km の対流雲が約 7,000 km2 あり、統計にはこれも入っています。噴火は 15:20 の枠に現れ、99 パーセンタイルが 15.5 km から 17.1 km に上がります。16:10〜21:00 の冷たい雲は中央値 16.3〜17.1 km、90 パーセンタイル 18〜19 km で、99 パーセンタイルは 18:20 まで 19.9〜21.0 km です。冷たい雲の面積は 23:00 に 122,000 km2 まで広がります。雲は高さで分かれ、17〜18 km の部分は西へ動いて 14 日 00:00 ごろ格子の端 (東経 180 度) に達し、12〜15 km の雲は東と北東へ広がります。14 日 04:10〜08:10 には新しい噴出が続きます。噴火開始の 23 時間後に CALIOP がこの雲を横切り、ステレオ高度はライダーの見た層の中、層の上端 (19.7〜19.9 km) の 1.6 km 下にあります。",
+  "caveats_en": [
+    "The outline in the maps is the cold mask (accepted nodes colder than 215 K within 450 km of the vent), not a cloud followed from the vent; convective cloud of the same temperature is counted with the eruption cloud.",
+    "A raw series holds isolated false matches at 40 to 60 km; the percentiles are quoted, never the maximum.",
+    "After about 00:00 UTC on 14 January the areas are cut by the western edge of the grid.",
+    "Heights of the thinning cloud are lower limits: in semi-transparent cloud the infrared stereo height lies 1 to 3 km below the lidar top."
+  ],
+  "caveats_ja": [
+    "地図の輪郭は冷たい雲のマスク (火口から 450 km 以内で 215 K より冷たい採用点) で、火口から追跡した雲ではありません。同じ温度の対流雲も噴煙と一緒に数えています。",
+    "解いたままの系列には 40〜60 km の孤立した誤対応があります。引用するのはパーセンタイルで、最大値ではありません。",
+    "14 日 00:00 UTC ごろ以降の面積は、格子の西の端で切れています。",
+    "薄くなっていく雲の高度は下限です。半透明の雲では、赤外ステレオの高度はライダーの見た上端より 1〜3 km 低くなります。"
+  ],
+  "check_en": [],
+  "check_ja": [],
+  "vis_en": null,
+  "vis_ja": null
 }

@@ -27,5 +27,6 @@
     "追跡した雲の中心が 01:40〜01:50 UTC に 42 km、03:50〜04:00 UTC に 35 km 動きます。別の雲が加わったのか、輪郭が跳んだのかを確かめてください。"
   ],
   "vis_en": "The 0.5 km visible bands gave no result for 01:10 to 03:30 UTC: only a third of the nodes was accepted and their heights spread over the whole sweep, because two views this oblique do not match at that resolution.",
-  "vis_ja": "0.5 km の可視バンドでは 01:10〜03:30 UTC に結果が得られませんでした。採用された点は 3 分の 1 で、その高度は探索範囲全体に散らばっており、これほど斜めの 2 方向の画像はこの解像度では照合できません。"
+  "vis_ja": "0.5 km の可視バンドでは 01:10〜03:30 UTC に結果が得られませんでした。採用された点は 3 分の 1 で、その高度は探索範囲全体に散らばっており、これほど斜めの 2 方向の画像はこの解像度では照合できません。",
+  "vis_chart": false
 }

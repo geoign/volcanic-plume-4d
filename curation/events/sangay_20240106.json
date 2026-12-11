@@ -8,10 +8,10 @@
   "reported_en": "reported heights",
   "reported_ja": "報告値",
   "rank": "A",
-  "rank_reason_en": "Both pulses are followed from the vent and agree with their temperature (0.3 to 0.8 km) and with the visible bands; the flagged jump at 22:40 coincides with the second pulse appearing over the vent.",
-  "rank_reason_ja": "2 回の噴出を火口から追跡でき、温度 (0.3〜0.8 km) や可視バンドと合います。22:40 の中心の跳びは、2 回目の噴煙が火口上に現れた時刻と一致します。",
+  "rank_reason_en": "Both pulses are followed from the vent and agree with their temperature (0.3 to 0.8 km) and with the visible bands; the flagged jump at 22:40 is read here as the change to the second pulse over the vent.",
+  "rank_reason_ja": "2 回の噴出を火口から追跡でき、温度 (0.3〜0.8 km) や可視バンドと合います。22:40 の中心の跳びは、火口上に現れた 2 回目の噴煙へ輪郭が移ったものと読んでいます。",
   "summary_en": "GOES-16 with GOES-18; the onset was at 19:50 UTC, by day. There are two pulses: a cloud of 330 km2 at 12.7 km at 21:10 that drifts west and sinks, and a second one that stands over the vent from about 22:40. At the reference slot, 22:50, the second pulse covers 405 km2 at 14.28 km in the median, 15.07 km at the 90th percentile and 15.46 km at the 99th (coldest pixel 215.4 K); it drifts west and sinks to 11.7 km within an hour. In the reanalysis the coldest pixel of the first pulse (222.3 K) is met at 12.4 km and that of the second (215 K) at 13.5 km, 0.3 to 0.8 km below the stereo medians. 12.2 to 14.0 km were reported, and the tropopause is at 17.42 km.",
-  "summary_ja": "GOES-16 と GOES-18 で解析しました。サンガイの噴火は 19:50 UTC の日中に始まり、噴出は 2 回ありました。1 回目は 21:10 に 330 km2、12.7 km の雲で、西へ流れながら下がります。2 回目は 22:40 ごろから火口上に現れ、基準時刻 22:50 に 405 km2 で中央値 14.28 km、90 パーセンタイル 15.07 km、99 パーセンタイル 15.46 km (最低輝度温度 215.4 K) で、その後西へ流れて1 時間以内に 11.7 km まで下がります。再解析では、1 回目の最低輝度温度 222.3 K は 12.4 km、2 回目の 215 K は 13.5 km に対応し、ステレオの中央値より 0.3〜0.8 km 低い値です。報告値は 12.2〜14.0 km、圏界面は 17.42 km です。",
+  "summary_ja": "GOES-16 と GOES-18 で解析しました。サンガイの噴火は 19:50 UTC の日中に始まり、噴出は 2 回ありました。1 回目は 21:10 に 330 km2、12.7 km の雲で、西へ流れながら下がります。2 回目は 22:40 ごろから火口上に現れ、基準時刻 22:50 に 405 km2 で中央値 14.28 km、90 パーセンタイル 15.07 km、99 パーセンタイル 15.46 km (最低輝度温度 215.4 K) で、その後西へ流れて 1 時間以内に 11.7 km まで下がります。再解析では、1 回目の最低輝度温度 222.3 K は 12.4 km、2 回目の 215 K は 13.5 km に対応し、ステレオの中央値より 0.3〜0.8 km 低い値です。報告値は 12.2〜14.0 km、圏界面は 17.42 km です。",
   "caveats_en": [
     "By day the warm mountain land is not usable as a check; the sea near the coast stands at +0.45 km and the series is not lowered."
   ],

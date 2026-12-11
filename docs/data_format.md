@@ -10,8 +10,8 @@ or an eruption of Volcanoes of the World without a solved event (`kind: "eruptio
 `tropopause_km`, `reported`, `followed`, `solved`, `not_eruption`, `not_fixed`, `vis`, `thumb`, `spark`.
 
 `db/events/<id>.json`, for an event: the texts (`summary`, `caveats`, `check`, `vis`, `rank_reason`,
-each with `_en` and `_ja`), `pair` (satellites, bands, sources), `slots` (counts and first and last
-slot), `reference` (slot and the numbers of the followed cloud in it), `reported` (lowest and highest
+each with `_en` and `_ja`), `pair` (satellites, bands, sources), `slots` (`solved`: slots shown on the page; `total`: slots solved in the series; `followed`: slots in
+which the followed cloud has a height; first and last slot), `reference` (slot and the numbers of the followed cloud in it), `reported` (lowest and highest
 reported height, km), `tropopause`, `flags`, `series` (one array per column of the time series; `slot`
 holds the nominal start of each scan, UTC), `vis` (the same for the visible-band solve), `frames`,
 `figures`, `files`, `attribution_en/ja`. For an eruption: `gvp`, `events` (solved events inside it) and

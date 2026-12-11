@@ -7,9 +7,9 @@
   "reported_km": "15",
   "reported_en": "reported height",
   "reported_ja": "報告値",
-  "rank": "B",
-  "rank_reason_en": "The followed cloud is the thunderstorm anvils; the eruption cloud is read only over the vent against the anvils around it, 1 to 3 km above them from 08:00 to 08:40 UTC.",
-  "rank_reason_ja": "追跡した雲はかなとこ雲です。噴煙は火口上の値を周りのかなとこ雲と比べて読むしかなく、08:00〜08:40 UTC にそれより 1〜3 km 高く立ちました。",
+  "rank": "C",
+  "rank_reason_en": "The followed cloud is the thunderstorm anvils; the eruption cloud is read only over the vent against the anvils around it, 1 to 3 km above them from 08:00 to 08:40 UTC; whether that cloud is the eruption column or a thunderstorm tower is open.",
+  "rank_reason_ja": "追跡した雲はかなとこ雲です。噴煙は火口上の値を周りのかなとこ雲と比べて読むしかなく、08:00〜08:40 UTC にそれより 1〜3 km 高く立ちました。その雲が噴煙柱か雷雲の塔かは決まっていません。",
   "summary_en": "Himawari-8 with Meteosat-8, which sees the volcano at 80 degrees from the zenith. The tracker follows the thunderstorm anvils over East Java, so the outline in the maps and its heights at the reference slot (08:30 UTC, 16.69 km in the median) are not the eruption cloud. Over the vent itself the coldest pixel falls to 182.5 K at 08:00, 12 K colder than anything in the ring 60 to 120 km around it. The accepted nodes within 25 km of the vent stand at 16.1 km at 08:00, 17.1 km at 08:10, 17.2 km at 08:30 and 18.9 km at 08:40, while the anvils around stand at 14.8 to 15.8 km: a cloud 1 to 3 km above the anvils rose over the vent from 08:00 to 08:40. 15 km were reported, and the tropopause was at 16.43 km in the reanalysis.",
   "summary_ja": "ひまわり 8 号と、天頂角 80 度で火山を見る Meteosat-8 の組です。追跡したのは東ジャワ上空のかなとこ雲で、地図の輪郭と基準時刻 (08:30 UTC、中央値 16.69 km) の高度は噴煙のものではありません。火口の上では最も冷たい画素が 08:00 に 182.5 K まで下がり、周り 60〜120 km の輪のどの雲より 12 K 冷たくなりました。火口から 25 km 以内で採用された点は 08:00 に 16.1 km、08:10 に 17.1 km、08:30 に 17.2 km、08:40 に 18.9 km で、周りのかなとこ雲 (14.8〜15.8 km) より 1〜3 km 高い雲が 08:00〜08:40 に火口上に立ち上がりました。報告値は 15 km、再解析の圏界面は 16.43 km です。",
   "caveats_en": [

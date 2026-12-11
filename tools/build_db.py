@@ -671,20 +671,24 @@ def main() -> None:
                 "h_cold": "h_stereo_cold_tenth_km", "h_temp": "h_of_that_temperature_km", "offset": "land_offset_km"}
         rows_ = man.get("series") if man and man.get("series") else track
         series = {k: [(r.get(c) if k in ("slot", "scan") else num(r.get(c))) for r in rows_] for k, c in cols.items() if any(r.get(c) not in (None, "") for r in rows_)}
-        seen = [r for r in rows_ if num(r.get("area_km2"))]
+        seen = [r for r in rows_ if num(r.get("h_p50_km")) is not None]  # slots in which the followed cloud holds accepted nodes (the project counts these)
+        if cur.get("temp_height") is False:  # near-isothermal air: the height of a temperature is not unique, the column would mislead
+            series.pop("h_temp", None)
         if ref is None and s.get("reference"):
             ref = next((r for r in rows_ if r["slot"] == s["reference"]), None)
         reference = None
         if ref:
             reference = {"slot": ref["slot"], "scan": ref.get("scan_utc"), "h_p50": num(ref.get("h_p50_km")), "h_p90": num(ref.get("h_p90_km")), "h_p99": num(ref.get("h_p99_km")),
                          "h_max": num(ref.get("h_max_km")), "area_km2": num(ref.get("area_km2")), "bt_min_K": num(ref.get("bt_min_K")), "h_cold": num(ref.get("h_stereo_cold_tenth_km")),
-                         "h_temp": num(ref.get("h_of_that_temperature_km")), "offset": num(ref.get("land_offset_km")), "centre_km": num(ref.get("centre_km"))}
+                         "h_temp": None if cur.get("temp_height") is False else num(ref.get("h_of_that_temperature_km")), "offset": num(ref.get("land_offset_km")), "centre_km": num(ref.get("centre_km"))}
         vis = None
         folder = Path(s.get("folder", "."))
         if (folder / "vis.csv").exists():
             vrows = table(folder / "vis.csv")
             vis = {k: [(r.get(c) if k in ("slot", "scan") else num(r.get(c))) for r in vrows]
                    for k, c in {"slot": "slot", "scan": "scan_utc", "area": "area_km2", "h_p50": "h_p50_km", "h_p90": "h_p90_km", "h_p99": "h_p99_km", "h_max": "h_max_km"}.items()}
+            if cur.get("vis_chart") is False or sum(v is not None for v in vis["h_p50"]) < 2:
+                vis = None  # the text of the visible band stays; its numbers were taken by hand or from one slot
         tracked = bool(man and any(f["n"] for f in man["frames"])) if man else bool(seen)
         if (folder / "track.csv").exists():
             shutil.copy(folder / "track.csv", REPO / "db" / "tracks" / f"{eid}.csv")
@@ -726,7 +730,7 @@ def main() -> None:
             "check_en": cur.get("check_en", []), "check_ja": cur.get("check_ja", []), "vis_en": cur.get("vis_en"), "vis_ja": cur.get("vis_ja"),
             "pair": {"code": f"{s['platform']}+{s['partner']}", "satellites": sats, "sources": s["sources"], "sources_ja": sources_ja(s["sources"]), "bands": s.get("bands", ""),
                      "reference_is_meteosat": not bt_ok},
-            "slots": {"solved": len(rows_), "followed": len(seen), "measured": sum(1 for r in rows_ if num(r.get("h_p50_km")) is not None), "first": seen[0]["slot"] if seen else None, "last": seen[-1]["slot"] if seen else None,
+            "slots": {"solved": len(rows_), "total": int(num(sm.get("slots")) or 0) or None, "followed": len(seen), "outlined": sum(1 for r in rows_ if num(r.get("area_km2"))), "first": seen[0]["slot"] if seen else None, "last": seen[-1]["slot"] if seen else None,
                       "start": rows_[0]["slot"] if rows_ else None, "end": rows_[-1]["slot"] if rows_ else None},
             "reference": reference, "reported_km": cur.get("reported_km") or sm.get("reported_km") or None,
             "reported": reported_range(cur.get("reported_km") or sm.get("reported_km")), "reported_en": cur.get("reported_en"), "reported_ja": cur.get("reported_ja"),

@@ -9,7 +9,7 @@
   "reported_ja": "報告値",
   "rank": "C",
   "rank_reason_en": "The outline jumps by 41 to 76 km between slots (18:00-18:20 and 00:50-01:00 UTC), the night level is tied only through the sea, and the stereo stays well below the reported 15-20 km.",
-  "rank_reason_ja": "追跡した雲の輪郭が観測枠の間で 41〜76 km 跳び、夜間の高度は海面を通してしか結び付けられず、ステレオ高度は報告値 15〜20 km を大きく下回るためです。",
+  "rank_reason_ja": "追跡した雲の輪郭が観測枠の間で 41〜76 km 跳び (18:00〜18:20 と 00:50〜01:00 UTC)、夜間の高度は海面を通してしか結び付けられず、ステレオ高度は報告値 15〜20 km を大きく下回るためです。",
   "summary_en": "Himawari-9 with GK-2A, both seeing Sheveluch at 67 to 71 degrees from the zenith. The paroxysm began at 13:10 UTC by night, and a cloud colder than 235 K is followed from 13:30 UTC on 10 April to 06:00 UTC on 11 April. At the reference slot (19:00 UTC) the followed cloud covers 511 km2 near the vent, at 10.22 km in the median, 11.60 km at the 90th percentile and 12.38 km at the 99th, with a coldest pixel of 220.0 K. Cloud-free land exists by day only (-0.3 km in the median from 00:50 to 05:00 UTC on 11 April); each night slot is lowered by its own warmest-sea value less 2.9 km, the difference between sea and land by day. 15-20 km were reported, well above the stereo heights; the reanalysis puts the tropopause at 7.80 km.",
   "summary_ja": "ひまわり 9 号と GK-2A の組で、どちらもシベルチを天頂から 67〜71 度の斜めの角度で見ています。激しい噴火は夜間の 13:10 UTC に始まり、235 K より冷たい雲を 4 月 10 日 13:30 UTC から 11 日 06:00 UTC まで追跡しました。基準時刻 (19:00 UTC) の追跡した雲は火口付近の 511 km2 を覆い、中央値 10.22 km、90 パーセンタイル 11.60 km、99 パーセンタイル 12.38 km で、最も冷たい画素は 220.0 K です。雲のない陸地は昼間にしかありません (11 日 00:50〜05:00 UTC の中央値で -0.3 km)。そこで夜間の各観測枠は、その枠で最も暖かい海面の高度から 2.9 km (昼間の海面と陸地の差) を引いた値だけ下げています。報告値は 15〜20 km でステレオ高度を大きく上回り、再解析による圏界面は 7.80 km です。",
   "caveats_en": [

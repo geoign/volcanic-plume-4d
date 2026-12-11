@@ -43,6 +43,9 @@ and in this repository:
 - `curation/events/<id>.json`: the texts of the page in English and Japanese, the rank and its reason,
   the reported heights, the points to check. Written from the documents of the project, by a person or
   an agent; `rank` is one of A, B, C, X.
+  Two optional switches: `"vis_chart": false` leaves out the chart of the automatic visible-band series
+  (where the text quotes numbers taken by hand, or the series holds other cloud); `"temp_height": false`
+  leaves out the height of the cloud temperature (near-isothermal air, where that height is not unique).
 - `curation/volcanoes.csv`: names in both languages, GVP number and region of every volcano.
 - `curation/hold.csv`: events whose analysis is under way (shown as "not attempted yet").
 - `curation/human_review.csv`: verdicts of the owner; a row replaces the rank and marks the event as
@@ -81,6 +84,10 @@ the date of access in `about.html` (both languages share the list of sources).
 
 ## Things that bite
 
+- "Followed" counts the slots in which the followed cloud holds accepted nodes (a height), as the research
+  project does; a slot in which the outline holds cold cloud without a node is not counted. A page shows the
+  slots around the track, not every slot that was solved (`slots.solved` and `slots.total`).
+- The date in a title comes from the name of the trial (often the local date); `onset_utc` is UTC.
 - Longitudes are 0 to 360 in the grids (areas cross the 180th meridian). GeoTIFFs are split at 180 degrees.
 - The pages rewrite `https://gis.ikgm.net/volcanicplume4d/` to `/heavy/` on localhost, which
   `tools/serve.py` maps to the stage. A page that works locally can still fail in public when the
