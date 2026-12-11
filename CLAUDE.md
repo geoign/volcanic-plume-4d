@@ -99,3 +99,7 @@ the date of access in `about.html` (both languages share the list of sources).
   event is then exported again.
 - Two volcanoes closer than 0.35 degrees (Klyuchevskoy and Bezymianny, Mauna Loa and Kilauea) are told
   apart in `tools/build_gvp.py` by the nearest volcano of the table.
+- The viewer keeps the decompressed frames up to a budget (160 MB, 48 MB on a small device; least recently used first out)
+  and fetches a whole series ahead only when it fits that budget. The wheel zooms the 2-D map only after a click on it.
+- `db/` cannot carry `noindex` (GitHub Pages sends no `X-Robots-Tag`, and a project site has no `robots.txt` of its own):
+  only the four HTML pages do.

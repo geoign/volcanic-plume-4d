@@ -47,6 +47,7 @@ addStrings({
   tie_none: { en: "no surface offset applied", ja: "地表による補正なし" },
   f_gvp: { en: "Eruption (GVP)", ja: "噴火 (GVP)" },
   f_gvp_v: { en: "VEI {vei}, {a} to {b}", ja: "VEI {vei}、{a} 〜 {b}" },
+  vei_none: { en: "not assigned", ja: "未付与" },
   f_reported: { en: "Reported height", ja: "報告されている高度" },
   f_tropo: { en: "Tropopause", ja: "圏界面" },
   present: { en: "the present", ja: "継続中" },
@@ -77,6 +78,7 @@ addStrings({
   viewer_scale: { en: "Height", ja: "高度" },
   viewer_time: { en: "Slot", ja: "観測枠" },
   viewer_play: { en: "Play", ja: "再生" },
+  viewer_pause: { en: "Pause", ja: "一時停止" },
   viewer_prev: { en: "Previous slot", ja: "前の枠" },
   viewer_next: { en: "Next slot", ja: "次の枠" },
   viewer_map_label: { en: "Map of the cloud-top heights", ja: "雲頂高度の地図" },
@@ -88,8 +90,8 @@ addStrings({
   viewer_failed: { en: "This slot could not be loaded.", ja: "この枠を読み込めませんでした。" },
   viewer_no_webgl: { en: "The 3-D view needs WebGL, which this browser does not offer.", ja: "3D 表示には WebGL が必要ですが、このブラウザでは使えません。" },
   viewer_caption: {
-    en: "Colours: stereo height of every node where the two images matched. Black line: the cloud followed from the vent. Triangle: the vent. Drag to move, scroll to zoom, double-click to reset.",
-    ja: "色は 2 枚の画像の対応が取れた節点のステレオ高度、黒い線は火口から追跡した雲、三角は火口です。ドラッグで移動、スクロールで拡大縮小、ダブルクリックで元に戻ります。",
+    en: "Colours: stereo height of every node where the two images matched. Black line: the cloud followed from the vent. Triangle: the vent. Drag to move; after a click on the map, scroll to zoom; double-click to reset.",
+    ja: "色は 2 枚の画像の対応が取れた節点のステレオ高度、黒い線は火口から追跡した雲、三角は火口です。ドラッグで移動、地図をクリックしたあとのスクロールで拡大縮小、ダブルクリックで元に戻ります。",
   },
   viewer_caption_bt: { en: " Grey: 10 µm image of the reference satellite (cold is bright).", ja: " 灰色は基準衛星の 10 µm 画像 (冷たいほど明るい) です。" },
   viewer_caption_nobt: {
@@ -125,20 +127,21 @@ addStrings({
   e_solved: { en: "Solved events of this eruption", ja: "この噴火で解いたイベント" },
   e_survey: { en: "Explosive events in the survey", ja: "調査にある爆発的噴火" },
   e_survey_lead: {
-    en: "Events with a reported cloud top of 9 km or more inside this eruption, from the survey of the project (advisories and bulletins), and the pair of geostationary imagers that saw each.",
-    ja: "この噴火の期間にある、雲頂 9 km 以上と報告された爆発的噴火 (本研究の調査による。火山灰情報と報告書から) と、それを見ていた静止衛星の組です。",
+    en: "Explosive events inside this eruption from the survey of the project (advisories and bulletins: the events reported at 9 km or more, and every event of some volcanoes), and the pair of geostationary imagers that saw each.",
+    ja: "この噴火の期間にある爆発的噴火 (本研究の調査による。火山灰情報と報告書から、雲頂 9 km 以上と報告されたものと、一部の火山のすべての噴火) と、それを見ていた静止衛星の組です。",
   },
   e_none: { en: "The survey lists no explosive event for this eruption.", ja: "調査には、この噴火の爆発的噴火はありません。" },
   c_event: { en: "Event", ja: "イベント" },
   c_onset: { en: "Onset (UTC)", ja: "開始 (UTC)" },
   c_reported: { en: "Reported (km)", ja: "報告値 (km)" },
   c_class: { en: "Pair", ja: "衛星の組" },
-  c_sigma: { en: "Expected error (km)", ja: "見込みの誤差 (km)" },
+  c_sigma: { en: "Random error of the infrared stereo (km)", ja: "赤外ステレオの偶然誤差 (km)" },
   class_good: { en: "good", ja: "良い" },
   class_oblique: { en: "oblique view", ja: "斜めから" },
-  class_weak: { en: "short baseline", ja: "基線が短い" },
+  class_weak: { en: "expected error above 2 km", ja: "見込みの誤差が 2 km 超" },
   class_limb: { en: "near the limb", ja: "縁に近い" },
   class_account: { en: "not readable by this project today", ja: "本研究では現在読めない" },
+  class_account_held: { en: "readable with the project's KMA account, daily quota", ja: "本研究の KMA のアカウントで取得可、1 日の上限あり" },
   class_none: { en: "no pair", ja: "組なし" },
   hold_note: { en: "This event is being worked on; its page will be filled when the analysis is done.", ja: "この噴火は解析中です。解析が済みしだいページを埋めます。" },
 });
@@ -156,6 +159,11 @@ function rankPanel(d) {
 function tile(label, value, unit, sub) {
   return el("div", { class: "tile" }, el("div", { class: "label", text: label }),
     el("div", { class: "value" }, value, unit ? el("span", { class: "unit", text: unit }) : null), sub ? el("div", { class: "sub", text: sub }) : null);
+}
+function tropoSource(tp) {
+  if (!tp?.source) return null;
+  const kind = ["reanalysis", "radiosonde"].includes(tp.source) ? t(`tile_tropo_sub_${tp.source}`) : tp.source;
+  return tp.station ? `${kind} ${tp.station}` : kind;
 }
 function gvpLink(n) { return `https://volcano.si.edu/volcano.cfm?vn=${n}`; }
 function period(g) { return `${fmt.date(g.start)} – ${g.ongoing ? t("present") : fmt.date(g.end)}`; }
@@ -188,7 +196,7 @@ async function eventPage(d) {
     if (ref.bt_min_K != null) tiles.push(tile(t("tile_bt"), fmt.num(ref.bt_min_K), "K", at));
   }
   if (d.reported) tiles.push(tile(t("reported"), fmt.range(d.reported), "km", t("tile_reported_sub")));
-  if (d.tropopause?.km != null) tiles.push(tile(t("tropopause"), fmt.num(d.tropopause.km), "km", d.tropopause.source ? t(`tile_tropo_sub_${d.tropopause.source}`) : null));
+  if (d.tropopause?.km != null) tiles.push(tile(t("tropopause"), fmt.num(d.tropopause.km), "km", tropoSource(d.tropopause)));
   if (tiles.length) {
     if (f.not_eruption && ref) out.push(el("p", { class: "beta-note", text: t("outline_note") }));
     out.push(el("div", { class: "tiles" }, tiles));
@@ -241,7 +249,7 @@ async function eventPage(d) {
     }));
   }
   if (s.centre_km) todo.push(() => lineChart(hostOf(false), { title: t("ch_dist"), unit: "km", digits: 0, xKind: "utc", sync, yMin: 0, series: [{ name: t("ch_dist"), color: "--series-1", pts: pts("centre_km") }] }));
-  if (d.vis?.slot?.length) {
+  if (d.vis?.slot?.length && d.vis.h_p50.some((v) => v != null)) {
     const vx = d.vis.slot.map(slotMs), vp = (key) => d.vis[key].map((v, i) => [vx[i], v]);
     todo.push(() => lineChart(hostOf(!s.h_p50), {
       title: t("ch_vis"), unit: "km", xKind: "utc", height: s.h_p50 ? 230 : 280,
@@ -287,9 +295,9 @@ async function eventPage(d) {
   if (ref) fact(t("f_ref"), ref.scan ? t("f_ref_v", { t: fmt.slot(ref.slot), s: ref.scan.slice(0, 5) }) : fmt.slot(ref.slot));
   if (d.slots?.solved && !d.product) fact(t("f_tie"), t(`tie_${f.tie || "none"}`));
   if (d.reported) fact(t("f_reported"), `${fmt.range(d.reported)} km${L(d, "reported") ? " (" + L(d, "reported") + ")" : ""}`);
-  if (d.tropopause?.km != null) fact(t("f_tropo"), `${fmt.num(d.tropopause.km, 2)} km${d.tropopause.source ? " (" + t(`tile_tropo_sub_${d.tropopause.source}`) + ")" : ""}`);
-  if (d.gvp) fact(t("f_gvp"), d.gvp.listed ? el("a", { href: `event.html?id=gvp_${d.gvp.eruption}`, text: t("f_gvp_v", { vei: d.gvp.vei ?? "?", a: fmt.date(d.gvp.start), b: d.gvp.ongoing ? t("present") : fmt.date(d.gvp.end) }) })
-    : t("f_gvp_v", { vei: d.gvp.vei ?? "?", a: fmt.date(d.gvp.start), b: d.gvp.ongoing ? t("present") : fmt.date(d.gvp.end) }));
+  if (d.tropopause?.km != null) fact(t("f_tropo"), `${fmt.num(d.tropopause.km, 2)} km${tropoSource(d.tropopause) ? " (" + tropoSource(d.tropopause) + ")" : ""}`);
+  if (d.gvp) fact(t("f_gvp"), d.gvp.listed ? el("a", { href: `event.html?id=gvp_${d.gvp.eruption}`, text: t("f_gvp_v", { vei: d.gvp.vei ?? t("vei_none"), a: fmt.date(d.gvp.start), b: d.gvp.ongoing ? t("present") : fmt.date(d.gvp.end) }) })
+    : t("f_gvp_v", { vei: d.gvp.vei ?? t("vei_none"), a: fmt.date(d.gvp.start), b: d.gvp.ongoing ? t("present") : fmt.date(d.gvp.end) }));
   out.push(el("h2", { text: t("h_facts") }), el("div", { class: "panel" }, facts), ...sourcesBlock(d));
 
   page.replaceChildren(...out.filter(Boolean));
@@ -315,7 +323,7 @@ async function eruptionPage(d) {
   const fact = (k, ...v) => facts.append(el("dt", { text: k }), el("dd", {}, ...v));
   fact(t("f_volcano"), L(d.volcano, "name"), " (", el("a", { href: gvpLink(d.volcano.gvp_number), rel: "noopener", text: t("f_gvp_no", { n: `${d.volcano.gvp_number}` }) }), ")");
   fact(t("f_vent"), fmt.lonlat(d.vent[0], d.vent[1]));
-  fact(t("f_gvp"), t("f_gvp_v", { vei: d.gvp.vei ?? "?", a: fmt.date(d.gvp.start), b: d.gvp.ongoing ? t("present") : fmt.date(d.gvp.end) }));
+  fact(t("f_gvp"), t("f_gvp_v", { vei: d.gvp.vei ?? t("vei_none"), a: fmt.date(d.gvp.start), b: d.gvp.ongoing ? t("present") : fmt.date(d.gvp.end) }));
   out.push(el("h2", { text: t("h_facts") }), el("div", { class: "panel" }, facts));
   out.push(el("h2", { text: t("e_survey") }), el("p", { class: "lead", text: t("e_survey_lead") }));
   if (d.candidates.length) {
@@ -324,7 +332,7 @@ async function eruptionPage(d) {
       el("tbody", {}, d.candidates.map((c) => el("tr", {},
         el("td", {}, d.events.includes(c.event) ? el("a", { href: `event.html?id=${encodeURIComponent(c.event)}`, text: c.event }) : c.event),
         el("td", { class: "n", text: c.onset_utc.replace("T", " ") }), el("td", { class: "n", text: c.reported_km }),
-        el("td", { text: c.pair ? `${c.pair} (${t(`class_${c.class}`)})` : c.best_of_all ? `${c.best_of_all.split(" (")[0]} (${t("class_account")})` : t("class_none") }),
+        el("td", { text: c.pair ? `${c.pair} (${t(`class_${c.class}`)})` : c.best_of_all ? `${c.best_of_all.split(" (")[0]} (${t(d.code === "account_held" && c.best_of_all.includes("account (KMA)") ? "class_account_held" : "class_account")})` : t("class_none") }),
         el("td", { class: "n", text: c.sigma_ir_km || (c.best_of_all.match(/, ([\d.]+) km;/) || [])[1] || "" })))))));
   } else out.push(el("p", { class: "muted", text: t("e_none") }));
   out.push(...sourcesBlock(d));

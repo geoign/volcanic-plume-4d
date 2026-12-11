@@ -204,6 +204,7 @@ export function chrome(active) {
     el("p", {}, `${t("footer_cite")}: ${citation()}`),
     el("p", {}, `© ${YEAR} ${AUTHOR[LANG]}  ·  `, el("a", { href: REPO_URL, text: "GitHub" }))));
   for (const n of document.querySelectorAll("[data-i18n]")) n.textContent = t(n.dataset.i18n);
+  for (const n of document.querySelectorAll("[data-i18n-label]")) n.setAttribute("aria-label", t(n.dataset.i18nLabel));
   const note = document.getElementById("beta-note");
   if (note) { note.className = "beta-note"; note.textContent = t("beta_note"); }
 }

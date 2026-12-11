@@ -160,10 +160,9 @@ function render() {
   document.getElementById("options").hidden = !list.length;
   if (!list.length) { out.replaceChildren(el("p", { class: "muted", text: t("cmp_empty") })); return; }
 
-  const withSeries = list.filter((d) => d.series?.slot?.length && d.series[state.measure]);
   const sync = new Sync();
   const xLabel = t(state.align === "onset" ? "cmp_x_onset" : "cmp_x_first");
-  const series = (key, clean) => withSeries.filter((d) => d.series[key]).map((d) => {
+  const series = (key, clean) => list.filter((d) => d.series?.slot?.length && d.series[key]?.some((v) => v != null)).map((d) => {
     const x = clock(d);
     return { name: shortTitle(d), color: colourOf(d.id), pts: d.series[key].map((v, i) => [x[i], clean ? clean(v) : v]) };
   });
@@ -196,7 +195,9 @@ function render() {
     rows: list.map((d) => ({ name: shortTitle(d), color: colourOf(d.id), p50: d.flags?.not_eruption ? null : d.reference?.h_p50, p99: d.flags?.not_eruption ? null : d.reference?.h_p99,
       tropopause: d.tropopause?.km, reported: d.reported })) });
   footprints(shapesHost, list).then((info) => {
-    shapesNote.textContent = info ? t("cmp_shapes_sub", { km: info.km.toLocaleString("en-US"), vmax: `${info.vmax}` }) : t("chart_empty");
+    // The credit of every satellite pair drawn stands with the maps.
+    const credits = [...new Set(list.filter((d) => d.frames && d.reference).map((d) => L(d, "attribution")).filter(Boolean))].join(" ");
+    shapesNote.textContent = info ? `${t("cmp_shapes_sub", { km: info.km.toLocaleString("en-US"), vmax: `${info.vmax}` })} ${credits}` : t("chart_empty");
   });
 }
 
@@ -206,7 +207,7 @@ async function add(id) {
     try { state.data.set(id, await getJSON(`db/events/${id}.json`)); } catch (e) { return; }
   }
   const d = state.data.get(id);
-  if (d.kind !== "event" || d.hold) return;
+  if (d.kind !== "event" || d.hold || state.ids.includes(id) || state.ids.length >= MAX) return;
   state.ids.push(id); assignSlot(id);
 }
 
@@ -221,11 +222,14 @@ async function add(id) {
     if (group.children.length) pick.append(group);
   }
   pick.addEventListener("change", async () => { const id = pick.value; pick.value = ""; if (id) { await add(id); save(); render(); } });
+  document.getElementById("align").setAttribute("aria-label", t("cmp_align"));
+  document.getElementById("measure").setAttribute("aria-label", t("cmp_measure"));
   seg(document.getElementById("align"), [["first", t("cmp_align_first")], ["onset", t("cmp_align_onset")]], state.align, (v) => { state.align = v; render(); });
   seg(document.getElementById("measure"), [["h_p50", t("median")], ["h_p99", t("p99")]], state.measure, (v) => { state.measure = v; render(); });
   let ids = (new URLSearchParams(location.search).get("ids") || "").split(",").filter((x) => /^[\w-]+$/.test(x));
   if (!ids.length) { try { ids = JSON.parse(sessionStorage.getItem(PICK_KEY) || "[]"); } catch (e) { ids = []; } }
-  for (const id of ids.slice(0, MAX)) await add(id);
+  ids = (Array.isArray(ids) ? ids : []).filter((x) => typeof x === "string" && /^[\w-]+$/.test(x));
+  for (const id of ids) await add(id);  // add() stops at six
   save();
   render();
 })();

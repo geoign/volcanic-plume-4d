@@ -80,6 +80,7 @@ export function lineChart(host, o) {
   let yTicks;
   if (log) {
     yLo = 10 ** Math.floor(Math.log10(yLo)); yHi = 10 ** Math.ceil(Math.log10(yHi));
+    if (yLo === yHi) yHi *= 10;
     yTicks = [];
     for (let v = yLo; v <= yHi * 1.0001; v *= 10) yTicks.push(v);
   } else {
@@ -92,6 +93,13 @@ export function lineChart(host, o) {
   }
   const H = o.height ?? 230;
   const spacing = xs.length > 1 ? Math.min(...xs.slice(1).map((v, i) => v - xs[i])) : 1;
+  // With an x axis per series, a series answers the cursor within half of its own median step.
+  const reach = series.map((s) => {
+    const v = s.pts.filter((q) => q[1] != null).map((q) => q[0]);
+    if (v.length < 2) return spacing;
+    const d = v.slice(1).map((a, i) => a - v[i]).sort((a, b) => a - b);
+    return Math.max(spacing, d[Math.floor(d.length / 2)] * 0.51);
+  });
   let state = null;
 
   function draw() {
@@ -221,7 +229,7 @@ export function lineChart(host, o) {
         if (!p && o.ownX) {
           const own = s.pts.filter((q) => q[1] != null);
           const xn = nearest(own.map((q) => q[0]), x);
-          p = own.find((q) => q[0] === xn && Math.abs(xn - x) <= (o.tolerance ?? spacing));
+          p = own.find((q) => q[0] === xn && Math.abs(xn - x) <= (o.tolerance ?? reach[i]));
         }
         if (p && p[1] != null && !(log && p[1] <= 0)) {
           dots[i].setAttribute("cx", X(p[0])); dots[i].setAttribute("cy", Y(p[1])); dots[i].setAttribute("visibility", "visible");
@@ -312,7 +320,8 @@ export function rangeChart(host, o) {
     const W = Math.max(280, Math.floor(plot.clientWidth || 600)), rowH = 30;
     const labelW = Math.min(230, Math.max(110, W * 0.3)), m = { l: labelW, r: 20, t: 6, b: 26 };
     const H = m.t + rows.length * rowH + m.b, pw = W - m.l - m.r, X = (v) => m.l + (v / hi) * pw;
-    const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "img", "aria-label": o.title });
+    // A group, not an image: its rows take the keyboard focus and must be read out.
+    const svg = svgEl("svg", { viewBox: `0 0 ${W} ${H}`, height: H, role: "group", "aria-label": o.title });
     for (const v of ticks) {
       svg.append(svgEl("line", { class: "grid", x1: X(v), x2: X(v), y1: m.t, y2: H - m.b }));
       const txt = svgEl("text", { x: X(v), y: H - m.b + 15, "text-anchor": "middle" });

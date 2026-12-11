@@ -43,11 +43,14 @@ addStrings({
   map_attr: { en: "Coastline: GSHHG (Wessel and Smith, 1996)", ja: "海岸線: GSHHG (Wessel and Smith, 1996)" },
   spark_label: { en: "Median and 99th percentile of the followed cloud over time", ja: "追跡した雲の中央値と 99 パーセンタイルの推移" },
   ongoing: { en: "present", ja: "継続中" },
+  map_label: { en: "Map of the eruptions", ja: "噴火の分布図" },
 });
 chrome("catalogue");
 
 const PICK_KEY = "vp4d-compare";
-const picks = new Set(JSON.parse(sessionStorage.getItem(PICK_KEY) || "[]"));
+let saved = [];
+try { saved = JSON.parse(sessionStorage.getItem(PICK_KEY) || "[]"); } catch (e) { saved = []; }
+const picks = new Set((Array.isArray(saved) ? saved : []).filter((id) => typeof id === "string" && /^[\w-]+$/.test(id)));
 const state = { q: "", region: "", sat: "", ranks: new Set(RANK_ORDER), sort: "date" };
 let index = null, map = null, layer = null;
 
@@ -102,7 +105,7 @@ function card(e) {
         e.product ? el("span", { class: "flag", text: t("flag_product") }) : null,
         e.not_eruption ? el("span", { class: "flag", text: t("flag_not_eruption") }) : null,
         e.not_fixed ? el("span", { class: "flag", text: t("flag_not_fixed") }) : null,
-        e.followed || e.vis ? el("label", { class: "pick" }, box, t("card_compare")) : null)));
+        e.followed > 0 && "ABC".includes(e.rank) ? el("label", { class: "pick" }, box, t("card_compare")) : null)));
 }
 
 function quietRow(e) {
@@ -161,14 +164,14 @@ function drawMarkers(shown) {
     const rank = best(g), solid = "ABC".includes(rank), e0 = g[0];
     const lon = e0.lon < -25 ? e0.lon + 360 : e0.lon;
     const m = L_.circleMarker([e0.lat, lon], {
-      radius: 5 + Math.min(7, Math.sqrt(g.length) * 1.6), weight: solid ? 1.5 : 1.5, color: solid ? cssVar("--surface") : cssVar(`--rank-${rank.toLowerCase()}`),
+      radius: 5 + Math.min(7, Math.sqrt(g.length) * 1.6), weight: 1.5, color: solid ? cssVar("--surface") : cssVar(`--rank-${rank.toLowerCase()}`),
       fillColor: cssVar(`--rank-${rank.toLowerCase()}`), fillOpacity: solid ? 0.95 : 0.12, dashArray: rank === "X" ? "3 3" : null,
     });
     const box = el("div", {}, el("strong", { text: L(e0, "volcano") }), el("span", { class: "muted", text: `  ${t("map_events", { n: `${g.length}` })}` }),
       el("ul", { class: "popup-list" }, g.sort((a, b) => RANK_ORDER.indexOf(a.rank) - RANK_ORDER.indexOf(b.rank) || b.date.localeCompare(a.date))
         .map((e) => el("li", {}, rankBadge(e.rank), " ", el("a", { href: `event.html?id=${encodeURIComponent(e.id)}`, text: e.kind === "eruption" ? L(e, "title") : fmt.date(e.date) })))));
     m.bindPopup(box, { maxWidth: 320 });
-    m.bindTooltip(L(e0, "volcano"));
+    m.bindTooltip(el("span", { text: L(e0, "volcano") }));
     layer.addLayer(m);
   }
 }

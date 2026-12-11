@@ -55,7 +55,7 @@ MONTHS = "January February March April May June July August September October No
 PAIR_CLASS = {
     "good": ("both views within 70 degrees of the zenith", "2 機とも天頂角 70 度以内"),
     "oblique": ("one view between 70 and 78 degrees from the zenith", "片方の天頂角が 70〜78 度"),
-    "weak": ("a short baseline: expected error above 2 km", "基線が短く、見込みの誤差が 2 km を超える"),
+    "weak": ("expected error above 2 km: a short baseline or uncertain navigation", "基線が短いか航法の誤差が大きく、見込みの誤差が 2 km を超える"),
     "limb": ("one view between 78 and 82 degrees from the zenith, near the limb", "片方が天頂角 78〜82 度で地球の縁に近い"),
 }
 
@@ -99,7 +99,7 @@ def attribution(sources: str, year: int) -> tuple[str, str]:
     agencies = set(re.findall(r"\((\w+)\)", sources))
     whose = "either agency" if len(agencies) == 2 else "that agency" if len(agencies) == 1 else "these agencies"
     en = f"Derived in this work from {sources} data; not an official product of {whose}."
-    ja = f"本研究で {sources_ja(sources)} のデータから導出したもので、これらの機関の公式プロダクトではありません。"
+    ja = f"本研究で {sources_ja(sources)} のデータから導出したもので、{'この機関' if len(agencies) == 1 else 'これらの機関'}の公式プロダクトではありません。"
     if "EUMETSAT" in agencies:
         en += f" Contains modified EUMETSAT Meteosat data {year}."
         ja += f" Contains modified EUMETSAT Meteosat data {year}."
@@ -643,7 +643,7 @@ def main() -> None:
             if int(e["volcano_number"]) != number:
                 continue
             start = date.fromisoformat((e["start"] + "-01-01")[:10] if len(e["start"]) < 10 else e["start"])
-            end = today if e["ongoing"] else date.fromisoformat((e["end"] + "-12-28")[:10] if len(e["end"]) < 10 else e["end"])
+            end = today if e["ongoing"] else date.fromisoformat(e["end"] + ("-12-28" if len(e["end"]) == 4 else "-28") if len(e["end"]) < 10 else e["end"])
             if start - timedelta(days=3) <= day <= end + timedelta(days=3):
                 return e
         return None
@@ -734,7 +734,8 @@ def main() -> None:
                       "start": rows_[0]["slot"] if rows_ else None, "end": rows_[-1]["slot"] if rows_ else None},
             "reference": reference, "reported_km": cur.get("reported_km") or sm.get("reported_km") or None,
             "reported": reported_range(cur.get("reported_km") or sm.get("reported_km")), "reported_en": cur.get("reported_en"), "reported_ja": cur.get("reported_ja"),
-            "tropopause": {"km": num(tp.get("tropopause_km") or s.get("tropopause_km")), "source": tp.get("tropopause_source") or s.get("tropopause_source"),
+            "tropopause": {"km": num(tp.get("tropopause_km") or s.get("tropopause_km")), "source": (tp.get("tropopause_source") or s.get("tropopause_source") or "").split(" ", 1)[0] or None,
+                           "station": ((tp.get("tropopause_source") or "").split(" ", 1) + [None])[1],
                            "sonde": tp.get("sonde_station") or None} if (tp.get("tropopause_km") or s.get("tropopause_km")) else None,
             "flags": {"followed": bool(seen), "tracked": tracked, "not_eruption": bool(sm.get("not_eruption")), "not_fixed": bool(sm.get("not_fixed")), "tie": tie},
             "series": series, "vis": vis, "frames": frames, "figures": figures, "files": files, "attribution_en": att_en, "attribution_ja": att_ja,
@@ -809,40 +810,44 @@ def main() -> None:
             rank, code = "N", "not_attempted"
             cls = PAIR_CLASS[e["best_class"]]
             reason_en = (f"Not attempted yet. The survey of the project lists {n} explosive event{'s' if n != 1 else ''} of this eruption since July 2015"
-                         f"{' (highest reported cloud top ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}; {readable} of them "
-                         f"{'have' if readable != 1 else 'has'} a pair of imagers that can be read today (best: {e['best_pair']}; {cls[0]}).")
+                         f"{' (highest reported cloud top ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}; "
+                         f"{'it has' if n == 1 else f'{readable} of them ' + ('have' if readable != 1 else 'has')} a pair of imagers that can be read today "
+                         f"(best: {e['best_pair']}; {cls[0]}).")
             reason_ja = (f"未解析です。本研究の調査では、この噴火について 2015 年 7 月以降の爆発的噴火が {n} 件あり"
-                         f"{' (報告された雲頂は最高 ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}、うち {readable} 件は現在読める衛星の組で見えています "
-                         f"(最良の組: {e['best_pair']}、{cls[1]})。")
+                         f"{' (報告された雲頂は最高 ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}、{'これは' if n == 1 else f'うち {readable} 件は'}現在読める衛星の組で見えています "
+                         f"(最良の組: {sources_ja(e['best_pair'])}、{cls[1]})。")
         elif held:
             rank, code = "N", "account_held"
             reason_en = (f"Not attempted yet. The survey of the project lists {n} explosive event{'s' if n != 1 else ''} of this eruption since July 2015"
-                         f"{' (highest reported cloud top ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}; {len(held)} of them "
+                         f"{' (highest reported cloud top ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}; {'all of them' if len(held) == n and n > 1 else f'{len(held)} of them'} "
                          f"{'were' if len(held) != 1 else 'was'} seen by Himawari and GK-2A before February 2023. Those GK-2A images come from the KMA archive, "
-                         f"which the project can use with its account (a daily quota applies; a short baseline: expected error above 2 km).")
+                         f"which the project can use with its account (a daily quota applies).")
             reason_ja = (f"未解析です。本研究の調査では、この噴火について 2015 年 7 月以降の爆発的噴火が {n} 件あり"
-                         f"{' (報告された雲頂は最高 ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}、うち {len(held)} 件は 2023 年 2 月より前の"
+                         f"{' (報告された雲頂は最高 ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}、{'そのすべてが' if len(held) == n and n > 1 else f'うち {len(held)} 件は'} 2023 年 2 月より前の"
                          f"ひまわりと GK-2A の組で見えています。この時期の GK-2A の画像は KMA のアーカイブにあり、本研究のアカウントで取得できます "
-                         f"(1 日の上限あり。基線が短く、見込みの誤差は 2 km を超えます)。")
+                         f"(1 日の上限あり)。")
         elif n:
             rank, code = "X", "account" if account else "no_pair"
             if account:
                 reason_en = (f"No pair of imagers that this project can read. The survey lists {n} explosive event{'s' if n != 1 else ''} of this eruption since July 2015; "
-                             f"the pairs that saw {'them' if n != 1 else 'it'} ({'; '.join(pairs_acc)}) need images that are out of reach ({'; '.join(need_en)}).")
-                reason_ja = (f"本研究で読める衛星の組がありません。調査では 2015 年 7 月以降の爆発的噴火が {n} 件ありますが、それを見ていた組 ({'、'.join(pairs_acc)}) の画像は"
+                             f"the {'pairs' if len(pairs_acc) != 1 else 'pair'} that saw {'them' if n != 1 else 'it'} ({'; '.join(pairs_acc)}) "
+                             f"{'need' if len(pairs_acc) != 1 else 'needs'} images that are out of reach ({'; '.join(need_en)}).")
+                reason_ja = (f"本研究で読める衛星の組がありません。調査では 2015 年 7 月以降の爆発的噴火が {n} 件ありますが、それを見ていた組 ({'、'.join(sources_ja(x) for x in pairs_acc)}) の画像は"
                              f"本研究では使えません ({'、'.join(need_ja)})。")
             else:
-                reason_en = f"No second geostationary view: the {n} explosive event{'s' if n != 1 else ''} of the survey were seen by one imager only."
+                reason_en = f"No second geostationary view: the {n} explosive event{'s' if n != 1 else ''} of the survey {'were' if n != 1 else 'was'} seen by one imager only."
                 reason_ja = f"2 機目の静止衛星の視野がありません。調査にある {n} 件の爆発的噴火は 1 機からしか見えていません。"
         else:
             rank, code = "X", "no_event"
             st = e["start_class"]
             pair_en = (f" A pair of imagers that can be read today saw the volcano ({e['start_pair']}; {PAIR_CLASS[st][0]})." if st in PAIR_CLASS
-                       else " On the first day of that time no pair of imagers that this project can read saw the volcano.")
-            pair_ja = (f" 現在読める衛星の組 ({e['start_pair']}、{PAIR_CLASS[st][1]}) はこの火山を見ています。" if st in PAIR_CLASS
-                       else " この期間の初日には、本研究で読める衛星の組はこの火山を見ていません。")
-            reason_en = "The survey of the project found no explosive event of this eruption with a cloud top of 9 km or more since July 2015, so there is nothing to solve." + pair_en
-            reason_ja = "本研究の調査では、この噴火について 2015 年 7 月以降に雲頂 9 km 以上の爆発的噴火が見つかっておらず、解析の対象がありません。" + pair_ja
+                       else " At the start of the eruption (in July 2015, if it began earlier) no pair of imagers that this project can read saw the volcano.")
+            pair_ja = (f"現在読める衛星の組 ({sources_ja(e['start_pair'])}、{PAIR_CLASS[st][1]}) はこの火山を見ています。" if st in PAIR_CLASS
+                       else "噴火の開始時 (それより前に始まった噴火では 2015 年 7 月) には、本研究で読める衛星の組はこの火山を見ていません。")
+            reason_en = ("The survey of the project lists no explosive event of this eruption since July 2015 (it holds the events reported at 9 km or more, and every event "
+                         "of some volcanoes), so there is nothing to solve.") + pair_en
+            reason_ja = ("本研究の調査には、この噴火の 2015 年 7 月以降の爆発的噴火がなく、解析の対象がありません "
+                         "(調査の対象は、雲頂 9 km 以上と報告された噴火と、一部の火山のすべての噴火です)。") + pair_ja
         first = date.fromisoformat((e["start"] + "-01-01")[:10] if len(e["start"]) < 10 else e["start"])
         page = {"id": f"gvp_{e['eruption']}", "kind": "eruption", "title_en": f"{vol['name_en']}, eruption of {e['start'][:4]}{'' if e['start'][:4] == e['end'][:4] and not e['ongoing'] else ' to ' + ('the present' if e['ongoing'] else e['end'][:4])}",
                 "title_ja": f"{vol['name_ja']} {e['start'][:4]} 年{'' if e['start'][:4] == e['end'][:4] and not e['ongoing'] else '〜' + ('継続中' if e['ongoing'] else e['end'][:4] + ' 年')}の噴火",
@@ -871,7 +876,7 @@ def main() -> None:
         f.write("# VolcanicPlume4D database: one row per entry. rank: A validly analysed, B partly analysed, C needs a check by a person, N not attempted yet, "
                 "X could not be analysed. Heights [km above sea level] are those of the followed cloud at the reference slot.\n")
         w = csv.writer(f, lineterminator="\n")
-        w.writerow(["id", "kind", "volcano", "gvp_volcano_number", "gvp_eruption_number", "vei", "date", "lon", "lat", "rank", "review", "satellites", "reference_slot_utc",
+        w.writerow(["id", "kind", "volcano", "gvp_volcano_number", "gvp_eruption_number", "vei", "date", "lon", "lat", "rank", "review", "pair", "reference_slot_utc",
                     "h_p50_km", "h_p90_km", "h_p99_km", "area_km2", "bt_min_K", "tropopause_km", "reported_km", "slots_solved", "slots_followed", "reason"])
         for r in entries:
             ref = r["ref"] or {}

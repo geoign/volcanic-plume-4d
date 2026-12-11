@@ -11,17 +11,25 @@ export class FrameStore {
     this.n = frames.grid.nx * frames.grid.ny;
     this.cache = new Map();
     this.hasBt = frames.layers.includes("bt");
+    // Decompressed frames are kept up to a budget (least recently used first out), so that a long series does not fill the memory of a phone.
+    const per = this.n * (this.hasBt ? 4 : 3);
+    const small = (navigator.deviceMemory && navigator.deviceMemory <= 4) || Math.min(screen.width, screen.height) < 600;
+    this.max = Math.max(6, Math.floor((small ? 48e6 : 160e6) / per));
+    this.fits = frames.slots.length <= this.max;
   }
   get(i) {
-    if (!this.cache.has(i)) {
+    const hit = this.cache.get(i);
+    if (hit) { this.cache.delete(i); this.cache.set(i, hit); }
+    else {
       this.cache.set(i, (async () => {
         const r = await fetch(heavy(this.f.base + this.f.slots[i].f));
         if (!r.ok) throw new Error(`frame ${this.f.slots[i].f}: HTTP ${r.status}`);
         const buf = await new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
         const n = this.n;
-        if (buf.byteLength < n * 3) throw new Error(`frame ${this.f.slots[i].f}: ${buf.byteLength} bytes`);
+        if (buf.byteLength < n * (this.hasBt ? 4 : 3)) throw new Error(`frame ${this.f.slots[i].f}: ${buf.byteLength} bytes`);
         return { h: new Uint16Array(buf, 0, n), cls: new Uint8Array(buf, n * 2, n), bt: this.hasBt ? new Uint8Array(buf, n * 3, n) : null };
       })().catch((e) => { this.cache.delete(i); throw e; }));
+      for (const k of this.cache.keys()) { if (this.cache.size <= this.max) break; this.cache.delete(k); }
     }
     return this.cache.get(i);
   }
@@ -51,7 +59,7 @@ export async function mountViewer(host, event, opts = {}) {
   const latMid = g.lat0 - (g.dlat * g.ny) / 2, ax = Math.cos((latMid * Math.PI) / 180) * g.dlon, ay = g.dlat;
   const vent = event.vent;
   let coast = [];
-  getJSON(heavy(F.coast)).then((c) => { coast = c; redraw(); }).catch(() => {});
+  getJSON(heavy(F.coast)).then((c) => { coast = c; scene3?.addCoast?.(); redraw(); }).catch(() => {});
 
   const state = {
     i: Math.max(0, F.slots.findIndex((s) => s.t === (event.reference?.slot ?? "")), 0),
@@ -73,7 +81,7 @@ export async function mountViewer(host, event, opts = {}) {
     el("label", {}, chkAll, t("viewer_all_nodes")),
     btLabel,
     exagWrap);
-  const canvas = el("canvas", { "aria-label": t("viewer_map_label") });
+  const canvas = el("canvas", { role: "img", "aria-label": t("viewer_map_label") });
   const three = el("div", { class: "three", hidden: true });
   const readout = el("div", { class: "readout", hidden: true });
   const msg = el("div", { class: "msg", text: t("loading") });
@@ -181,11 +189,13 @@ export async function mountViewer(host, event, opts = {}) {
     readout.textContent = parts.join("  ·  ");
     readout.hidden = false;
   });
-  canvas.addEventListener("pointerleave", () => { readout.hidden = true; });
-  let drag = null;
-  canvas.addEventListener("pointerdown", (ev) => { drag = { x: ev.clientX, y: ev.clientY, ox: view.ox, oy: view.oy }; canvas.setPointerCapture(ev.pointerId); });
-  canvas.addEventListener("pointerup", () => { drag = null; });
+  // The wheel zooms only after a click on the map (or with Ctrl), so that scrolling the page past the map is not caught.
+  let drag = null, armed = false;
+  canvas.addEventListener("pointerleave", () => { readout.hidden = true; armed = false; });
+  canvas.addEventListener("pointerdown", (ev) => { armed = true; drag = { x: ev.clientX, y: ev.clientY, ox: view.ox, oy: view.oy }; canvas.setPointerCapture(ev.pointerId); });
+  for (const type of ["pointerup", "pointercancel", "lostpointercapture"]) canvas.addEventListener(type, () => { drag = null; });
   canvas.addEventListener("wheel", (ev) => {
+    if (!armed && !ev.ctrlKey && !ev.metaKey) return;
     ev.preventDefault();
     const box = canvas.getBoundingClientRect(), mx = ev.clientX - box.left, my = ev.clientY - box.top, k = ev.deltaY < 0 ? 1.25 : 0.8;
     const fitS = Math.min(stage.clientWidth / (g.nx * ax), stage.clientHeight / (g.ny * ay));
@@ -228,11 +238,17 @@ export async function mountViewer(host, event, opts = {}) {
     const base = new THREE.Mesh(new THREE.PlaneGeometry(east - west, south - north), new THREE.MeshBasicMaterial({ color: dark ? 0x1d2630 : 0xcfdbe4 }));
     base.rotation.x = -Math.PI / 2; base.position.set(cx, -0.01, cz);
     scene.add(base);
-    const coastPts = [];
-    for (const line of coast) for (let k = 1; k < line.length; k++) coastPts.push(xKm(line[k - 1][0]), 0.05, zKm(line[k - 1][1]), xKm(line[k][0]), 0.05, zKm(line[k][1]));
-    const coastGeo = new THREE.BufferGeometry();
-    coastGeo.setAttribute("position", new THREE.Float32BufferAttribute(coastPts, 3));
-    scene.add(new THREE.LineSegments(coastGeo, new THREE.LineBasicMaterial({ color: dark ? 0x9aa7b3 : 0x4a5560 })));
+    let coastDrawn = false;
+    const addCoast = () => {  // again when the coastline arrives after the scene
+      if (coastDrawn || !coast.length) return;
+      coastDrawn = true;
+      const coastPts = [];
+      for (const line of coast) for (let k = 1; k < line.length; k++) coastPts.push(xKm(line[k - 1][0]), 0.05, zKm(line[k - 1][1]), xKm(line[k][0]), 0.05, zKm(line[k][1]));
+      const coastGeo = new THREE.BufferGeometry();
+      coastGeo.setAttribute("position", new THREE.Float32BufferAttribute(coastPts, 3));
+      scene.add(new THREE.LineSegments(coastGeo, new THREE.LineBasicMaterial({ color: dark ? 0x9aa7b3 : 0x4a5560 })));
+    };
+    addCoast();
     // Vertical axis at the north-west corner, with a tick every 5 km (10 km above 30 km), and the vent as a pole
     const axis = new THREE.Group();
     scene.add(axis);
@@ -320,7 +336,7 @@ export async function mountViewer(host, event, opts = {}) {
     }
     controls.addEventListener("change", render);
     buildAxis();
-    scene3 = { fill, render, buildAxis, controls };
+    scene3 = { fill, render, buildAxis, controls, addCoast };
   }
 
   async function redraw() {
@@ -350,10 +366,10 @@ export async function mountViewer(host, event, opts = {}) {
       msg.hidden = false;
     }
   }
-  function stop() { clearInterval(state.playing); state.playing = null; play.textContent = "▶"; }
+  function stop() { clearInterval(state.playing); state.playing = null; play.textContent = "▶"; play.setAttribute("aria-label", t("viewer_play")); }
   play.addEventListener("click", () => {
     if (state.playing) { stop(); return; }
-    play.textContent = "❚❚";
+    play.textContent = "❚❚"; play.setAttribute("aria-label", t("viewer_pause"));
     state.playing = setInterval(() => show(state.i + 1 >= F.slots.length ? 0 : state.i + 1), 420);
   });
   prev.addEventListener("click", () => { stop(); show(state.i - 1); });
@@ -365,6 +381,7 @@ export async function mountViewer(host, event, opts = {}) {
     state.exag = Number(exag.value); exagLabel.textContent = `×${state.exag}`;
     if (scene3) { scene3.buildAxis(); redraw(); }
   });
+  let loading3d = null;
   async function setMode(mode) {
     state.mode = mode;
     btnMap.setAttribute("aria-pressed", String(mode === "map"));
@@ -373,15 +390,22 @@ export async function mountViewer(host, event, opts = {}) {
     readout.hidden = true;
     if (mode === "3d" && !scene3) {
       msg.textContent = t("loading"); msg.hidden = false;
-      try { await init3d(); msg.hidden = true; } catch (e) { msg.textContent = t("viewer_no_webgl"); state.mode = "map"; canvas.hidden = false; three.hidden = true; return; }
+      try { await (loading3d ??= init3d().catch((e) => { loading3d = null; throw e; })); msg.hidden = true; }
+      catch (e) {
+        msg.textContent = t("viewer_no_webgl"); state.mode = "map"; canvas.hidden = false; three.hidden = true;
+        btnMap.setAttribute("aria-pressed", "true"); btn3d.setAttribute("aria-pressed", "false");
+        return;
+      }
+      if (state.mode !== "3d") { redraw(); return; }
     }
     redraw();
   }
   btnMap.addEventListener("click", () => setMode("map"));
   btn3d.addEventListener("click", () => setMode("3d"));
-  new ResizeObserver(() => { view.fitted = false; redraw(); }).observe(stage);
+  let stageW = 0;  // a change of height alone (the address bar of a phone) keeps the view
+  new ResizeObserver(() => { if (stage.clientWidth !== stageW) { stageW = stage.clientWidth; view.fitted = false; } redraw(); }).observe(stage);
   await show(state.i);
   // A small series is fetched whole in the background, so that the slider and the animation run without waiting.
-  if ((F.bytes || 0) <= 30e6) (async () => { for (let k = 0; k < F.slots.length; k++) { try { await store.get(k); } catch (e) { break; } } })();
+  if ((F.bytes || 0) <= 30e6 && store.fits) (async () => { for (let k = 0; k < F.slots.length; k++) { try { await store.get(k); } catch (e) { break; } } })();
   return { show(iso) { const k = F.slots.findIndex((s) => s.t === iso); if (k >= 0) show(k); }, store };
 }

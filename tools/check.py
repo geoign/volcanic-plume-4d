@@ -25,7 +25,7 @@ sys.stdout.reconfigure(encoding="utf-8")
 REPO = Path(__file__).resolve().parents[1]
 HEAVY = "https://gis.ikgm.net/volcanicplume4d/"
 MAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}")
-MAIL_OK = ("noreply@anthropic.com",)
+MAIL_OK_DOMAINS = ("anthropic.com",)  # the co-author line of commits, quoted in the notes for agents
 
 
 def heavy_files(d: dict) -> list[tuple[str, int | None]]:
@@ -104,6 +104,18 @@ def main() -> None:
             chosen = files if not args.sample else random.sample(files, min(args.sample, len(files)))
             remote += [(path, (stage / path).stat().st_size) for path, _ in chosen if (stage / path).exists()]
 
+    # Pages of eruptions that the index does not list (they give the eruption number to the events of a volcano).
+    listed = {e["id"] for e in index["entries"]}
+    for page in sorted((REPO / "db" / "events").glob("*.json")):
+        if page.stem in listed:
+            continue
+        d = json.loads(page.read_text(encoding="utf-8"))
+        if d.get("kind") != "eruption" or not d.get("title_en") or not d.get("title_ja"):
+            problems.append(f"{page.stem}: a page outside the index that is not an eruption with titles")
+        for ev in d.get("events") or []:
+            if ev not in listed:
+                problems.append(f"{page.stem}: names the event {ev}, which the index does not hold")
+
     tracked = subprocess.run(["git", "-C", str(REPO), "ls-files", "-co", "--exclude-standard"], capture_output=True, text=True).stdout.split("\n")
     for name in filter(None, tracked):
         f = REPO / name
@@ -113,7 +125,7 @@ def main() -> None:
             problems.append(f"{name}: {f.stat().st_size / 1e6:.0f} MB in the repository")
         if f.suffix in (".html", ".js", ".css", ".json", ".csv", ".md", ".py", ".toml", ".cff", ".txt", "") and "vendor" not in f.parts:
             for m in MAIL.findall(f.read_text(encoding="utf-8", errors="replace")):
-                if m not in MAIL_OK:
+                if m.rsplit("@", 1)[1] not in MAIL_OK_DOMAINS:
                     problems.append(f"{name}: e-mail address {m}")
 
     print(f"{len(index['entries'])} entries, {n_heavy} heavy files referenced")
