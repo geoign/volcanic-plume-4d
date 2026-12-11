@@ -285,12 +285,18 @@ export function sparkline(spark, w = 92, h = 34) {
   const X = (v) => 2 + (v / m1) * (w - 4), Y = (v) => h - 3 - ((v - lo) / span) * (h - 6);
   const path = (arr) => {
     let d = "", run = false;
-    arr.forEach((v, i) => { if (v == null) { run = false; return; } d += `${run ? "L" : "M"}${X(spark.m[i]).toFixed(1)},${Y(v).toFixed(1)}`; run = true; });
+    arr.forEach((v, i) => {
+      if (v == null) { run = false; return; }
+      d += `${run ? "L" : "M"}${X(spark.m[i]).toFixed(1)},${Y(v).toFixed(1)}`;
+      // A value without neighbours gets a stroke of no length, which the round cap draws as a dot.
+      if (!run && arr[i + 1] == null) d += "h0.01";
+      run = true;
+    });
     return d;
   };
   const svg = svgEl("svg", { width: w, height: h, viewBox: `0 0 ${w} ${h}`, class: "spark", role: "img", "aria-label": t("spark_label") },
-    svgEl("path", { d: path(spark.p99), fill: "none", stroke: "var(--ord-3)", "stroke-width": 1.5, "stroke-linejoin": "round" }),
-    svgEl("path", { d: path(spark.p50), fill: "none", stroke: "var(--ord-1)", "stroke-width": 1.5, "stroke-linejoin": "round" }));
+    svgEl("path", { d: path(spark.p99), fill: "none", stroke: "var(--ord-3)", "stroke-width": 1.5, "stroke-linejoin": "round", "stroke-linecap": "round" }),
+    svgEl("path", { d: path(spark.p50), fill: "none", stroke: "var(--ord-1)", "stroke-width": 1.5, "stroke-linejoin": "round", "stroke-linecap": "round" }));
   const title = svgEl("title", {});
   title.textContent = t("spark_label");
   svg.prepend(title);

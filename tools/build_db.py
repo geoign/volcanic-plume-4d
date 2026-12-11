@@ -821,11 +821,12 @@ def main() -> None:
             reason_en = (f"Not attempted yet. The survey of the project lists {n} explosive event{'s' if n != 1 else ''} of this eruption since July 2015"
                          f"{' (highest reported cloud top ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}; {'all of them' if len(held) == n and n > 1 else f'{len(held)} of them'} "
                          f"{'were' if len(held) != 1 else 'was'} seen by Himawari and GK-2A before February 2023. Those GK-2A images come from the KMA archive, "
-                         f"which the project can use with its account (a daily quota applies).")
+                         f"which the project can use with its account (a daily quota applies)."
+                         + (f" The other {n - len(held)} {'have' if n - len(held) != 1 else 'has'} no pair of imagers that the project can read." if len(held) < n else ""))
             reason_ja = (f"未解析です。本研究の調査では、この噴火について 2015 年 7 月以降の爆発的噴火が {n} 件あり"
                          f"{' (報告された雲頂は最高 ' + e['highest_reported_km'] + ' km)' if e['highest_reported_km'] else ''}、{'そのすべてが' if len(held) == n and n > 1 else f'うち {len(held)} 件は'} 2023 年 2 月より前の"
                          f"ひまわりと GK-2A の組で見えています。この時期の GK-2A の画像は KMA のアーカイブにあり、本研究のアカウントで取得できます "
-                         f"(1 日の上限あり)。")
+                         f"(1 日の上限あり)。" + (f"残りの {n - len(held)} 件には、本研究で読める衛星の組がありません。" if len(held) < n else ""))
         elif n:
             rank, code = "X", "account" if account else "no_pair"
             if account:
