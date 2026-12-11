@@ -17,9 +17,11 @@ change both.
 - Derived data must not look official: every map carries "Derived in this work from ... data; not an
   official product of ...", and the footer says the same.
 - Meteosat image data are not redistributed. When the reference satellite of an event is a Meteosat,
-  `build_db.py` leaves out the brightness-temperature layer of the viewer and the project figure that
-  has the image behind it (`bt_ok`). Figures name EUMETSAT ("Contains modified EUMETSAT Meteosat data
-  <year of the images>").
+  `build_db.py` leaves out the brightness-temperature layer of the viewer (`bt_ok`). The figure of the
+  analysis with the image in grey behind the heights is shown (decision of the owner, 11 December 2026):
+  `copy_figure` adds the line "Contains modified EUMETSAT Meteosat data <year of the images>" under it,
+  and the caption on the page names EUMETSAT. Look at the credit in a new figure of this kind before
+  it is published.
 - Fields from Volcanoes of the World (eruption dates, VEI, volcano numbers) are credited to the Global
   Volcanism Program and are not under CC BY.
 - `curation/human_review.csv` holds the verdicts of the owner. Add or change a row only when the owner

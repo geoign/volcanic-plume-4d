@@ -26,7 +26,9 @@ Not covered:
   Global Volcanism Program, Smithsonian Institution.
 - The satellite images themselves, which are not redistributed here. They
   belong to JMA, NOAA, KMA and EUMETSAT and are available from those agencies
-  under their own terms.
+  under their own terms. A figure that shows an image in grey behind the
+  heights keeps the terms of that image (Meteosat: "Contains modified EUMETSAT
+  Meteosat data <year>", as written in the figure).
 - The land outline assets/data/land.json and the coastlines in the maps:
   GSHHG (Wessel and Smith, 1996), GNU Lesser General Public Licence.
 

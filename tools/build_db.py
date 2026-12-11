@@ -110,9 +110,25 @@ def attribution(sources: str, year: int) -> tuple[str, str]:
 # Heavy part of one event (runs in a worker process)
 # ---------------------------------------------------------------------------------------------
 
+def copy_figure(src: Path, dst: Path, stamp: str | None) -> None:
+    """Copy a figure of the project; with a stamp, add that line of credit on a white strip under the image."""
+    if not stamp or src.suffix.lower() != ".png":
+        shutil.copy(src, dst)
+        return
+    from matplotlib import font_manager
+    from PIL import Image, ImageDraw, ImageFont
+    im = Image.open(src).convert("RGB")
+    size = max(10, round(im.width / 145))
+    font = ImageFont.truetype(font_manager.findfont("DejaVu Sans"), size)
+    out = Image.new("RGB", (im.width, im.height + size * 2), "white")
+    out.paste(im, (0, 0))
+    ImageDraw.Draw(out).text((round(im.width * 0.006), im.height + size // 3), stamp, fill=(0, 0, 0), font=font)
+    out.save(dst, optimize=True)
+
+
 def signature(job: dict) -> str:
     h = hashlib.sha1(json.dumps({k: job[k] for k in ("id", "kind", "vent", "ceiling", "floor", "bt_ok", "title", "attribution", "figures", "offsets")}
-                                | {"cold_mask": job.get("cold_mask"), "reference": job.get("reference")}, sort_keys=True).encode())
+                                | {"cold_mask": job.get("cold_mask"), "reference": job.get("reference")} | ({"stamp": job["stamp"]} if job.get("stamp") else {}), sort_keys=True).encode())
     h.update(str(FORMAT).encode())
     for p in job["inputs"]:
         st = Path(p).stat()
@@ -293,7 +309,7 @@ def heavy_series(job: dict) -> dict:
         figures = []
         for name, kind in job["figures"]:
             if (folder / name).exists():
-                shutil.copy(folder / name, out / "fig" / name)
+                copy_figure(folder / name, out / "fig" / name, job.get("stamp") if kind == "project" else None)
                 figures.append({"f": name, "kind": kind})
         man = {"signature": sig, "format": FORMAT, "grid": None, "step": 1, "layers": [], "h_offset": H_OFFSET, "h_scale": H_SCALE, "bt_offset": BT_OFFSET,
                "floor": job["floor"], "ceiling": job["ceiling"], "vmax": job["vmax"] or 20.0, "frames": [], "cogs": [], "figures": figures, "files": [], "frame_bytes": 0}
@@ -383,7 +399,7 @@ def heavy_series(job: dict) -> dict:
     for name, kind in job["figures"]:
         src = folder / name
         if src.exists():
-            shutil.copy(src, out / "fig" / name)
+            copy_figure(src, out / "fig" / name, job.get("stamp") if kind == "project" else None)
             figures.append({"f": name, "kind": kind})
     files_out = []
     for name in ("gis/track.gpkg",):
@@ -597,10 +613,12 @@ def main() -> None:
         att_en, att_ja = attribution(s["sources"], day.year)  # the year of the images
         ref = next((r for r in track if r.get("reference")), None)
         floor = num(option(s.get("track_options", ""), "--floor", s.get("floor", 9.0)))
-        bt_ok = not s["platform"].startswith("sev")  # no Meteosat image in the files of the site
-        figs = [("vent_series.png", "vent"), ("vis.png", "vis")] + ([("track.png", "project")] if bt_ok else [])
+        bt_ok = not s["platform"].startswith("sev")  # no Meteosat image data in the frames of the site
+        figs = [("vent_series.png", "vent"), ("vis.png", "vis"), ("track.png", "project")]
+        # A figure of the analysis shows the 10 um image of the reference satellite: with a Meteosat it gets the line EUMETSAT asks for.
+        stamp = None if bt_ok else f"Contains modified EUMETSAT Meteosat data {day.year}."
         figs += [(f, "project") for f in s.get("figures", [])]
-        job = {"id": s["id"], "kind": s["kind"], "stage": str(stage), "force": args.force, "vent": s["vent"], "ceiling": s.get("ceiling"), "floor": floor, "bt_ok": bt_ok,
+        job = {"id": s["id"], "kind": s["kind"], "stage": str(stage), "force": args.force, "vent": s["vent"], "ceiling": s.get("ceiling"), "floor": floor, "bt_ok": bt_ok, "stamp": stamp,
                "title": f"{s['title']}: stereo cloud-top height", "attribution": att_en, "figures": figs, "gshhg": cfg["gshhg"], "vmax": num(option(s.get("track_options", ""), "--vmax")),
                "thumb": str(REPO / "db" / "thumbs" / f"{s['id']}.png"), "reference": ref["slot"] if ref else s.get("reference"), "cold_mask": s.get("cold_mask")}
         if s["kind"] == "product":

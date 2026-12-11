@@ -7,3 +7,5 @@
   since July 2015 in Volcanoes of the World (46 of them without a solved event).
 - Finished product: Hunga Tonga-Hunga Ha'apai, 15 January 2022 (version 2). All other events are trial
   solves; no rank has been checked by eye yet.
+- Events with a Meteosat as the reference satellite (11) now show the figure of the analysis, with the
+  credit of EUMETSAT in the image. The viewer of these events still has no image layer.

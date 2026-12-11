@@ -95,11 +95,15 @@ addStrings({
   },
   viewer_caption_bt: { en: " Grey: 10 µm image of the reference satellite (cold is bright).", ja: " 灰色は基準衛星の 10 µm 画像 (冷たいほど明るい) です。" },
   viewer_caption_nobt: {
-    en: " No satellite image is shown for this pair: Meteosat image data are not redistributed here.",
-    ja: " この組では衛星画像を表示していません (Meteosat の画像データは再配布しないため)。",
+    en: " The viewer has no satellite image for this pair: Meteosat image data are not redistributed here.",
+    ja: " この組では、ビューアに衛星画像を表示していません (Meteosat の画像データは再配布しないため)。",
   },
   fig_maps: { en: "Height maps of selected slots (drawn for this site).", ja: "選んだ観測枠の高度の地図 (このサイト用に作図)。" },
   fig_project: { en: "Figure of the analysis.", ja: "解析時の図。" },
+  fig_project_met: {
+    en: "Figure of the analysis. Grey: 10 µm image of the reference satellite, a Meteosat (EUMETSAT).",
+    ja: "解析時の図。灰色は基準衛星 Meteosat (EUMETSAT) の 10 µm 画像です。",
+  },
   fig_vent: { en: "Cloud over the vent and in a ring around it, slot by slot.", ja: "火口上とその周りの環状の範囲の雲 (観測枠ごと)。" },
   fig_vis: { en: "Visible-band solution (0.5 km).", ja: "可視バンドの解 (0.5 km)。" },
   dl_file: { en: "File", ja: "ファイル" },
@@ -263,7 +267,7 @@ async function eventPage(d) {
   if (d.figures?.length) {
     out.push(el("h2", { text: t("h_figures") }), el("div", { class: "figures" }, d.figures.map((g) => el("figure", {},
       el("a", { href: heavy(g.url), target: "_blank", rel: "noopener" }, el("img", { src: heavy(g.url), alt: t(`fig_${g.kind}`), loading: "lazy" })),
-      el("figcaption", { text: t(`fig_${g.kind}`) })))));
+      el("figcaption", { text: g.kind === "project" && d.pair?.reference_is_meteosat ? `${t("fig_project_met")} ${L(d, "attribution")}` : t(`fig_${g.kind}`) })))));
   }
 
   // Downloads
