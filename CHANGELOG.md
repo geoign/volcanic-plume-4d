@@ -12,6 +12,8 @@
 - The eighteen events moved to rank C say why in front of the reason from the analysis notes: on a check by
   eye the eruption cloud is barely seen.
 - The pages of the site are open to search engines (no `noindex`). The site stays a beta.
+- Ranks A, B and C are drawn as one blue ramp, the best rank the strongest (rank C was orange and stood out
+  most). Cards of rank C no longer carry a coloured edge, and the box of open questions has a grey edge.
 
 ## 2026-12-11
 

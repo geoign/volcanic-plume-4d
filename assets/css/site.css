@@ -14,9 +14,10 @@
   --sea: #eef3f7;
   --land: #d9dee2;
   --nodata: #dfe3e6;
+  /* A, B and C are ordered: one blue ramp (steps 600, 350, 250), the best rank the strongest. */
   --rank-a: #1757ac;
   --rank-b: #519ced;
-  --rank-c: #f47230;
+  --rank-c: #84b9f3;
   --rank-n: #8c8c8c;
   --rank-x: #b5b5b5;
   --series-1: #257de0;
@@ -49,8 +50,8 @@
     --land: #2c3238;
     --nodata: #24282c;
     --rank-a: #84b9f3;
-    --rank-b: #2370cd;
-    --rank-c: #e76624;
+    --rank-b: #338ced;
+    --rank-c: #1757ac;
     --rank-n: #6f6f6f;
     --rank-x: #4a4a4a;
     --series-1: #338ced;
@@ -123,7 +124,7 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; min-height: 60vh; }
 .rank[data-rank="C"] { background: var(--rank-c); color: #0b0b0b; }
 .rank[data-rank="N"] { background: transparent; color: var(--ink-2); border: 1.5px solid var(--rank-n); }
 .rank[data-rank="X"] { background: transparent; color: var(--ink-3); border: 1.5px dashed var(--rank-x); }
-@media (prefers-color-scheme: dark) { .rank[data-rank="A"] { color: #0b0b0b; } .rank[data-rank="B"] { color: #fff; } }
+@media (prefers-color-scheme: dark) { .rank[data-rank="A"], .rank[data-rank="B"] { color: #0b0b0b; } .rank[data-rank="C"] { color: #fff; } }
 .rank-line { display: flex; gap: 10px; align-items: flex-start; }
 .rank-line .rank { flex: none; margin-top: 2px; }
 .flag { display: inline-block; font-size: 0.78rem; border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; color: var(--ink-2); background: var(--wash); white-space: nowrap; }
@@ -171,7 +172,6 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; min-height: 60vh; }
 .card .pick { margin-left: auto; display: inline-flex; gap: 4px; align-items: center; cursor: pointer; }
 .cards.rank-B .card { grid-template-columns: 104px 1fr; }
 .cards.rank-B .card .thumb img { width: 104px; }
-.cards.rank-C .card { border-left: 3px solid var(--rank-c); }
 .reason { font-size: 0.8rem; color: var(--ink-2); margin-top: 5px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 .quiet { opacity: 0.78; }
 .quiet table { width: 100%; border-collapse: collapse; font-size: 0.84rem; color: var(--ink-2); }
@@ -191,7 +191,7 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; min-height: 60vh; }
 .facts dd { margin: 0; }
 ul.plain { margin: 0.4rem 0; padding-left: 1.2rem; }
 ul.plain li { margin: 0.3rem 0; }
-.checklist { border-left: 3px solid var(--rank-c); padding-left: 12px; }
+.checklist { border-left: 3px solid var(--axis); padding-left: 12px; }
 .attribution { font-size: 0.84rem; color: var(--ink-2); }
 .cite { background: var(--wash); border-radius: 8px; padding: 10px 12px; font-size: 0.88rem; overflow-wrap: anywhere; }
 .figures { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
