@@ -68,7 +68,10 @@ https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.
 
 - Data of this work (the `db/` folder, the figures and the files on the file server): CC BY 4.0, see
   `LICENSE-DATA`. Fields taken from Volcanoes of the World (eruption dates, VEI, volcano numbers)
-  belong to the Global Volcanism Program. Satellite images are not redistributed.
+  belong to the Global Volcanism Program; cite them as: Global Volcanism Program, 2026. [Database]
+  Volcanoes of the World (v. 5.4.1; 15 Nov 2026). Distributed by Smithsonian Institution, compiled by
+  Venzke, E. (eruption table fetched from the GVP web service on 11 December 2026). Satellite images are
+  not redistributed.
 - Code: MIT, see `LICENSE`. `assets/vendor/` holds Leaflet (BSD 2-Clause) and three.js (MIT).
 - Sources of the satellite data and of the other data: the page "About and sources" (`about.html`).
 

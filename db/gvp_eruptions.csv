@@ -1,4 +1,5 @@
-# Eruptions of Volcanoes of the World (Global Volcanism Program, Smithsonian Institution; eruption table fetched from the GVP web service) whose activity reaches into the period of this database (from 2015-07-07).
+# Eruptions of Volcanoes of the World whose activity reaches into the period of this database (from 2015-07-07).
+# Source: Global Volcanism Program, 2026. [Database] Volcanoes of the World (v. 5.4.1; 15 Nov 2026). Distributed by Smithsonian Institution, compiled by Venzke, E. Eruption table fetched from the GVP web service on 11 December 2026.
 # listed: Volcanic Explosivity Index of 3 or more (these have a page); the other rows are eruptions of volcanoes with a solved event.
 # events...: explosive events of the project's survey inside the eruption and the class of their best pair of imagers (good, oblique, weak, limb: readable today; account; none). start_...: the pair on the first day of the eruption.
 eruption,listed,volcano_number,volcano,vei,start,end,ongoing,lat,lon,events,events_readable,events_account,events_none,best_class,best_pair,highest_reported_km,start_class,start_pair,start_best_of_all

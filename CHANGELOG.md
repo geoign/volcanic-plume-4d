@@ -2,6 +2,11 @@
 
 ## 2026-12-18
 
+- Volcanoes of the World is cited with its version and date, as the Global Volcanism Program asks
+  (v. 5.4.1 of 15 November 2026, the version the web service served when the eruption table was fetched on
+  11 December 2026): the page "About and sources", the credit line of the eruption pages, the head of
+  `db/gvp_eruptions.csv` and `README.md`.
+
 - Release after the author's check by eye of every solved event (103). No event moved to rank A; eight
   moved to rank B (seven from A, one from C) and eighteen to rank C (seventeen from B, one from A). Ranks
   now: 18 A, 37 B, 26 C, 22 without a height of the eruption cloud. Every page of a solved event says that

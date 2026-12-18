@@ -28,6 +28,11 @@ sys.stdout.reconfigure(encoding="utf-8")
 REPO = Path(__file__).resolve().parents[1]
 PERIOD_START = date(2015, 7, 7)  # Himawari-8 operational: the first imager of the new generation
 MIN_VEI = 3
+# The version of Volcanoes of the World that the web service served when the eruption table was fetched, and
+# the day of the fetch. Update both (and GVP_CITATION in assets/js/event.js, and about.html) with a new table.
+GVP_CITATION = ("Global Volcanism Program, 2026. [Database] Volcanoes of the World (v. 5.4.1; 15 Nov 2026). "
+                "Distributed by Smithsonian Institution, compiled by Venzke, E.")
+GVP_FETCHED = "11 December 2026"
 NEAR_DEG = 0.35  # an event belongs to a volcano when it lies this close
 READABLE = ("good", "oblique", "weak", "limb")
 
@@ -178,8 +183,8 @@ def main() -> None:
                               "reported_km": ev["height_km"], "class": p["class"], "pair": p["pair"], "zenith_deg": p["zenith_deg"],
                               "sigma_ir_km": p["sigma_ir_km"], "best_of_all": p["best_of_all"], "list": ev["table"]})
 
-    head = ("# Eruptions of Volcanoes of the World (Global Volcanism Program, Smithsonian Institution; eruption table fetched from the GVP web service) "
-            f"whose activity reaches into the period of this database (from {PERIOD_START.isoformat()}).\n"
+    head = (f"# Eruptions of Volcanoes of the World whose activity reaches into the period of this database (from {PERIOD_START.isoformat()}).\n"
+            f"# Source: {GVP_CITATION} Eruption table fetched from the GVP web service on {GVP_FETCHED}.\n"
             f"# listed: Volcanic Explosivity Index of {MIN_VEI} or more (these have a page); the other rows are eruptions of volcanoes with a solved event.\n"
             "# events...: explosive events of the project's survey inside the eruption and the class of their best pair of imagers "
             "(good, oblique, weak, limb: readable today; account; none). start_...: the pair on the first day of the eruption.\n")

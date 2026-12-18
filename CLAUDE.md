@@ -24,7 +24,12 @@ change both.
   and the caption on the page names EUMETSAT. Look at the credit in a new figure of this kind before
   it is published.
 - Fields from Volcanoes of the World (eruption dates, VEI, volcano numbers) are credited to the Global
-  Volcanism Program and are not under CC BY.
+  Volcanism Program and are not under CC BY. The citation names the version of the database and its
+  date, as the GVP asks, because earlier versions are not kept online: "Global Volcanism Program, 2026.
+  [Database] Volcanoes of the World (v. 5.4.1; 15 Nov 2026). Distributed by Smithsonian Institution,
+  compiled by Venzke, E." The version is the one the web service served on the day of the fetch (the CSV
+  itself does not name it). Add the DOI of the version series only when it resolves at doi.org (the DOI of
+  the 5.4 series in the example of the GVP site answered 404 on 18 December 2026).
 - `curation/human_review.csv` holds the verdicts of the owner. Add or change a row only when the owner
   gives a verdict; never fill it from an agent's own judgement.
 - Charts follow the rules written at the top of `assets/js/charts.js` (one y axis, a legend for two or
@@ -84,8 +89,10 @@ An eruption before July 2015 is a special case: add its event as above; it is li
 ## Updating the eruption list
 
 Fetch the eruption table of Volcanoes of the World from the GVP web service again (the request is in
-`README.md`), run `tools/build_gvp.py`, then `tools/build_db.py --light`. Change
-the date of access in `about.html` (both languages share the list of sources).
+`README.md`), note the version of the database that the GVP site names that day, set `GVP_CITATION` and
+`GVP_FETCHED` in `tools/build_gvp.py`, run `tools/build_gvp.py`, then `tools/build_db.py --light`. Change the
+same citation in `assets/js/event.js` (`GVP_CITATION`), `about.html` (both languages share the list of
+sources) and `README.md`.
 
 ## Things that bite
 

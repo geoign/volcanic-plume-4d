@@ -3,6 +3,9 @@ import { LANG, L, t, addStrings, el, fmt, getJSON, chrome, rankBadge, setTitle, 
 import { lineChart, Sync } from "./charts.js";
 import { mountViewer } from "./viewer.js";
 
+// Citation of the version of Volcanoes of the World in db/gvp_eruptions.csv (keep in step with tools/build_gvp.py).
+const GVP_CITATION = "Global Volcanism Program, 2026. [Database] Volcanoes of the World (v. 5.4.1; 15 Nov 2026). Distributed by Smithsonian Institution, compiled by Venzke, E.";
+
 addStrings({
   crumb: { en: "Eruptions", ja: "噴火一覧" },
   not_found: { en: "There is no entry with this name.", ja: "この名前の項目はありません。" },
@@ -125,8 +128,8 @@ addStrings({
   cite_page: { en: "This page", ja: "このページ" },
   coast_credit: { en: "Coastline: GSHHG (Wessel and Smith, 1996).", ja: "海岸線: GSHHG (Wessel and Smith, 1996)。" },
   gvp_credit: {
-    en: "Eruption dates and VEI: Global Volcanism Program, Volcanoes of the World (Smithsonian Institution).",
-    ja: "噴火の期間と VEI: Global Volcanism Program, Volcanoes of the World (スミソニアン協会)。",
+    en: `Eruption dates and VEI: ${GVP_CITATION}`,
+    ja: `噴火の期間と VEI: ${GVP_CITATION}`,
   },
   e_solved: { en: "Solved events of this eruption", ja: "この噴火で解いたイベント" },
   e_survey: { en: "Explosive events in the survey", ja: "調査にある爆発的噴火" },
