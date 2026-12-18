@@ -1,7 +1,7 @@
 """Checks of the database before it is published.
 
 * every entry of ``db/index.json`` has its page file, and every event its table and thumbnail;
-* texts exist in both languages; ranks are valid; an event of rank C names what has to be checked;
+* texts exist in both languages; ranks are valid; an event of rank C that the owner has not checked names what has to be checked;
 * every heavy file a page links to is staged (``stage`` in ``local.toml``), with the size the page states;
 * nothing in the repository is larger than 20 MB, and no file holds an e-mail address;
 * with ``--remote``: every heavy file answers on the file server with the staged size (HEAD requests; ``--sample N``
@@ -85,7 +85,7 @@ def main() -> None:
         for key in ("summary", "rank_reason"):
             if not d.get(f"{key}_en") or not d.get(f"{key}_ja"):
                 problems.append(f"{eid}: page lacks {key} in one language")
-        if d["rank"] == "C" and not (d.get("check_en") and d.get("check_ja")):
+        if d["rank"] == "C" and d.get("review") != "human" and not (d.get("check_en") and d.get("check_ja")):
             problems.append(f"{eid}: rank C without the points to check")
         if d["rank"] in "ABC" and e.get("thumb") and not (REPO / e["thumb"]).exists():
             problems.append(f"{eid}: thumbnail {e['thumb']} is missing")

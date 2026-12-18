@@ -499,7 +499,7 @@ def heavy_product(job: dict) -> dict:
             figures.append({"f": src.name, "kind": "project"})
         else:
             dest = out / src.name
-            if src.suffix == ".html":  # a stand-alone page of the project: keep it out of search engines, as the site is
+            if src.suffix == ".html":  # a stand-alone page of the project: keep it out of search engines (only the pages of the site are indexed)
                 text = src.read_text(encoding="utf-8")
                 if NOINDEX not in text:
                     text = text.replace("<head>", "<head>\n    " + NOINDEX, 1)
@@ -892,7 +892,7 @@ def main() -> None:
              "regions": {k: {"en": v[0], "ja": v[1]} for k, v in REGIONS.items()}, "entries": entries}
     (REPO / "db" / "index.json").write_text(json.dumps(index, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     with open(REPO / "db" / "events.csv", "w", encoding="utf-8", newline="") as f:
-        f.write("# VolcanicPlume4D database: one row per entry. rank: A validly analysed, B partly analysed, C needs a check by a person, N not attempted yet, "
+        f.write("# VolcanicPlume4D database: one row per entry. rank: A validly analysed, B partly analysed, C for reference only, N not attempted yet, "
                 "X could not be analysed. Heights [km above sea level] are those of the followed cloud at the reference slot.\n")
         w = csv.writer(f, lineterminator="\n")
         w.writerow(["id", "kind", "volcano", "gvp_volcano_number", "gvp_eruption_number", "vei", "date", "lon", "lat", "rank", "review", "pair", "reference_slot_utc",

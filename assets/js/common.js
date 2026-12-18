@@ -25,8 +25,8 @@ const STR = {
   tagline: { en: "Eruption cloud heights from geostationary stereo", ja: "静止気象衛星のステレオ視による噴煙の高度" },
   beta: { en: "Beta", ja: "ベータ版" },
   beta_note: {
-    en: "This site is a beta and changes often: its pages, data files and ranks may change without notice. Most events are trial solves that no person has checked by eye yet.",
-    ja: "このサイトはベータ版で、頻繁に変更しています。ページ、データファイル、ランクは予告なく変わることがあります。大半の噴火は試し解きの段階で、人の目による確認はまだ済んでいません。",
+    en: "This site is a beta and changes often: its pages, data files and ranks may change without notice. The author has checked every solved event by eye and set its rank; most events are still trial solves.",
+    ja: "このサイトはベータ版で、頻繁に変更しています。ページ、データファイル、ランクは予告なく変わることがあります。解いた噴火はすべて作成者が目で確認してランクを付けましたが、大半の噴火は試し解きの段階です。",
   },
   nav_catalogue: { en: "Eruptions", ja: "噴火一覧" },
   nav_compare: { en: "Compare", ja: "比較" },
@@ -43,7 +43,7 @@ const STR = {
   },
   rank_A: { en: "Validly analysed", ja: "妥当に解析できた" },
   rank_B: { en: "Partly analysed", ja: "ある程度解析できた" },
-  rank_C: { en: "Needs a check by a person", ja: "人の確認が必要" },
+  rank_C: { en: "For reference only", ja: "参考程度" },
   rank_N: { en: "Not attempted yet", ja: "未解析" },
   rank_X: { en: "Could not be analysed", ja: "解析できなかった" },
   rank_A_desc: {
@@ -55,8 +55,8 @@ const STR = {
     ja: "噴煙の高度は得られたが、はっきりした制約があるもの (雲の一部だけ、精度が 1 km かそれより粗い、下限値である、など)。",
   },
   rank_C_desc: {
-    en: "The numbers exist, but an open question decides whether they describe the eruption cloud. The author inspects these by eye; until then read them with care.",
-    ja: "数値はあるが、それが噴煙のものかを左右する疑問が残るもの。作成者が目で点検して判断する予定で、それまでは注意して読んでください。",
+    en: "Numbers exist, but the eruption cloud is barely seen in them, or an open question remains whether they describe it. Use them for reference only.",
+    ja: "数値はあるが、噴煙がわずかにしか捉えられていないか、それが噴煙のものかに疑問が残るもの。参考程度に見てください。",
   },
   rank_NX_desc: {
     en: "Eruptions of VEI 3 or more since July 2015 in Volcanoes of the World (Global Volcanism Program) without a result here, and solved events in which no eruption cloud could be measured. Each has a page with the reason.",

@@ -7,14 +7,14 @@ and Japanese.
 
 Site: https://geoign.github.io/volcanic-plume-4d/
 
-**This is a beta.** Most events are trial solves that no person has checked by eye yet. Pages, data
-files and ranks may change without notice. Not for aviation or hazard decisions. The data were derived
+**This is a beta.** The author has checked every solved event by eye and set its rank; most events are
+still trial solves. Pages, data files and ranks may change without notice. Not for aviation or hazard decisions. The data were derived
 in this work from data of JMA, NOAA, KMA and EUMETSAT and are not an official product of any agency.
 
 ## What is listed
 
 - every event the research project tried to solve, ranked by how far the result can be trusted
-  (A validly analysed, B partly analysed, C needs a check by a person, X could not be analysed);
+  (A validly analysed, B partly analysed, C for reference only, X could not be analysed);
 - every eruption of Volcanoes of the World (Global Volcanism Program) with a Volcanic Explosivity
   Index of 3 or more whose activity reaches 7 July 2015 or later (the start of Himawari-8), with the
   reason where nothing is solved (N not attempted yet, X no readable pair of imagers or no event).

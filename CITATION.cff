@@ -5,7 +5,7 @@ title: "VolcanicPlume4D: a database of eruption cloud heights from geostationary
 authors:
   - family-names: Ikegami
     given-names: Fumihiko
-date-released: 2026-12-11
+date-released: 2026-12-18
 url: "https://geoign.github.io/volcanic-plume-4d/"
 repository-code: "https://github.com/geoign/volcanic-plume-4d"
 license: CC-BY-4.0

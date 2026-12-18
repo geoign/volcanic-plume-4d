@@ -10,7 +10,7 @@ addStrings({
   h_summary: { en: "What was found", ja: "わかったこと" },
   h_vis: { en: "Visible band", ja: "可視バンド" },
   h_caveats: { en: "Limits of this result", ja: "この結果の限界" },
-  h_check: { en: "Open questions for the check by eye", ja: "目視確認で判断すること" },
+  h_check: { en: "Open questions", ja: "残る疑問" },
   h_viewer: { en: "Cloud-top heights, slot by slot", ja: "観測枠ごとの雲頂高度" },
   h_charts: { en: "Time series", ja: "時系列" },
   h_figures: { en: "Figures", ja: "図" },

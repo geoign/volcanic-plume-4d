@@ -9,7 +9,8 @@ change both.
 - Everything in Git is written in English. The Japanese strings of the site (the `ja` values in the
   scripts, the `*_ja` fields, the Japanese half of `about.html`) are the one exception.
 - The site is a beta and says so on every page (`beta_note` in `assets/js/common.js`). Keep the note
-  until the owner says otherwise. Pages carry `noindex`.
+  until the owner says otherwise. The four pages of the site are open to search engines (since 18 December
+  2026); the stand-alone HTML files of the project among the heavy files keep `noindex`.
 - Heavy files never enter Git. They are staged by `tools/build_db.py` in the folder `stage` of
   `local.toml` and sent with `tools/sync_heavy.py`. `tools/check.py` refuses files above 20 MB.
 - Push only when the owner asks. A push to `main` publishes the site at once.
@@ -51,7 +52,9 @@ and in this repository:
 - `curation/volcanoes.csv`: names in both languages, GVP number and region of every volcano.
 - `curation/hold.csv`: events whose analysis is under way (shown as "not attempted yet").
 - `curation/human_review.csv`: verdicts of the owner; a row replaces the rank and marks the event as
-  checked by eye.
+  checked by eye. On 18 December 2026 the owner checked every solved event and set its rank; after that
+  check rank C means "for reference only" (the eruption cloud is barely seen). A new event gets its rank
+  from the notes as below and is shown as not checked until the owner gives a verdict.
 - `db/gvp_eruptions.csv` and `db/candidates.csv`, made by `tools/build_gvp.py` from the eruption table
   of the Global Volcanism Program (a CSV from its web service; the path is in `local.toml`).
 
@@ -103,5 +106,3 @@ the date of access in `about.html` (both languages share the list of sources).
   apart in `tools/build_gvp.py` by the nearest volcano of the table.
 - The viewer keeps the decompressed frames up to a budget (160 MB, 48 MB on a small device; least recently used first out)
   and fetches a whole series ahead only when it fits that budget. The wheel zooms the 2-D map only after a click on it.
-- `db/` cannot carry `noindex` (GitHub Pages sends no `X-Robots-Tag`, and a project site has no `robots.txt` of its own):
-  only the four HTML pages do.

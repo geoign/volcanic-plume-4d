@@ -1,5 +1,16 @@
 # Changes
 
+## 2026-12-18
+
+- Release after the author's check by eye of every solved event (103). No event moved to rank A; eight
+  moved to rank B (seven from A, one from C) and eighteen to rank C (seventeen from B, one from A). Ranks
+  now: 18 A, 37 B, 26 C, 22 without a height of the eruption cloud. Every page of a solved event says that
+  its rank was set after a check by eye.
+- Rank C now means "for reference only": the eruption cloud is barely seen in the numbers, or an open
+  question remains whether they describe it. The list of open questions on a page is headed "Open
+  questions".
+- The pages of the site are open to search engines (no `noindex`). The site stays a beta.
+
 ## 2026-12-11
 
 - First public beta: 103 solved events (26 of rank A, 46 of rank B, 9 of rank C, 22 without a height of
