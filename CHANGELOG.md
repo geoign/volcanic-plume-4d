@@ -9,6 +9,8 @@
 - Rank C now means "for reference only": the eruption cloud is barely seen in the numbers, or an open
   question remains whether they describe it. The list of open questions on a page is headed "Open
   questions".
+- The eighteen events moved to rank C say why in front of the reason from the analysis notes: on a check by
+  eye the eruption cloud is barely seen.
 - The pages of the site are open to search engines (no `noindex`). The site stays a beta.
 
 ## 2026-12-11
