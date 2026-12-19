@@ -99,7 +99,6 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; min-height: 60vh; }
 .site-header .wrap { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
 .brand { display: flex; align-items: baseline; gap: 8px; font-weight: 700; font-size: 1.05rem; color: var(--ink); }
 .brand:hover { text-decoration: none; }
-.beta { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--note-ink); background: var(--note-bg); border: 1px solid var(--border); border-radius: 999px; padding: 1px 8px; }
 .site-nav { display: flex; gap: 4px; flex: 1; flex-wrap: wrap; }
 .site-nav a { color: var(--ink-2); padding: 5px 10px; border-radius: 6px; }
 .site-nav a:hover { background: var(--wash); text-decoration: none; }
@@ -109,7 +108,7 @@ main.wrap { padding-top: 22px; padding-bottom: 48px; min-height: 60vh; }
 .site-footer { border-top: 1px solid var(--hair); background: var(--surface); color: var(--ink-2); font-size: 0.86rem; }
 .site-footer .wrap { padding-top: 18px; padding-bottom: 26px; }
 .site-footer p { margin: 0.3rem 0; }
-.beta-note { background: var(--note-bg); color: var(--note-ink); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.88rem; margin: 0 0 18px; }
+.note { background: var(--note-bg); color: var(--note-ink); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; font-size: 0.88rem; margin: 0 0 18px; }
 
 /* Panels */
 .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; box-shadow: var(--shadow); }

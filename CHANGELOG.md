@@ -1,5 +1,11 @@
 # Changes
 
+## 2026-12-19
+
+- The site is no longer called a beta: the badge in the header, the yellow note at the top of every page
+  and the word in the citation are gone. Pages, data files and ranks may still be updated. No change to the
+  data or the ranks.
+
 ## 2026-12-18
 
 - Volcanoes of the World is cited with its version and date, as the Global Volcanism Program asks

@@ -205,7 +205,7 @@ async function eventPage(d) {
   if (d.reported) tiles.push(tile(t("reported"), fmt.range(d.reported), "km", t("tile_reported_sub")));
   if (d.tropopause?.km != null) tiles.push(tile(t("tropopause"), fmt.num(d.tropopause.km), "km", tropoSource(d.tropopause)));
   if (tiles.length) {
-    if (f.not_eruption && ref) out.push(el("p", { class: "beta-note", text: t("outline_note") }));
+    if (f.not_eruption && ref) out.push(el("p", { class: "note", text: t("outline_note") }));
     out.push(el("div", { class: "tiles" }, tiles));
   }
 

@@ -14,7 +14,7 @@ figures, tables, animations and the NetCDF product).
 How to give credit:
 
   Ikegami, F. (2026). VolcanicPlume4D: a database of eruption cloud heights
-  from geostationary stereo (beta). https://geoign.github.io/volcanic-plume-4d/
+  from geostationary stereo. https://geoign.github.io/volcanic-plume-4d/
 
 and name the satellite data as stated on the page of each event, for example
 "Derived from Himawari-8 (JMA) and GOES-17 (NOAA) data".

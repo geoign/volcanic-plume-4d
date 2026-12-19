@@ -8,9 +8,10 @@ change both.
 
 - Everything in Git is written in English. The Japanese strings of the site (the `ja` values in the
   scripts, the `*_ja` fields, the Japanese half of `about.html`) are the one exception.
-- The site is a beta and says so on every page (`beta_note` in `assets/js/common.js`). Keep the note
-  until the owner says otherwise. The four pages of the site are open to search engines (since 18 December
-  2026); the stand-alone HTML files of the project among the heavy files keep `noindex`.
+- The site left its beta on 19 December 2026 (decision of the owner) and is still updated. Do not bring back
+  the beta wording or a note at the top of every page; what a reader must know about the state of the data
+  stands in `about.html`. The four pages of the site are open to search engines (since 18 December 2026); the
+  stand-alone HTML files of the project among the heavy files keep `noindex`.
 - Heavy files never enter Git. They are staged by `tools/build_db.py` in the folder `stage` of
   `local.toml` and sent with `tools/sync_heavy.py`. `tools/check.py` refuses files above 20 MB.
 - Push only when the owner asks. A push to `main` publishes the site at once.

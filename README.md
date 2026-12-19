@@ -1,4 +1,4 @@
-# VolcanicPlume4D: eruption cloud heights from geostationary stereo (beta)
+# VolcanicPlume4D: eruption cloud heights from geostationary stereo
 
 A database of the height and shape of volcanic eruption clouds, solved slot by slot from the parallax
 between two geostationary weather satellites. One page per eruption with a viewer of the height fields
@@ -7,9 +7,10 @@ and Japanese.
 
 Site: https://geoign.github.io/volcanic-plume-4d/
 
-**This is a beta.** The author has checked every solved event by eye and set its rank; most events are
-still trial solves. Pages, data files and ranks may change without notice. Not for aviation or hazard decisions. The data were derived
-in this work from data of JMA, NOAA, KMA and EUMETSAT and are not an official product of any agency.
+The author has checked every solved event by eye and set its rank; most events are trial solves. Pages,
+data files and ranks may be updated; `CHANGELOG.md` lists the changes. Not for aviation or hazard
+decisions. The data were derived in this work from data of JMA, NOAA, KMA and EUMETSAT and are not an
+official product of any agency.
 
 ## What is listed
 
@@ -76,4 +77,4 @@ https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.
 - Sources of the satellite data and of the other data: the page "About and sources" (`about.html`).
 
 Cite as: Ikegami, F. (2026). VolcanicPlume4D: a database of eruption cloud heights from geostationary
-stereo (beta). https://geoign.github.io/volcanic-plume-4d/ (see `CITATION.cff`).
+stereo. https://geoign.github.io/volcanic-plume-4d/ (see `CITATION.cff`).

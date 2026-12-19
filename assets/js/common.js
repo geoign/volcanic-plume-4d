@@ -23,11 +23,6 @@ document.documentElement.lang = LANG;
 const STR = {
   site: { en: "VolcanicPlume4D", ja: "VolcanicPlume4D" },
   tagline: { en: "Eruption cloud heights from geostationary stereo", ja: "静止気象衛星のステレオ視による噴煙の高度" },
-  beta: { en: "Beta", ja: "ベータ版" },
-  beta_note: {
-    en: "This site is a beta and changes often: its pages, data files and ranks may change without notice. The author has checked every solved event by eye and set its rank; most events are still trial solves.",
-    ja: "このサイトはベータ版で、頻繁に変更しています。ページ、データファイル、ランクは予告なく変わることがあります。解いた噴火はすべて作成者が目で確認してランクを付けましたが、大半の噴火は試し解きの段階です。",
-  },
   nav_catalogue: { en: "Eruptions", ja: "噴火一覧" },
   nav_compare: { en: "Compare", ja: "比較" },
   nav_about: { en: "About and sources", ja: "概要と出典" },
@@ -173,8 +168,8 @@ export function cssVar(name) { return getComputedStyle(document.documentElement)
 
 export function citation() {
   return LANG === "ja"
-    ? `Ikegami, F. (${YEAR}). VolcanicPlume4D: 静止気象衛星のステレオ視による噴煙高度のデータベース (ベータ版). ${SITE_URL}`
-    : `Ikegami, F. (${YEAR}). VolcanicPlume4D: a database of eruption cloud heights from geostationary stereo (beta). ${SITE_URL}`;
+    ? `Ikegami, F. (${YEAR}). VolcanicPlume4D: 静止気象衛星のステレオ視による噴煙高度のデータベース. ${SITE_URL}`
+    : `Ikegami, F. (${YEAR}). VolcanicPlume4D: a database of eruption cloud heights from geostationary stereo. ${SITE_URL}`;
 }
 
 /** Header, footer and the texts marked with data-i18n. */
@@ -184,7 +179,7 @@ export function chrome(active) {
   const header = document.getElementById("site-header");
   header.className = "site-header";
   header.replaceChildren(el("div", { class: "wrap" },
-    el("a", { class: "brand", href: "index.html" }, t("site"), el("span", { class: "beta", text: t("beta") })),
+    el("a", { class: "brand", href: "index.html" }, t("site")),
     el("nav", { class: "site-nav", "aria-label": "Site" }, nav.map(([k, href, key]) => el("a", { href, "aria-current": k === active ? "page" : null, text: t(key) }))),
     el("button", {
       class: "lang", type: "button", lang: other, text: t("other_lang"),
@@ -205,8 +200,6 @@ export function chrome(active) {
     el("p", {}, `© ${YEAR} ${AUTHOR[LANG]}  ·  `, el("a", { href: REPO_URL, text: "GitHub" }))));
   for (const n of document.querySelectorAll("[data-i18n]")) n.textContent = t(n.dataset.i18n);
   for (const n of document.querySelectorAll("[data-i18n-label]")) n.setAttribute("aria-label", t(n.dataset.i18nLabel));
-  const note = document.getElementById("beta-note");
-  if (note) { note.className = "beta-note"; note.textContent = t("beta_note"); }
 }
 
 export function setTitle(text) { document.title = `${text} | ${t("site")}`; }
